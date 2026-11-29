@@ -73,14 +73,14 @@ public record ChefsDiaryFoodTierGUIButtonMessage(int buttonID, int x, int y, int
 			if (buttonID == 6) {
 				net.mcreator.omnichef.procedures.ChefsDiaryStatsProcedure.execute(world, x, y, z, entity);
 			}
-			if (buttonID == 7) {
-				net.mcreator.omnichef.procedures.ChefsDiaryShowIngredientsProcedure.execute(world, x, y, z, entity);
-			}
-			if (buttonID == 8) {
-				net.mcreator.omnichef.procedures.ChefsDiaryShowFoodsProcedure.execute(world, x, y, z, entity);
-			}
 		}
 		guiTools$advancedButtons : {
+			if (buttonID == 7) {
+				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "ingredients");
+			}
+			if (buttonID == 8) {
+				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "foods");
+			}
 			if (buttonID == 9) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 0.0);
 			}

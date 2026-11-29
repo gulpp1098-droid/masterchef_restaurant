@@ -804,7 +804,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_101",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -825,7 +825,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_102",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -846,7 +846,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_103",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -867,7 +867,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_104",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -888,7 +888,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_105",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -909,7 +909,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_106",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -930,7 +930,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_107",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -951,7 +951,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_108",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -972,7 +972,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_109",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -993,7 +993,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_110",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1014,7 +1014,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_111",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1035,7 +1035,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_112",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1056,7 +1056,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_113",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1077,7 +1077,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_114",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1098,7 +1098,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_115",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1119,7 +1119,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_116",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1140,7 +1140,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_117",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1161,7 +1161,7 @@
         "type": "multiline_label",
         "data": {
           "name": "t_118",
-          "text": "120\n120",
+          "text": "-\n-",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -1778,22 +1778,39 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_cyan.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 11,
+          "rightSlice": 23,
+          "topSlice": 8,
+          "bottomSlice": 17,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "ingredients",
+              "variableName": ""
+            }
+          ],
           "name": "enhanced_image_button_bookmark_cyan",
           "text": "",
           "isUndecorated": true,
-          "onClick": "ChefsDiaryShowIngredients",
+          "onClick": "ChefsDiarySwitchFoodGroup",
           "width": 35,
           "height": 26,
           "x": 25,
@@ -1802,22 +1819,39 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_purple.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 11,
+          "rightSlice": 23,
+          "topSlice": 8,
+          "bottomSlice": 17,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "foods",
+              "variableName": ""
+            }
+          ],
           "name": "enhanced_image_button_bookmark_cyan_copy",
           "text": "",
           "isUndecorated": true,
-          "onClick": "ChefsDiaryShowFoods",
+          "onClick": "ChefsDiarySwitchFoodGroup",
           "width": 35,
           "height": 26,
           "x": 25,
@@ -1887,9 +1921,9 @@
           "textProcedure": "ChefsDiaryGroupNameText",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "width": 120,
+          "width": 71,
           "height": 10,
-          "x": 132,
+          "x": 127,
           "y": 22,
           "locked": false
         }
@@ -3324,7 +3358,7 @@
         "type": "advanced_text",
         "data": {
           "name": "tier_progress",
-          "text": "tier_progress",
+          "text": "Tier",
           "color": {
             "value": -12829636,
             "falpha": 0.0

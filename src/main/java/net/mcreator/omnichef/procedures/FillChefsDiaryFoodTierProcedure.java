@@ -52,11 +52,7 @@ public class FillChefsDiaryFoodTierProcedure {
 				groupName = "foods";
 				unlockedKey = "unlocked_foods";
 			}
-			{
-				OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
-				_vars.DiaryAvailableTiers = "|";
-				_vars.markSyncDirty();
-			}
+			availableTiers = "|";
 			index = 0;
 			for (int _i1 = 0; _i1 < 10; _i1++) {
 				foodArray = GetFoodDataFromGroupTierProcedure.execute(world, index, groupName);

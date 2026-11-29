@@ -1237,27 +1237,52 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			guiTools$alphaBlit(guiGraphics, IMAGE_34, this.leftPos + 48, this.topPos + 30, 0, 0, 10, 10, 10, 10);
 			guiTools$alphaBlit(guiGraphics, IMAGE_35, this.leftPos + 89, this.topPos + 41, 0, 0, 10, 10, 10, 10);
 			guiTools$alphaBlit(guiGraphics, IMAGE_36, this.leftPos + 89, this.topPos + 30, 0, 0, 10, 10, 10, 10);
-			if (enhanced_image_button_bookmark_cyan.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_cyan.getX() && mouseY >= enhanced_image_button_bookmark_cyan.getY() && mouseX < enhanced_image_button_bookmark_cyan.getX() + 35
-						&& mouseY < enhanced_image_button_bookmark_cyan.getY() + 26;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_cyan.getX(), enhanced_image_button_bookmark_cyan.getY(), 0, 0, 35, 26, 35, 26);
+			guiTools$advancedImage0 : {
+				if (enhanced_image_button_bookmark_cyan.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 35;
+					int guiTools$visibleHeight = 26;
+					enhanced_image_button_bookmark_cyan.setX(this.leftPos + -189 + guiTools$xOffset);
+					enhanced_image_button_bookmark_cyan.setY(this.topPos + -101 + guiTools$yOffset);
+					enhanced_image_button_bookmark_cyan.setWidth(guiTools$visibleWidth);
+					enhanced_image_button_bookmark_cyan.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_cyan.getX() && mouseY >= enhanced_image_button_bookmark_cyan.getY()
+							&& mouseX < enhanced_image_button_bookmark_cyan.getX() + enhanced_image_button_bookmark_cyan.getWidth() && mouseY < enhanced_image_button_bookmark_cyan.getY() + enhanced_image_button_bookmark_cyan.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -189 + guiTools$xOffset, this.topPos + -101 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26);
+					}
+				}
 			}
-			if (enhanced_image_button_bookmark_cyan_copy.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_cyan_copy.getX() && mouseY >= enhanced_image_button_bookmark_cyan_copy.getY() && mouseX < enhanced_image_button_bookmark_cyan_copy.getX() + 35
-						&& mouseY < enhanced_image_button_bookmark_cyan_copy.getY() + 26;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_cyan_copy.getX(), enhanced_image_button_bookmark_cyan_copy.getY(), 0, 0, 35, 26, 35, 26);
+			guiTools$advancedImage1 : {
+				if (enhanced_image_button_bookmark_cyan_copy.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 35;
+					int guiTools$visibleHeight = 26;
+					enhanced_image_button_bookmark_cyan_copy.setX(this.leftPos + -189 + guiTools$xOffset);
+					enhanced_image_button_bookmark_cyan_copy.setY(this.topPos + -72 + guiTools$yOffset);
+					enhanced_image_button_bookmark_cyan_copy.setWidth(guiTools$visibleWidth);
+					enhanced_image_button_bookmark_cyan_copy.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_cyan_copy.getX() && mouseY >= enhanced_image_button_bookmark_cyan_copy.getY()
+							&& mouseX < enhanced_image_button_bookmark_cyan_copy.getX() + enhanced_image_button_bookmark_cyan_copy.getWidth()
+							&& mouseY < enhanced_image_button_bookmark_cyan_copy.getY() + enhanced_image_button_bookmark_cyan_copy.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -189 + guiTools$xOffset, this.topPos + -72 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26);
+					}
+				}
 			}
 			guiTools$itemDisplay36 : {
 				if (!(true))
@@ -1291,7 +1316,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					guiGraphics.pose().popPose();
 				}
 			}
-			guiTools$advancedImage0 : {
+			guiTools$advancedImage2 : {
 				if (button_itemslot_icon1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1314,7 +1339,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage1 : {
+			guiTools$advancedImage3 : {
 				if (button_itemslot_icon2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1337,7 +1362,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage2 : {
+			guiTools$advancedImage4 : {
 				if (button_itemslot_icon3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1360,7 +1385,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage3 : {
+			guiTools$advancedImage5 : {
 				if (button_itemslot_icon4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1383,7 +1408,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage4 : {
+			guiTools$advancedImage6 : {
 				if (button_itemslot_icon5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1406,7 +1431,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage5 : {
+			guiTools$advancedImage7 : {
 				if (button_itemslot_icon6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1429,7 +1454,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage6 : {
+			guiTools$advancedImage8 : {
 				if (button_itemslot_icon7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1452,7 +1477,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage7 : {
+			guiTools$advancedImage9 : {
 				if (button_itemslot_icon8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1475,7 +1500,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage8 : {
+			guiTools$advancedImage10 : {
 				if (button_itemslot_icon9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1498,7 +1523,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage9 : {
+			guiTools$advancedImage11 : {
 				if (button_itemslot_icon10.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1521,7 +1546,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage10 : {
+			guiTools$advancedImage12 : {
 				if (button_itemslot_icon11.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1544,7 +1569,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage11 : {
+			guiTools$advancedImage13 : {
 				if (button_itemslot_icon12.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1567,7 +1592,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage12 : {
+			guiTools$advancedImage14 : {
 				if (button_itemslot_icon13.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1590,7 +1615,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage13 : {
+			guiTools$advancedImage15 : {
 				if (button_itemslot_icon14.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1613,7 +1638,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage14 : {
+			guiTools$advancedImage16 : {
 				if (button_itemslot_icon15.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1636,7 +1661,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage15 : {
+			guiTools$advancedImage17 : {
 				if (button_itemslot_icon16.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1659,7 +1684,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage16 : {
+			guiTools$advancedImage18 : {
 				if (button_itemslot_icon17.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1682,7 +1707,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage17 : {
+			guiTools$advancedImage19 : {
 				if (button_itemslot_icon18.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1705,7 +1730,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage18 : {
+			guiTools$advancedImage20 : {
 				if (enhanced_image_button_bookmark_magenta.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1728,7 +1753,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage19 : {
+			guiTools$advancedImage21 : {
 				if (enhanced_image_button_bookmark_magenta_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1752,7 +1777,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage20 : {
+			guiTools$advancedImage22 : {
 				if (enhanced_image_button_bookmark_magenta_copy_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1776,7 +1801,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage21 : {
+			guiTools$advancedImage23 : {
 				if (enhanced_image_button_bookmark_magenta_copy_copy_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1836,7 +1861,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
 					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 85 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
 			}
-			guiTools$advancedImage22 : {
+			guiTools$advancedImage24 : {
 				if (image_bookmark_tier_0.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1871,7 +1896,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage23 : {
+			guiTools$advancedImage25 : {
 				if (image_bookmark_tier_1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1906,7 +1931,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage24 : {
+			guiTools$advancedImage26 : {
 				if (image_bookmark_tier_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1941,7 +1966,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage25 : {
+			guiTools$advancedImage27 : {
 				if (image_bookmark_tier_3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1976,7 +2001,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage26 : {
+			guiTools$advancedImage28 : {
 				if (image_bookmark_tier_4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2011,7 +2036,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage27 : {
+			guiTools$advancedImage29 : {
 				if (image_bookmark_tier_5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2046,7 +2071,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage28 : {
+			guiTools$advancedImage30 : {
 				if (image_bookmark_tier_6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2081,7 +2106,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage29 : {
+			guiTools$advancedImage31 : {
 				if (image_bookmark_tier_7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2116,7 +2141,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage30 : {
+			guiTools$advancedImage32 : {
 				if (image_bookmark_tier_8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2151,7 +2176,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage31 : {
+			guiTools$advancedImage33 : {
 				if (image_bookmark_tier_9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2203,44 +2228,44 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_food_tier_gui.label_my_recipes"), -145, -98, -12829636, false);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label", java.util.Objects.toString(net.mcreator.omnichef.procedures.ChefsDiaryGroupNameTextProcedure.execute(entity), "")), -82,
-					-98, 120, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_101", "120\n120"), -125, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_101", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_102", "120\n120"), -83, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_102", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_103", "120\n120"), -41, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_103", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_104", "120\n120"), -125, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_104", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_105", "120\n120"), -83, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_105", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_106", "120\n120"), -41, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_106", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_107", "120\n120"), -125, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_107", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_108", "120\n120"), -83, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_108", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_109", "120\n120"), -41, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_109", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_110", "120\n120"), 20, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_110", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_111", "120\n120"), 61, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_111", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_112", "120\n120"), 102, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_112", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_113", "120\n120"), 20, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_113", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_114", "120\n120"), 61, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_114", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_115", "120\n120"), 102, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_115", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_116", "120\n120"), 21, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_116", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label", java.util.Objects.toString(net.mcreator.omnichef.procedures.ChefsDiaryGroupNameTextProcedure.execute(entity), "")), -87,
+					-98, 71, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_101", "-\n-"), -125, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_101", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
 				0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_117", "120\n120"), 61, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_117", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_102", "-\n-"), -83, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_102", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
 				0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_118", "120\n120"), 102, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_118", 3947580.0).intValue() & 0xFFFFFF)), false,
-				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_103", "-\n-"), -41, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_103", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_104", "-\n-"), -125, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_104", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_105", "-\n-"), -83, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_105", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_106", "-\n-"), -41, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_106", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_107", "-\n-"), -125, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_107", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_108", "-\n-"), -83, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_108", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_109", "-\n-"), -41, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_109", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_110", "-\n-"), 20, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_110", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_111", "-\n-"), 61, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_111", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_112", "-\n-"), 102, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_112", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_113", "-\n-"), 20, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_113", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_114", "-\n-"), 61, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_114", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_115", "-\n-"), 102, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_115", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_116", "-\n-"), 21, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_116", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_117", "-\n-"), 61, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_117", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_118", "-\n-"), 102, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_118", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
+				0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_values_assume_one_perfectly_serv", "Values assume one perfectly served portion."), -113, 57, 94, 25,
 				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_values_assume_one_perfectly_serv", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 0, 0);
 		if (true)
@@ -2250,7 +2275,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:page", "Page 1 / 1"), 21, 65, this.leftPos, this.topPos, 79, 11,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:page", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:tier_progress", "tier_progress"), 4, -98, this.leftPos, this.topPos, 120, 9,
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:tier_progress", "Tier"), 4, -98, this.leftPos, this.topPos, 120, 9,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:tier_progress", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
 	}
 
@@ -2372,8 +2397,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}) {
 			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
 		this.addRenderableWidget(enhanced_image_button_bookmark_cyan);
@@ -2387,8 +2411,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}) {
 			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
 		this.addRenderableWidget(enhanced_image_button_bookmark_cyan_copy);
@@ -3051,8 +3074,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton green_bookmark;
 	private net.minecraft.client.gui.components.ImageButton gray_bookmark;
 	private net.minecraft.client.gui.components.ImageButton blue_bookmark;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan_copy;
 
 	private static net.minecraft.resources.ResourceLocation guiTools$buttonTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
 		if (value == null || value.isBlank())
@@ -3093,6 +3114,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	}
 
 	private static final boolean guiTools$advancedButtons = true;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan_copy;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon1;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon2;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon3;
