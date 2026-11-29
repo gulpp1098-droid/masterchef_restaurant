@@ -2671,10 +2671,19 @@
           "rightSlice": 14,
           "topSlice": 7,
           "bottomSlice": 14,
-          "clickParameters": [],
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "0.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
           "width": 21,
           "height": 21,
           "x": 226,
@@ -2703,10 +2712,19 @@
           "rightSlice": 14,
           "topSlice": 7,
           "bottomSlice": 14,
-          "clickParameters": [],
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta_copy",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
           "width": 21,
           "height": 21,
           "x": 249,
@@ -2735,10 +2753,19 @@
           "rightSlice": 14,
           "topSlice": 7,
           "bottomSlice": 14,
-          "clickParameters": [],
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta_copy_copy",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
           "width": 21,
           "height": 21,
           "x": 272,
@@ -2767,10 +2794,19 @@
           "rightSlice": 14,
           "topSlice": 7,
           "bottomSlice": 14,
-          "clickParameters": [],
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta_copy_copy_copy",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
           "width": 21,
           "height": 21,
           "x": 295,

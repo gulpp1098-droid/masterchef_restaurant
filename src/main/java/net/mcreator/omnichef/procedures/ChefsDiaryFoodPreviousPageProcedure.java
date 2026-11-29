@@ -34,7 +34,7 @@ public class ChefsDiaryFoodPreviousPageProcedure {
 			} else {
 				previousTier = currentTier - 1;
 				while (previousTier >= 0 && !foundTier) {
-					foodArray = GetFoodDataFromGroupTierProcedure.execute(world, previousTier, groupName);
+					foodArray = GetFilteredDiaryFoodDataProcedure.execute(world, entity, previousTier, groupName);
 					if (foodArray.size() > 0) {
 						{
 							OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);

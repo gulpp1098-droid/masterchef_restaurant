@@ -28,7 +28,7 @@ public class ChefsDiaryFoodNextPageProcedure {
 			databaseObject = ReadFoodDatabaseProcedure.execute(world);
 			groupObject = databaseObject.get(groupName).getAsJsonObject();
 			tierCount = groupObject.get("tier_count").getAsDouble();
-			foodArray = GetFoodDataFromGroupTierProcedure.execute(world, currentTier, groupName);
+			foodArray = GetFilteredDiaryFoodDataProcedure.execute(world, entity, currentTier, groupName);
 			if ((currentPage + 1) * 18 < foodArray.size()) {
 				{
 					OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
@@ -39,7 +39,7 @@ public class ChefsDiaryFoodNextPageProcedure {
 			} else {
 				nextTier = currentTier + 1;
 				while (nextTier < tierCount && !foundTier) {
-					foodArray = GetFoodDataFromGroupTierProcedure.execute(world, nextTier, groupName);
+					foodArray = GetFilteredDiaryFoodDataProcedure.execute(world, entity, nextTier, groupName);
 					if (foodArray.size() > 0) {
 						{
 							OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);

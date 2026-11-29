@@ -24,7 +24,7 @@ public class ChefsDiarySelectItemProcedure {
 		com.google.gson.JsonObject foodObject = new com.google.gson.JsonObject();
 		double foodIndex = 0;
 		if (!world.isClientSide()) {
-			foodArray = GetFoodDataFromGroupTierProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodTier, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodGroup);
+			foodArray = GetFilteredDiaryFoodDataProcedure.execute(world, entity, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodTier, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodGroup);
 			foodIndex = entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodPage * 18 + slotIndex;
 			if (foodIndex >= 0 && foodIndex < foodArray.size()) {
 				foodObject = foodArray.get((int) foodIndex).getAsJsonObject();

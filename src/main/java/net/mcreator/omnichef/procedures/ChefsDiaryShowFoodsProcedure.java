@@ -15,6 +15,7 @@ public class ChefsDiaryShowFoodsProcedure {
 				_vars.DiaryFoodGroup = "foods";
 				_vars.DiaryFoodTier = 0;
 				_vars.DiaryFoodPage = 0;
+				_vars.DiaryFoodFilter = 0;
 				_vars.markSyncDirty();
 			}
 			ChefsDiaryFoodTiersProcedure.execute(world, x, y, z, entity);
