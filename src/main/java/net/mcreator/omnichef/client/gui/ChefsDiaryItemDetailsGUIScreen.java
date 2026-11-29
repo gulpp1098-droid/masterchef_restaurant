@@ -1214,7 +1214,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -72), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked24) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.4f, 0.4f, 0.4f, 0.5f);
 						try {
 							guiGraphics.renderFakeItem(guiTools$displayStack24, this.leftPos + 13, this.topPos + -72);
 						} finally {
@@ -1239,7 +1239,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -46), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked25) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.4f, 0.4f, 0.4f, 0.5f);
 						try {
 							guiGraphics.renderFakeItem(guiTools$displayStack25, this.leftPos + 13, this.topPos + -46);
 						} finally {
@@ -1264,7 +1264,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -20), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked26) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.4f, 0.4f, 0.4f, 0.5f);
 						try {
 							guiGraphics.renderFakeItem(guiTools$displayStack26, this.leftPos + 13, this.topPos + -20);
 						} finally {
@@ -1289,7 +1289,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + 5), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked27) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.4f, 0.4f, 0.4f, 0.5f);
 						try {
 							guiGraphics.renderFakeItem(guiTools$displayStack27, this.leftPos + 13, this.topPos + 5);
 						} finally {
@@ -1314,7 +1314,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + 31), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked28) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.4f, 0.4f, 0.4f, 0.5f);
 						try {
 							guiGraphics.renderFakeItem(guiTools$displayStack28, this.leftPos + 13, this.topPos + 31);
 						} finally {
