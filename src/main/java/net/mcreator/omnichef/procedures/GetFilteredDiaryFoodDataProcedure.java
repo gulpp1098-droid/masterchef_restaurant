@@ -40,7 +40,7 @@ public class GetFilteredDiaryFoodDataProcedure {
 		for (int _i1 = 0; _i1 < (int) foodArray.size(); _i1++) {
 			foodObject = foodArray.get((int) index).getAsJsonObject();
 			foodID = foodObject.get("id").getAsString();
-			itemState = GetDiaryItemStateProcedure.execute(availableInputs, foodObject, foodStage, ingredientStage, foodID);
+			itemState = GetDiaryItemStateProcedure.execute(availableInputs, databaseObject, foodStage, ingredientStage, foodID);
 			if (itemState == entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodFilter) {
 				filteredArray.add(foodObject);
 			}
