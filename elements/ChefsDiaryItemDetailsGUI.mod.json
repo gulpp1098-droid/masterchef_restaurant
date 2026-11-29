@@ -37,7 +37,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 96,
-          "y": 64,
+          "y": 83,
           "locked": false
         }
       },
@@ -58,7 +58,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 122,
-          "y": 64,
+          "y": 83,
           "locked": false
         }
       },
@@ -79,7 +79,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 148,
-          "y": 64,
+          "y": 83,
           "locked": false
         }
       },
@@ -100,7 +100,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 96,
-          "y": 90,
+          "y": 109,
           "locked": false
         }
       },
@@ -121,7 +121,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 122,
-          "y": 90,
+          "y": 109,
           "locked": false
         }
       },
@@ -142,7 +142,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 148,
-          "y": 90,
+          "y": 109,
           "locked": false
         }
       },
@@ -163,7 +163,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 96,
-          "y": 117,
+          "y": 136,
           "locked": false
         }
       },
@@ -184,7 +184,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 122,
-          "y": 117,
+          "y": 136,
           "locked": false
         }
       },
@@ -205,7 +205,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 148,
-          "y": 117,
+          "y": 136,
           "locked": false
         }
       },
@@ -216,7 +216,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 95,
-          "y": 63,
+          "y": 82,
           "locked": false
         }
       },
@@ -227,7 +227,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 121,
-          "y": 63,
+          "y": 82,
           "locked": false
         }
       },
@@ -238,7 +238,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 147,
-          "y": 63,
+          "y": 82,
           "locked": false
         }
       },
@@ -249,7 +249,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 95,
-          "y": 89,
+          "y": 108,
           "locked": false
         }
       },
@@ -260,7 +260,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 121,
-          "y": 89,
+          "y": 108,
           "locked": false
         }
       },
@@ -271,7 +271,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 147,
-          "y": 89,
+          "y": 108,
           "locked": false
         }
       },
@@ -282,7 +282,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 95,
-          "y": 116,
+          "y": 135,
           "locked": false
         }
       },
@@ -293,7 +293,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 121,
-          "y": 116,
+          "y": 135,
           "locked": false
         }
       },
@@ -304,7 +304,7 @@
           "image": "itemslot_icon.png",
           "hoveredImage": "",
           "x": 147,
-          "y": 116,
+          "y": 135,
           "locked": false
         }
       },
@@ -512,6 +512,26 @@
       {
         "type": "sized_text_label",
         "data": {
+          "name": "sized_text_label_text_label_copy_copy_copy",
+          "text": "Requirements",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "fontScale": 100,
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": false,
+          "width": 120,
+          "height": 10,
+          "x": 73,
+          "y": 50,
+          "locked": false
+        }
+      },
+      {
+        "type": "sized_text_label",
+        "data": {
           "name": "sized_text_label_text_label",
           "text": "Item name",
           "color": {
@@ -546,26 +566,6 @@
           "height": 10,
           "x": 101,
           "y": 31,
-          "locked": false
-        }
-      },
-      {
-        "type": "sized_text_label",
-        "data": {
-          "name": "sized_text_label_text_label_copy_2",
-          "text": "Recipe: 1 / 1",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "fontScale": 100,
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
-          "width": 81,
-          "height": 10,
-          "x": 92,
-          "y": 141,
           "locked": false
         }
       },
@@ -638,10 +638,22 @@
         }
       },
       {
+        "type": "dynamic_image",
+        "data": {
+          "name": "dynamic_image_7",
+          "image": "crafting_icon.png",
+          "width": 80,
+          "height": 80,
+          "x": 90,
+          "y": 77,
+          "locked": false
+        }
+      },
+      {
         "type": "sized_text_label",
         "data": {
-          "name": "sized_text_label_text_label_copy_copy_copy",
-          "text": "Requirements",
+          "name": "sized_text_label_text_label_copy_2",
+          "text": "Recipe: 1 / 1",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -650,22 +662,10 @@
           "fontScale": 100,
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "width": 120,
+          "width": 81,
           "height": 10,
-          "x": 73,
-          "y": 50,
-          "locked": false
-        }
-      },
-      {
-        "type": "dynamic_image",
-        "data": {
-          "name": "dynamic_image_7",
-          "image": "crafting_icon.png",
-          "width": 80,
-          "height": 80,
-          "x": 90,
-          "y": 58,
+          "x": 92,
+          "y": 160,
           "locked": false
         }
       },
@@ -706,7 +706,7 @@
           "width": 12,
           "height": 12,
           "x": 177,
-          "y": 58,
+          "y": 77,
           "locked": false
         }
       },
@@ -747,7 +747,27 @@
           "width": 12,
           "height": 12,
           "x": 72,
-          "y": 58,
+          "y": 77,
+          "locked": false
+        }
+      },
+      {
+        "type": "sized_text_label",
+        "data": {
+          "name": "sized_text_label_text_label_copy_copy_copy_copy_copy_2",
+          "text": "Unlocks 4 new recipes",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "fontScale": 100,
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": false,
+          "width": 120,
+          "height": 10,
+          "x": 72,
+          "y": 182,
           "locked": false
         }
       },
@@ -767,27 +787,7 @@
           "width": 120,
           "height": 10,
           "x": 72,
-          "y": 153,
-          "locked": false
-        }
-      },
-      {
-        "type": "sized_text_label",
-        "data": {
-          "name": "sized_text_label_text_label_copy_copy_copy_copy_copy",
-          "text": "Used in 27 dishes",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "fontScale": 100,
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
-          "width": 120,
-          "height": 10,
-          "x": 221,
-          "y": 22,
+          "y": 172,
           "locked": false
         }
       },
@@ -815,8 +815,8 @@
       {
         "type": "sized_text_label",
         "data": {
-          "name": "sized_text_label_text_label_copy_copy_copy_copy_copy_2",
-          "text": "Unlocks 4 new recipes",
+          "name": "sized_text_label_text_label_copy_copy_copy_copy_copy",
+          "text": "Used in 27 dishes",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -827,8 +827,8 @@
           "tooltipWhenTruncated": false,
           "width": 120,
           "height": 10,
-          "x": 72,
-          "y": 163,
+          "x": 221,
+          "y": 22,
           "locked": false
         }
       },
@@ -1153,7 +1153,7 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
           "name": "dependent_row_0",
           "text": "Need 1 to Unlock",
@@ -1162,10 +1162,18 @@
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "ELLIPSIS",
           "tooltipWhenTruncated": true,
-          "width": 120,
+          "multilineStateKey": false,
+          "width": 95,
           "height": 10,
           "x": 250,
           "y": 54,
@@ -1173,7 +1181,7 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
           "name": "dependent_row_1",
           "text": "Need 1 to Unlock",
@@ -1182,10 +1190,18 @@
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "ELLIPSIS",
           "tooltipWhenTruncated": true,
-          "width": 120,
+          "multilineStateKey": false,
+          "width": 95,
           "height": 10,
           "x": 250,
           "y": 79,
@@ -1193,7 +1209,7 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
           "name": "dependent_row_2",
           "text": "Need 1 to Unlock",
@@ -1202,10 +1218,18 @@
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "ELLIPSIS",
           "tooltipWhenTruncated": true,
-          "width": 120,
+          "multilineStateKey": false,
+          "width": 95,
           "height": 10,
           "x": 250,
           "y": 105,
@@ -1213,7 +1237,7 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
           "name": "dependent_row_3",
           "text": "Need 1 to Unlock",
@@ -1222,10 +1246,18 @@
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "ELLIPSIS",
           "tooltipWhenTruncated": true,
-          "width": 120,
+          "multilineStateKey": false,
+          "width": 95,
           "height": 10,
           "x": 250,
           "y": 130,
@@ -1233,7 +1265,7 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
           "name": "dependent_row_4",
           "text": "Need 1 to Unlock",
@@ -1242,10 +1274,18 @@
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "ELLIPSIS",
           "tooltipWhenTruncated": true,
-          "width": 120,
+          "multilineStateKey": false,
+          "width": 95,
           "height": 10,
           "x": 250,
           "y": 155,
@@ -1540,6 +1580,34 @@
           "height": 15,
           "x": 221,
           "y": 177,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "recipe_stations",
+          "text": "Requires: Furnace\n",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "ELLIPSIS",
+          "tooltipWhenTruncated": false,
+          "multilineStateKey": false,
+          "width": 120,
+          "height": 10,
+          "x": 73,
+          "y": 60,
           "locked": false
         }
       }

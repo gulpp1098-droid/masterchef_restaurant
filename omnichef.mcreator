@@ -16659,6 +16659,10 @@
           {
             "name": "displayData",
             "type": "jsonobject"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ],
         "return_type": "itemstack",

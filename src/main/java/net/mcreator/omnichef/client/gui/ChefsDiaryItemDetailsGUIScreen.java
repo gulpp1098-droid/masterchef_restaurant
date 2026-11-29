@@ -59,30 +59,40 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 		super.render(guiGraphics, mouseX, mouseY, partialTicks);
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
-			String guiTools$sizedLabelText9 = menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock");
-			if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + -66 && mouseY < this.topPos + -56 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText9, 120, 1.00F))
+			String guiTools$sizedLabelText9 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1");
+			if (true && mouseX >= this.leftPos + 32 && mouseX < this.leftPos + 100 && mouseY >= this.topPos + 60 && mouseY < this.topPos + 70 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText9, 68, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText9), mouseX, mouseY);
-			String guiTools$sizedLabelText10 = menu.getMenuState(0, "gui_tools:sized:dependent_row_1", "Need 1 to Unlock");
-			if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + -41 && mouseY < this.topPos + -31 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText10, 120, 1.00F))
-				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText10), mouseX, mouseY);
-			String guiTools$sizedLabelText11 = menu.getMenuState(0, "gui_tools:sized:dependent_row_2", "Need 1 to Unlock");
-			if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + -15 && mouseY < this.topPos + -5 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText11, 120, 1.00F))
-				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText11), mouseX, mouseY);
-			String guiTools$sizedLabelText12 = menu.getMenuState(0, "gui_tools:sized:dependent_row_3", "Need 1 to Unlock");
-			if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 10 && mouseY < this.topPos + 20 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText12, 120, 1.00F))
-				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText12), mouseX, mouseY);
-			String guiTools$sizedLabelText13 = menu.getMenuState(0, "gui_tools:sized:dependent_row_4", "Need 1 to Unlock");
-			if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 35 && mouseY < this.topPos + 45 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText13, 120, 1.00F))
-				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText13), mouseX, mouseY);
-			String guiTools$sizedLabelText14 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1");
-			if (true && mouseX >= this.leftPos + 32 && mouseX < this.leftPos + 100 && mouseY >= this.topPos + 60 && mouseY < this.topPos + 70 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText14, 68, 1.00F))
-				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText14), mouseX, mouseY);
+		}
+		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -66 && mouseY < this.topPos + -56) {
+			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock");
+			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
+				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
+		}
+		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -41 && mouseY < this.topPos + -31) {
+			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_1", "Need 1 to Unlock");
+			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
+				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
+		}
+		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -15 && mouseY < this.topPos + -5) {
+			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_2", "Need 1 to Unlock");
+			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
+				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
+		}
+		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + 10 && mouseY < this.topPos + 20) {
+			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_3", "Need 1 to Unlock");
+			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
+				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
+		}
+		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + 35 && mouseY < this.topPos + 45) {
+			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_4", "Need 1 to Unlock");
+			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
+				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
 		}
 		guiTools$itemDisplayTooltips : {
 			guiTools$itemDisplayTooltip0 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip0;
-				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -56 || mouseY >= this.topPos + -40)
+				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -37 || mouseY >= this.topPos + -21)
 					break guiTools$itemDisplayTooltip0;
 				boolean guiTools$displayMasked0 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack0 = menu.getMenuState(3, "1", net.minecraft.world.item.ItemStack.EMPTY);
@@ -93,7 +103,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip1 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip1;
-				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -56 || mouseY >= this.topPos + -40)
+				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -37 || mouseY >= this.topPos + -21)
 					break guiTools$itemDisplayTooltip1;
 				boolean guiTools$displayMasked1 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack1 = menu.getMenuState(3, "2", net.minecraft.world.item.ItemStack.EMPTY);
@@ -104,7 +114,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip2 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip2;
-				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -56 || mouseY >= this.topPos + -40)
+				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -37 || mouseY >= this.topPos + -21)
 					break guiTools$itemDisplayTooltip2;
 				boolean guiTools$displayMasked2 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack2 = menu.getMenuState(3, "3", net.minecraft.world.item.ItemStack.EMPTY);
@@ -115,7 +125,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip3 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip3;
-				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -30 || mouseY >= this.topPos + -14)
+				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -11 || mouseY >= this.topPos + 5)
 					break guiTools$itemDisplayTooltip3;
 				boolean guiTools$displayMasked3 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack3 = menu.getMenuState(3, "4", net.minecraft.world.item.ItemStack.EMPTY);
@@ -126,7 +136,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip4 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip4;
-				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -30 || mouseY >= this.topPos + -14)
+				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -11 || mouseY >= this.topPos + 5)
 					break guiTools$itemDisplayTooltip4;
 				boolean guiTools$displayMasked4 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack4 = menu.getMenuState(3, "5", net.minecraft.world.item.ItemStack.EMPTY);
@@ -137,7 +147,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip5 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip5;
-				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -30 || mouseY >= this.topPos + -14)
+				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -11 || mouseY >= this.topPos + 5)
 					break guiTools$itemDisplayTooltip5;
 				boolean guiTools$displayMasked5 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack5 = menu.getMenuState(3, "6", net.minecraft.world.item.ItemStack.EMPTY);
@@ -148,7 +158,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip6 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip6;
-				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -3 || mouseY >= this.topPos + 13)
+				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + 16 || mouseY >= this.topPos + 32)
 					break guiTools$itemDisplayTooltip6;
 				boolean guiTools$displayMasked6 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack6 = menu.getMenuState(3, "7", net.minecraft.world.item.ItemStack.EMPTY);
@@ -159,7 +169,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip7 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip7;
-				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -3 || mouseY >= this.topPos + 13)
+				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + 16 || mouseY >= this.topPos + 32)
 					break guiTools$itemDisplayTooltip7;
 				boolean guiTools$displayMasked7 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack7 = menu.getMenuState(3, "8", net.minecraft.world.item.ItemStack.EMPTY);
@@ -170,7 +180,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip8 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip8;
-				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -3 || mouseY >= this.topPos + 13)
+				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + 16 || mouseY >= this.topPos + 32)
 					break guiTools$itemDisplayTooltip8;
 				boolean guiTools$displayMasked8 = !(false);
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack8 = menu.getMenuState(3, "9", net.minecraft.world.item.ItemStack.EMPTY);
@@ -375,17 +385,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked0 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -37), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked0) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -118, this.topPos + -56);
+							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -118, this.topPos + -37);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -118, this.topPos + -56);
+						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -118, this.topPos + -37);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -400,17 +410,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked1 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -37), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked1) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -92, this.topPos + -56);
+							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -92, this.topPos + -37);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -92, this.topPos + -56);
+						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -92, this.topPos + -37);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -425,17 +435,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked2 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -37), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked2) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -66, this.topPos + -56);
+							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -66, this.topPos + -37);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -66, this.topPos + -56);
+						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -66, this.topPos + -37);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -450,17 +460,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked3 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -11), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked3) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + -118, this.topPos + -30);
+							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + -118, this.topPos + -11);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + -118, this.topPos + -30);
+						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + -118, this.topPos + -11);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -475,17 +485,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked4 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -11), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked4) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + -92, this.topPos + -30);
+							guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + -92, this.topPos + -11);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + -92, this.topPos + -30);
+						guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + -92, this.topPos + -11);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -500,17 +510,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked5 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -11), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked5) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + -66, this.topPos + -30);
+							guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + -66, this.topPos + -11);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + -66, this.topPos + -30);
+						guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + -66, this.topPos + -11);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -525,17 +535,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked6 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + 16), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked6) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + -118, this.topPos + -3);
+							guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + -118, this.topPos + 16);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + -118, this.topPos + -3);
+						guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + -118, this.topPos + 16);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -550,17 +560,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked7 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + 16), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked7) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + -92, this.topPos + -3);
+							guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + -92, this.topPos + 16);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + -92, this.topPos + -3);
+						guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + -92, this.topPos + 16);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -575,17 +585,17 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked8 = !(false);
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + 16), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
 					if (guiTools$displayMasked8) {
 						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
 						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + -66, this.topPos + -3);
+							guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + -66, this.topPos + 16);
 						} finally {
 							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
 						}
 					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + -66, this.topPos + -3);
+						guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + -66, this.topPos + 16);
 					}
 				} finally {
 					guiGraphics.pose().popPose();
@@ -721,7 +731,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				int guiTools$visibleHeight = 80;
 				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/crafting_icon.png"));
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
-					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + -124 + guiTools$xOffset, this.topPos + -62 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 80, 80);
+					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + -124 + guiTools$xOffset, this.topPos + -43 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 80, 80);
 			}
 			guiTools$advancedImage0 : {
 				if (button_small_arrow_right.visible) {
@@ -730,7 +740,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					int guiTools$visibleWidth = 12;
 					int guiTools$visibleHeight = 12;
 					button_small_arrow_right.setX(this.leftPos + -37 + guiTools$xOffset);
-					button_small_arrow_right.setY(this.topPos + -62 + guiTools$yOffset);
+					button_small_arrow_right.setY(this.topPos + -43 + guiTools$yOffset);
 					button_small_arrow_right.setWidth(guiTools$visibleWidth);
 					button_small_arrow_right.setHeight(guiTools$visibleHeight);
 					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_right.png");
@@ -742,7 +752,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
 					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
-						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -37 + guiTools$xOffset, this.topPos + -62 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 12, 12);
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -37 + guiTools$xOffset, this.topPos + -43 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 12, 12);
 					}
 				}
 			}
@@ -753,7 +763,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					int guiTools$visibleWidth = 12;
 					int guiTools$visibleHeight = 12;
 					button_small_arrow_left.setX(this.leftPos + -142 + guiTools$xOffset);
-					button_small_arrow_left.setY(this.topPos + -62 + guiTools$yOffset);
+					button_small_arrow_left.setY(this.topPos + -43 + guiTools$yOffset);
 					button_small_arrow_left.setWidth(guiTools$visibleWidth);
 					button_small_arrow_left.setHeight(guiTools$visibleHeight);
 					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_left.png");
@@ -765,7 +775,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
 					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
-						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -142 + guiTools$xOffset, this.topPos + -62 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 12, 12);
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -142 + guiTools$xOffset, this.topPos + -43 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 12, 12);
 					}
 				}
 			}
@@ -780,16 +790,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + -140), (1.0F - 1.5f) * (this.topPos + -98), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked9) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack9, this.leftPos + -140, this.topPos + -98);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack9, this.leftPos + -140, this.topPos + -98);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack9, this.leftPos + -140, this.topPos + -98);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -885,16 +886,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -72), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked10) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack10, this.leftPos + 13, this.topPos + -72);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack10, this.leftPos + 13, this.topPos + -72);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack10, this.leftPos + 13, this.topPos + -72);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -910,16 +902,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -46), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked11) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack11, this.leftPos + 13, this.topPos + -46);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack11, this.leftPos + 13, this.topPos + -46);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack11, this.leftPos + 13, this.topPos + -46);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -935,16 +918,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -20), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked12) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack12, this.leftPos + 13, this.topPos + -20);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack12, this.leftPos + 13, this.topPos + -20);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack12, this.leftPos + 13, this.topPos + -20);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -960,16 +934,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + 5), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked13) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack13, this.leftPos + 13, this.topPos + 5);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack13, this.leftPos + 13, this.topPos + 5);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack13, this.leftPos + 13, this.topPos + 5);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -985,16 +950,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + 31), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked14) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack14, this.leftPos + 13, this.topPos + 31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack14, this.leftPos + 13, this.topPos + 31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack14, this.leftPos + 13, this.topPos + 31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1010,16 +966,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked15) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack15, this.leftPos + -118, this.topPos + -56);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack15, this.leftPos + -118, this.topPos + -56);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack15, this.leftPos + -118, this.topPos + -56);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1035,16 +982,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked16) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack16, this.leftPos + -92, this.topPos + -56);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack16, this.leftPos + -92, this.topPos + -56);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack16, this.leftPos + -92, this.topPos + -56);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1060,16 +998,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked17) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack17, this.leftPos + -66, this.topPos + -56);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack17, this.leftPos + -66, this.topPos + -56);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack17, this.leftPos + -66, this.topPos + -56);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1085,16 +1014,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked18) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -118, this.topPos + -30);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -118, this.topPos + -30);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -118, this.topPos + -30);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1110,16 +1030,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked19) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -92, this.topPos + -30);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -92, this.topPos + -30);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -92, this.topPos + -30);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1135,16 +1046,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked20) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -66, this.topPos + -30);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -66, this.topPos + -30);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -66, this.topPos + -30);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1160,16 +1062,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked21) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -118, this.topPos + -3);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -118, this.topPos + -3);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -118, this.topPos + -3);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1185,16 +1078,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked22) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -92, this.topPos + -3);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -92, this.topPos + -3);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -92, this.topPos + -3);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1210,16 +1094,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked23) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.8f, 0.0f, 0.0f, 0.5f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -66, this.topPos + -3);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -66, this.topPos + -3);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -66, this.topPos + -3);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1288,41 +1163,59 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label", "Item name"), -113, -98, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy", "Requirements"), -141, -70, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy", "Tier and type"), -113, -89, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label", "Item name"), -113, -98, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_2", "Recipe: 1 / 1"), -122, 21, 81, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy", "Tier and type"), -113, -89, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy", "State"), -113, -80, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy", "State"), -113, -80, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy", "Requirements"), -141, -70, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_2", "Recipe: 1 / 1"), -122, 40, 81,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy", "Cooking ingredient only"), -142, 33, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy_2", "Unlocks 4 new recipes"), -142, 62, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy_copy_copy_copy_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy", "Used in 27 dishes"), 7, -98, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy", "Cooking ingredient only"), -142, 52, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy_copy_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy_2", "Unlocks 4 new recipes"), -142, 43, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy", "Used in 27 dishes"), 7, -98, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy_copy_copy_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy_copy", "Name of filter"), 7, -88, 120, -12829636, false, 1.00F, 0);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy_copy", "Name of filter"), 7, -88, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy_copy_copy_copy_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock"), 36, -66, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1"), 32, 60, 68,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_page_1_1", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:dependent_row_1", "Need 1 to Unlock"), 36, -41, 120, -12829636, false, 1.00F, 2);
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock"), 36, -66, this.leftPos, this.topPos, 95, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:dependent_row_0", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:dependent_row_2", "Need 1 to Unlock"), 36, -15, 120, -12829636, false, 1.00F, 2);
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:dependent_row_1", "Need 1 to Unlock"), 36, -41, this.leftPos, this.topPos, 95, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:dependent_row_1", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:dependent_row_3", "Need 1 to Unlock"), 36, 10, 120, -12829636, false, 1.00F, 2);
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:dependent_row_2", "Need 1 to Unlock"), 36, -15, this.leftPos, this.topPos, 95, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:dependent_row_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:dependent_row_4", "Need 1 to Unlock"), 36, 35, 120, -12829636, false, 1.00F, 2);
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:dependent_row_3", "Need 1 to Unlock"), 36, 10, this.leftPos, this.topPos, 95, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:dependent_row_3", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1"), 32, 60, 68, -12829636, false, 1.00F, 2);
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:dependent_row_4", "Need 1 to Unlock"), 36, 35, this.leftPos, this.topPos, 95, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:dependent_row_4", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:recipe_stations", "Requires: Furnace\n"), -141, -60, this.leftPos, this.topPos, 120, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:recipe_stations", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");
 	}
 
 	@Override
 	public void init() {
 		super.init();
-		imagebutton_itemslot_icon = new ImageButton(this.leftPos + -119, this.topPos + -57, 18, 18,
+		imagebutton_itemslot_icon = new ImageButton(this.leftPos + -119, this.topPos + -38, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1331,7 +1224,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon);
-		imagebutton_itemslot_icon_copy = new ImageButton(this.leftPos + -93, this.topPos + -57, 18, 18,
+		imagebutton_itemslot_icon_copy = new ImageButton(this.leftPos + -93, this.topPos + -38, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1340,7 +1233,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy);
-		imagebutton_itemslot_icon_copy_2 = new ImageButton(this.leftPos + -67, this.topPos + -57, 18, 18,
+		imagebutton_itemslot_icon_copy_2 = new ImageButton(this.leftPos + -67, this.topPos + -38, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1349,7 +1242,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy_2);
-		imagebutton_itemslot_icon_copy_3 = new ImageButton(this.leftPos + -119, this.topPos + -31, 18, 18,
+		imagebutton_itemslot_icon_copy_3 = new ImageButton(this.leftPos + -119, this.topPos + -12, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1358,7 +1251,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy_3);
-		imagebutton_itemslot_icon_copy_4 = new ImageButton(this.leftPos + -93, this.topPos + -31, 18, 18,
+		imagebutton_itemslot_icon_copy_4 = new ImageButton(this.leftPos + -93, this.topPos + -12, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1367,7 +1260,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy_4);
-		imagebutton_itemslot_icon_copy_5 = new ImageButton(this.leftPos + -67, this.topPos + -31, 18, 18,
+		imagebutton_itemslot_icon_copy_5 = new ImageButton(this.leftPos + -67, this.topPos + -12, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1376,7 +1269,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy_5);
-		imagebutton_itemslot_icon_copy_6 = new ImageButton(this.leftPos + -119, this.topPos + -4, 18, 18,
+		imagebutton_itemslot_icon_copy_6 = new ImageButton(this.leftPos + -119, this.topPos + 15, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1385,7 +1278,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy_6);
-		imagebutton_itemslot_icon_copy_7 = new ImageButton(this.leftPos + -93, this.topPos + -4, 18, 18,
+		imagebutton_itemslot_icon_copy_7 = new ImageButton(this.leftPos + -93, this.topPos + 15, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1394,7 +1287,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(imagebutton_itemslot_icon_copy_7);
-		imagebutton_itemslot_icon_copy_8 = new ImageButton(this.leftPos + -67, this.topPos + -4, 18, 18,
+		imagebutton_itemslot_icon_copy_8 = new ImageButton(this.leftPos + -67, this.topPos + 15, 18, 18,
 				new WidgetSprites(ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 				}) {
 			@Override
@@ -1574,7 +1467,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy_copy);
-		button_small_arrow_right = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -37, this.topPos + -62, 12, 12, new net.minecraft.client.gui.components.WidgetSprites(
+		button_small_arrow_right = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -37, this.topPos + -43, 12, 12, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_right.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_right.png")), e -> {
 					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
 					int y = ChefsDiaryItemDetailsGUIScreen.this.y;
@@ -1588,7 +1481,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(button_small_arrow_right);
-		button_small_arrow_left = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -142, this.topPos + -62, 12, 12, new net.minecraft.client.gui.components.WidgetSprites(
+		button_small_arrow_left = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -142, this.topPos + -43, 12, 12, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_left.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_left.png")), e -> {
 					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
 					int y = ChefsDiaryItemDetailsGUIScreen.this.y;
@@ -1671,6 +1564,98 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				high = middle - 1;
 		}
 		return value.substring(0, low).stripTrailing() + ellipsis;
+	}
+
+	private record GuiToolsAdvancedTextLine(String text, boolean justify) {
+	}
+
+	private static java.util.List<GuiToolsAdvancedTextLine> guiTools$advancedTextLines(net.minecraft.client.gui.Font font, String text, int width, boolean wrap, String style) {
+		java.util.List<GuiToolsAdvancedTextLine> lines = new java.util.ArrayList<>();
+		String value = text == null ? "" : text.replace("\r", "");
+		if (!wrap) {
+			lines.add(new GuiToolsAdvancedTextLine(value.replace('\n', ' '), false));
+			return lines;
+		}
+		for (String paragraph : value.split("\n", -1)) {
+			String line = "";
+			for (String word : paragraph.split("\\s+")) {
+				String candidate = line.isEmpty() ? word : line + " " + word;
+				if (!line.isEmpty() && font.width(style + candidate) > width) {
+					lines.add(new GuiToolsAdvancedTextLine(line, true));
+					line = word;
+				} else
+					line = candidate;
+			}
+			lines.add(new GuiToolsAdvancedTextLine(line, false));
+		}
+		return lines;
+	}
+
+	private static boolean guiTools$advancedTextTruncated(net.minecraft.client.gui.Font font, String text, int width, int height, float scale, boolean wrap, String style) {
+		int w = Math.max(1, (int) (width / scale)), h = Math.max(1, (int) (height / scale));
+		java.util.List<GuiToolsAdvancedTextLine> lines = guiTools$advancedTextLines(font, text, w, wrap, style);
+		return (lines.size() - 1) * (font.lineHeight + 1) + font.lineHeight > h || lines.stream().anyMatch(line -> font.width(style + line.text()) > w);
+	}
+
+	private static String guiTools$advancedTextEllipsis(net.minecraft.client.gui.Font font, String line, int width, String style) {
+		if (font.width(style + line) <= width)
+			return line;
+		if (font.width(style + "…") > width)
+			return "";
+		if (line.endsWith("…"))
+			line = line.substring(0, line.length() - 1);
+		while (!line.isEmpty() && font.width(style + line + "…") > width)
+			line = line.substring(0, line.offsetByCodePoints(line.length(), -1));
+		return line.stripTrailing() + "…";
+	}
+
+	private static void guiTools$renderAdvancedText(net.minecraft.client.gui.GuiGraphics graphics, net.minecraft.client.gui.Font font, String text, int x, int y, int left, int top, int boxWidth, int boxHeight, int color, boolean shadow, float scale,
+			boolean wrap, int overflow, int alignment, int vertical, String style) {
+		if (boxWidth <= 0 || boxHeight <= 0 || scale <= 0)
+			return;
+		int width = Math.max(1, (int) (boxWidth / scale)), height = Math.max(1, (int) (boxHeight / scale));
+		int step = font.lineHeight + 1;
+		java.util.List<GuiToolsAdvancedTextLine> lines = guiTools$advancedTextLines(font, text, width, wrap, style);
+		int limit = Math.max(1, (height + 1) / step);
+		boolean hidden = lines.size() > limit;
+		if (overflow == 2) {
+			if (hidden)
+				lines = new java.util.ArrayList<>(lines.subList(0, limit));
+			for (int i = 0; i < lines.size(); i++) {
+				String line = lines.get(i).text();
+				if (hidden && i == lines.size() - 1)
+					line += "…";
+				String fitted = guiTools$advancedTextEllipsis(font, line, width, style);
+				lines.set(i, new GuiToolsAdvancedTextLine(fitted, lines.get(i).justify() && fitted.equals(line) && !(hidden && i == lines.size() - 1)));
+			}
+		}
+		int free = Math.max(0, height - ((lines.size() - 1) * step + font.lineHeight));
+		int currentY = vertical == 1 ? free / 2 : vertical == 2 ? free : 0;
+		if (overflow != 0)
+			graphics.enableScissor(left + x, top + y, left + x + boxWidth, top + y + boxHeight);
+		graphics.pose().pushPose();
+		try {
+			graphics.pose().translate(x, y, 0F);
+			graphics.pose().scale(scale, scale, 1F);
+			for (GuiToolsAdvancedTextLine entry : lines) {
+				String line = entry.text();
+				int remaining = width - font.width(style + line);
+				int currentX = alignment == 1 ? remaining : alignment == 2 ? remaining / 2 : 0;
+				boolean justify = alignment == 3 && entry.justify() && remaining > 0 && line.contains(" ");
+				String[] words = justify ? line.split(" ") : new String[]{line};
+				int advance = 0;
+				for (int i = 0; i < words.length; i++) {
+					int px = currentX + advance + (justify ? (int) Math.round((double) remaining * i / (words.length - 1)) : 0);
+					graphics.drawString(font, style + words[i], px, currentY, color, shadow);
+					advance += font.width(style + words[i] + " ");
+				}
+				currentY += step;
+			}
+		} finally {
+			graphics.pose().popPose();
+			if (overflow != 0)
+				graphics.disableScissor();
+		}
 	}
 
 	private static final boolean guiTools$enhancedImageButton = true;
