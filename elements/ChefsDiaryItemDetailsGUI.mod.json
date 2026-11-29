@@ -210,105 +210,6 @@
         }
       },
       {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 95,
-          "y": 82,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 121,
-          "y": 82,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_2",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 147,
-          "y": 82,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_3",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 95,
-          "y": 108,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_4",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 121,
-          "y": 108,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_5",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 147,
-          "y": 108,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_6",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 95,
-          "y": 135,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_7",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 121,
-          "y": 135,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_8",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 147,
-          "y": 135,
-          "locked": false
-        }
-      },
-      {
         "type": "component_folder",
         "data": {
           "name": "Bookmarks",
@@ -1170,61 +1071,6 @@
         }
       },
       {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_9",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 226,
-          "y": 47,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_3_copy",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 226,
-          "y": 73,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_6_copy",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 226,
-          "y": 99,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_copy",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 226,
-          "y": 124,
-          "locked": false
-        }
-      },
-      {
-        "type": "imagebutton",
-        "data": {
-          "name": "imagebutton_itemslot_icon_copy_4_copy",
-          "image": "itemslot_icon.png",
-          "hoveredImage": "",
-          "x": 226,
-          "y": 150,
-          "locked": false
-        }
-      },
-      {
         "type": "advanced_text",
         "data": {
           "name": "dependent_row_0",
@@ -1785,6 +1631,678 @@
           "scale": 100,
           "x": 227,
           "y": 151,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "15.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 95,
+          "y": 82,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "16.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_2",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 121,
+          "y": 82,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "17.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_3",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 147,
+          "y": 82,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "18.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "4.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_4",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 95,
+          "y": 108,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "19.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "5.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_5",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 121,
+          "y": 108,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "20.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "6.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_6",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 147,
+          "y": 108,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "21.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "7.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_7",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 95,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "22.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "8.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_8",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 121,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "23.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "9.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_9",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 147,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "10.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "24.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_10",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 226,
+          "y": 47,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "11.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "25.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_11",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 226,
+          "y": 73,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "12.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "26.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_12",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 226,
+          "y": 99,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "13.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "27.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_13",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 226,
+          "y": 124,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "itemslot_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [
+            {
+              "name": "normalDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "14.0",
+              "variableName": "RestaurantID"
+            },
+            {
+              "name": "maskedDisplayID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "28.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_itemslot_icon_14",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryOpenRelatedItem",
+          "width": 18,
+          "height": 18,
+          "x": 226,
+          "y": 150,
           "locked": false
         }
       }
