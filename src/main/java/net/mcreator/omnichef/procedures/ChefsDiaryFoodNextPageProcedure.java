@@ -6,7 +6,7 @@ import net.minecraft.world.entity.Entity;
 import net.mcreator.omnichef.network.OmnichefModVariables;
 
 public class ChefsDiaryFoodNextPageProcedure {
-	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+	public static void execute(LevelAccessor world, Entity entity) {
 		if (entity == null)
 			return;
 		double currentTier = 0;
@@ -35,7 +35,7 @@ public class ChefsDiaryFoodNextPageProcedure {
 					_vars.DiaryFoodPage = entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodPage + 1;
 					_vars.markSyncDirty();
 				}
-				ChefsDiaryFoodTiersProcedure.execute(world, x, y, z, entity);
+				FillChefsDiaryFoodTierProcedure.execute(world, entity);
 			} else {
 				nextTier = currentTier + 1;
 				while (nextTier < tierCount && !foundTier) {
@@ -53,7 +53,7 @@ public class ChefsDiaryFoodNextPageProcedure {
 					}
 				}
 				if (foundTier) {
-					ChefsDiaryFoodTiersProcedure.execute(world, x, y, z, entity);
+					FillChefsDiaryFoodTierProcedure.execute(world, entity);
 				}
 			}
 		}

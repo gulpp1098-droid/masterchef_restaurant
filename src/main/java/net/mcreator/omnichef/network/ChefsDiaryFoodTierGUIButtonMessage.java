@@ -50,11 +50,11 @@ public record ChefsDiaryFoodTierGUIButtonMessage(int buttonID, int x, int y, int
 			return;
 		if (buttonID == 0) {
 
-			ChefsDiaryFoodPreviousPageProcedure.execute(world, x, y, z, entity);
+			ChefsDiaryFoodPreviousPageProcedure.execute(world, entity);
 		}
 		if (buttonID == 1) {
 
-			ChefsDiaryFoodNextPageProcedure.execute(world, x, y, z, entity);
+			ChefsDiaryFoodNextPageProcedure.execute(world, entity);
 		}
 
 		guiTools$enhancedImageButton : {
