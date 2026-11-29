@@ -850,49 +850,100 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().popPose();
 				}
 			}
-			if (enhanced_image_button_bookmark_magenta.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta.getX() && mouseY >= enhanced_image_button_bookmark_magenta.getY() && mouseX < enhanced_image_button_bookmark_magenta.getX() + 21
-						&& mouseY < enhanced_image_button_bookmark_magenta.getY() + 21;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta.getX(), enhanced_image_button_bookmark_magenta.getY(), 0, 0, 21, 21, 21, 21);
+			guiTools$advancedImage2 : {
+				if (enhanced_image_button_bookmark_magenta.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 21;
+					enhanced_image_button_bookmark_magenta.setX(this.leftPos + 12 + guiTools$xOffset);
+					enhanced_image_button_bookmark_magenta.setY(this.topPos + 86 + guiTools$yOffset);
+					enhanced_image_button_bookmark_magenta.setWidth(guiTools$visibleWidth);
+					enhanced_image_button_bookmark_magenta.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta.getX() && mouseY >= enhanced_image_button_bookmark_magenta.getY()
+							&& mouseX < enhanced_image_button_bookmark_magenta.getX() + enhanced_image_button_bookmark_magenta.getWidth() && mouseY < enhanced_image_button_bookmark_magenta.getY() + enhanced_image_button_bookmark_magenta.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 12 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21);
+					}
+				}
 			}
-			if (enhanced_image_button_bookmark_magenta_copy.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy.getY() && mouseX < enhanced_image_button_bookmark_magenta_copy.getX() + 21
-						&& mouseY < enhanced_image_button_bookmark_magenta_copy.getY() + 21;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta_copy.getX(), enhanced_image_button_bookmark_magenta_copy.getY(), 0, 0, 21, 21, 21, 21);
+			guiTools$advancedImage3 : {
+				if (enhanced_image_button_bookmark_magenta_copy.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 21;
+					enhanced_image_button_bookmark_magenta_copy.setX(this.leftPos + 35 + guiTools$xOffset);
+					enhanced_image_button_bookmark_magenta_copy.setY(this.topPos + 86 + guiTools$yOffset);
+					enhanced_image_button_bookmark_magenta_copy.setWidth(guiTools$visibleWidth);
+					enhanced_image_button_bookmark_magenta_copy.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy.getY()
+							&& mouseX < enhanced_image_button_bookmark_magenta_copy.getX() + enhanced_image_button_bookmark_magenta_copy.getWidth()
+							&& mouseY < enhanced_image_button_bookmark_magenta_copy.getY() + enhanced_image_button_bookmark_magenta_copy.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 35 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21);
+					}
+				}
 			}
-			if (enhanced_image_button_bookmark_magenta_copy_copy.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy.getY()
-						&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy.getX() + 21 && mouseY < enhanced_image_button_bookmark_magenta_copy_copy.getY() + 21;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta_copy_copy.getX(), enhanced_image_button_bookmark_magenta_copy_copy.getY(), 0, 0, 21, 21, 21, 21);
+			guiTools$advancedImage4 : {
+				if (enhanced_image_button_bookmark_magenta_copy_copy.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 21;
+					enhanced_image_button_bookmark_magenta_copy_copy.setX(this.leftPos + 58 + guiTools$xOffset);
+					enhanced_image_button_bookmark_magenta_copy_copy.setY(this.topPos + 86 + guiTools$yOffset);
+					enhanced_image_button_bookmark_magenta_copy_copy.setWidth(guiTools$visibleWidth);
+					enhanced_image_button_bookmark_magenta_copy_copy.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy.getY()
+							&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy.getX() + enhanced_image_button_bookmark_magenta_copy_copy.getWidth()
+							&& mouseY < enhanced_image_button_bookmark_magenta_copy_copy.getY() + enhanced_image_button_bookmark_magenta_copy_copy.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 58 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21);
+					}
+				}
 			}
-			if (enhanced_image_button_bookmark_magenta_copy_copy_copy.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getY()
-						&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() + 21 && mouseY < enhanced_image_button_bookmark_magenta_copy_copy_copy.getY() + 21;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta_copy_copy_copy.getX(), enhanced_image_button_bookmark_magenta_copy_copy_copy.getY(), 0, 0, 21, 21, 21, 21);
+			guiTools$advancedImage5 : {
+				if (enhanced_image_button_bookmark_magenta_copy_copy_copy.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 21;
+					enhanced_image_button_bookmark_magenta_copy_copy_copy.setX(this.leftPos + 81 + guiTools$xOffset);
+					enhanced_image_button_bookmark_magenta_copy_copy_copy.setY(this.topPos + 86 + guiTools$yOffset);
+					enhanced_image_button_bookmark_magenta_copy_copy_copy.setWidth(guiTools$visibleWidth);
+					enhanced_image_button_bookmark_magenta_copy_copy_copy.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getY()
+							&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() + enhanced_image_button_bookmark_magenta_copy_copy_copy.getWidth()
+							&& mouseY < enhanced_image_button_bookmark_magenta_copy_copy_copy.getY() + enhanced_image_button_bookmark_magenta_copy_copy_copy.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 81 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21);
+					}
+				}
 			}
 			if (true) {
 				int guiTools$xOffset = 0;
@@ -1154,7 +1205,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					guiGraphics.pose().popPose();
 				}
 			}
-			guiTools$advancedImage2 : {
+			guiTools$advancedImage6 : {
 				if (button_next_page_icon_chefsdiarychangedependen.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1178,7 +1229,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					}
 				}
 			}
-			guiTools$advancedImage3 : {
+			guiTools$advancedImage7 : {
 				if (button_next_page_icon_chefsdiarychangedependen_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1611,42 +1662,6 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(red_bookmark_copy);
-		enhanced_image_button_bookmark_magenta = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 12, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png")), e -> {
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta);
-		enhanced_image_button_bookmark_magenta_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 35, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png")), e -> {
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy);
-		enhanced_image_button_bookmark_magenta_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 58, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png")), e -> {
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy);
-		enhanced_image_button_bookmark_magenta_copy_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 81, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png")), e -> {
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy_copy);
 		button_small_arrow_right = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -37, this.topPos + -43, 12, 12, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_right.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/small_arrow_right.png")), e -> {
 					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
@@ -1675,6 +1690,62 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			}
 		};
 		this.addRenderableWidget(button_small_arrow_left);
+		enhanced_image_button_bookmark_magenta = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 12, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png")), e -> {
+					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
+					int y = ChefsDiaryItemDetailsGUIScreen.this.y;
+					if (true) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage(22, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage.handleButtonAction(entity, 22, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta);
+		enhanced_image_button_bookmark_magenta_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 35, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png")), e -> {
+					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
+					int y = ChefsDiaryItemDetailsGUIScreen.this.y;
+					if (true) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage(23, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage.handleButtonAction(entity, 23, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy);
+		enhanced_image_button_bookmark_magenta_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 58, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png")), e -> {
+					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
+					int y = ChefsDiaryItemDetailsGUIScreen.this.y;
+					if (true) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage(24, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage.handleButtonAction(entity, 24, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy);
+		enhanced_image_button_bookmark_magenta_copy_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 81, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png")), e -> {
+					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
+					int y = ChefsDiaryItemDetailsGUIScreen.this.y;
+					if (true) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage(25, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryItemDetailsGUIButtonMessage.handleButtonAction(entity, 25, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy_copy);
 		button_next_page_icon_chefsdiarychangedependen = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 108, this.topPos + 57, 15, 15, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/next_page_icon.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/next_page_icon.png")), e -> {
 					int x = ChefsDiaryItemDetailsGUIScreen.this.x;
@@ -1845,10 +1916,6 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 	private net.minecraft.client.gui.components.ImageButton gray_bookmark;
 	private net.minecraft.client.gui.components.ImageButton blue_bookmark;
 	private net.minecraft.client.gui.components.ImageButton red_bookmark_copy;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy_copy;
 
 	private static net.minecraft.resources.ResourceLocation guiTools$buttonTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
 		if (value == null || value.isBlank())
@@ -1891,6 +1958,10 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 	private static final boolean guiTools$advancedButtons = true;
 	private net.minecraft.client.gui.components.ImageButton button_small_arrow_right;
 	private net.minecraft.client.gui.components.ImageButton button_small_arrow_left;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy_copy;
 	private net.minecraft.client.gui.components.ImageButton button_next_page_icon_chefsdiarychangedependen;
 	private net.minecraft.client.gui.components.ImageButton button_next_page_icon_chefsdiarychangedependen_copy;
 

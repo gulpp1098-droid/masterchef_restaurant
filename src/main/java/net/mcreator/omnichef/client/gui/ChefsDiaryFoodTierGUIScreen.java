@@ -830,16 +830,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -129), (1.0F - 1.0f) * (this.topPos + -80), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked18) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -129, this.topPos + -80);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -129, this.topPos + -80);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -129, this.topPos + -80);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -855,16 +846,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -87), (1.0F - 1.0f) * (this.topPos + -80), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked19) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -87, this.topPos + -80);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -87, this.topPos + -80);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -87, this.topPos + -80);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -880,16 +862,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -45), (1.0F - 1.0f) * (this.topPos + -80), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked20) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -45, this.topPos + -80);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -45, this.topPos + -80);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -45, this.topPos + -80);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -905,16 +878,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -129), (1.0F - 1.0f) * (this.topPos + -35), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked21) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -129, this.topPos + -35);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -129, this.topPos + -35);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -129, this.topPos + -35);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -930,16 +894,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -87), (1.0F - 1.0f) * (this.topPos + -35), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked22) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -87, this.topPos + -35);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -87, this.topPos + -35);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -87, this.topPos + -35);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -955,16 +910,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -45), (1.0F - 1.0f) * (this.topPos + -35), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked23) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -45, this.topPos + -35);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -45, this.topPos + -35);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -45, this.topPos + -35);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -980,16 +926,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -129), (1.0F - 1.0f) * (this.topPos + 10), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked24) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack24, this.leftPos + -129, this.topPos + 10);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack24, this.leftPos + -129, this.topPos + 10);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack24, this.leftPos + -129, this.topPos + 10);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1005,16 +942,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -87), (1.0F - 1.0f) * (this.topPos + 10), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked25) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack25, this.leftPos + -87, this.topPos + 10);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack25, this.leftPos + -87, this.topPos + 10);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack25, this.leftPos + -87, this.topPos + 10);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1030,16 +958,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -45), (1.0F - 1.0f) * (this.topPos + 10), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked26) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack26, this.leftPos + -45, this.topPos + 10);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack26, this.leftPos + -45, this.topPos + 10);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack26, this.leftPos + -45, this.topPos + 10);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1055,16 +974,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 16), (1.0F - 1.0f) * (this.topPos + -80), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked27) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack27, this.leftPos + 16, this.topPos + -80);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack27, this.leftPos + 16, this.topPos + -80);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack27, this.leftPos + 16, this.topPos + -80);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1080,16 +990,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 57), (1.0F - 1.0f) * (this.topPos + -80), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked28) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack28, this.leftPos + 57, this.topPos + -80);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack28, this.leftPos + 57, this.topPos + -80);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack28, this.leftPos + 57, this.topPos + -80);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1105,16 +1006,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 98), (1.0F - 1.0f) * (this.topPos + -80), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked29) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack29, this.leftPos + 98, this.topPos + -80);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack29, this.leftPos + 98, this.topPos + -80);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack29, this.leftPos + 98, this.topPos + -80);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1130,16 +1022,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 16), (1.0F - 1.0f) * (this.topPos + -35), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked30) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack30, this.leftPos + 16, this.topPos + -35);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack30, this.leftPos + 16, this.topPos + -35);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack30, this.leftPos + 16, this.topPos + -35);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1155,16 +1038,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 57), (1.0F - 1.0f) * (this.topPos + -35), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked31) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack31, this.leftPos + 57, this.topPos + -35);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack31, this.leftPos + 57, this.topPos + -35);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack31, this.leftPos + 57, this.topPos + -35);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1180,16 +1054,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 98), (1.0F - 1.0f) * (this.topPos + -35), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked32) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack32, this.leftPos + 98, this.topPos + -35);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack32, this.leftPos + 98, this.topPos + -35);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack32, this.leftPos + 98, this.topPos + -35);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1205,16 +1070,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 16), (1.0F - 1.0f) * (this.topPos + 10), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked33) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack33, this.leftPos + 16, this.topPos + 10);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack33, this.leftPos + 16, this.topPos + 10);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack33, this.leftPos + 16, this.topPos + 10);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1230,16 +1086,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 57), (1.0F - 1.0f) * (this.topPos + 10), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked34) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack34, this.leftPos + 57, this.topPos + 10);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack34, this.leftPos + 57, this.topPos + 10);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack34, this.leftPos + 57, this.topPos + 10);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1255,16 +1102,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 98), (1.0F - 1.0f) * (this.topPos + 10), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked35) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack35, this.leftPos + 98, this.topPos + 10);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack35, this.leftPos + 98, this.topPos + 10);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack35, this.leftPos + 98, this.topPos + 10);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1433,16 +1271,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -178), (1.0F - 1.0f) * (this.topPos + -96), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked36) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack36, this.leftPos + -178, this.topPos + -96);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack36, this.leftPos + -178, this.topPos + -96);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack36, this.leftPos + -178, this.topPos + -96);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1458,16 +1287,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -178), (1.0F - 1.0f) * (this.topPos + -67), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked37) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack37, this.leftPos + -178, this.topPos + -67);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack37, this.leftPos + -178, this.topPos + -67);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack37, this.leftPos + -178, this.topPos + -67);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1886,6 +1706,336 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
+			if (enhanced_image_button_bookmark_magenta.visible) {
+				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png");
+				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta.getX() && mouseY >= enhanced_image_button_bookmark_magenta.getY() && mouseX < enhanced_image_button_bookmark_magenta.getX() + 21
+						&& mouseY < enhanced_image_button_bookmark_magenta.getY() + 21;
+				boolean guiTools$mousePressed = guiTools$mouseOverButton
+						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
+				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta.getX(), enhanced_image_button_bookmark_magenta.getY(), 0, 0, 21, 21, 21, 21);
+			}
+			if (enhanced_image_button_bookmark_magenta_copy.visible) {
+				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png");
+				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy.getY() && mouseX < enhanced_image_button_bookmark_magenta_copy.getX() + 21
+						&& mouseY < enhanced_image_button_bookmark_magenta_copy.getY() + 21;
+				boolean guiTools$mousePressed = guiTools$mouseOverButton
+						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
+				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta_copy.getX(), enhanced_image_button_bookmark_magenta_copy.getY(), 0, 0, 21, 21, 21, 21);
+			}
+			if (enhanced_image_button_bookmark_magenta_copy_copy.visible) {
+				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png");
+				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy.getY()
+						&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy.getX() + 21 && mouseY < enhanced_image_button_bookmark_magenta_copy_copy.getY() + 21;
+				boolean guiTools$mousePressed = guiTools$mouseOverButton
+						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
+				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta_copy_copy.getX(), enhanced_image_button_bookmark_magenta_copy_copy.getY(), 0, 0, 21, 21, 21, 21);
+			}
+			if (enhanced_image_button_bookmark_magenta_copy_copy_copy.visible) {
+				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png");
+				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getY()
+						&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() + 21 && mouseY < enhanced_image_button_bookmark_magenta_copy_copy_copy.getY() + 21;
+				boolean guiTools$mousePressed = guiTools$mouseOverButton
+						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
+				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_bookmark_magenta_copy_copy_copy.getX(), enhanced_image_button_bookmark_magenta_copy_copy_copy.getY(), 0, 0, 21, 21, 21, 21);
+			}
+			if (true) {
+				int guiTools$xOffset = 0;
+				int guiTools$yOffset = 0;
+				int guiTools$visibleWidth = 13;
+				int guiTools$visibleHeight = 13;
+				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_all.png"));
+				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
+					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 16 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+			}
+			if (true) {
+				int guiTools$xOffset = 0;
+				int guiTools$yOffset = 0;
+				int guiTools$visibleWidth = 13;
+				int guiTools$visibleHeight = 13;
+				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlockable.png"));
+				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
+					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 39 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+			}
+			if (true) {
+				int guiTools$xOffset = 0;
+				int guiTools$yOffset = 0;
+				int guiTools$visibleWidth = 13;
+				int guiTools$visibleHeight = 13;
+				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_locked.png"));
+				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
+					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 62 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+			}
+			if (true) {
+				int guiTools$xOffset = 0;
+				int guiTools$yOffset = 0;
+				int guiTools$visibleWidth = 13;
+				int guiTools$visibleHeight = 13;
+				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlocked.png"));
+				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
+					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 85 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+			}
+			guiTools$advancedImage18 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + -40 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "0";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -40 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage19 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + -29 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "1";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -29 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage20 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + -18 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "2";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -18 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage21 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + -7 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "3";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -7 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage22 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + 4 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "4";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 4 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage23 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + 15 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "5";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 15 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage24 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + 26 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "6";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 26 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage25 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + 37 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "7";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 37 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage26 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + 48 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "8";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 48 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage27 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 11;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -167 + guiTools$xOffset, this.topPos + 59 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11);
+					}
+					String guiTools$buttonText = "9";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -167 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 59 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
 		}
 		RenderSystem.disableBlend();
 	}
@@ -1905,26 +2055,45 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_food_tier_gui.label_my_recipes"), -145, -98, -12829636, false);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label", java.util.Objects.toString(net.mcreator.omnichef.procedures.ChefsDiaryGroupNameTextProcedure.execute(entity), "")), -82,
-					-97, 120, -12829636, false, 1.00F, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_101", "120\n120"), -125, -58, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_102", "120\n120"), -83, -58, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_103", "120\n120"), -41, -58, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_104", "120\n120"), -125, -13, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_105", "120\n120"), -83, -13, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_106", "120\n120"), -41, -13, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_107", "120\n120"), -125, 32, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_108", "120\n120"), -83, 32, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_109", "120\n120"), -41, 32, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_110", "120\n120"), 20, -58, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_111", "120\n120"), 61, -58, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_112", "120\n120"), 102, -58, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_113", "120\n120"), 20, -13, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_114", "120\n120"), 61, -13, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_115", "120\n120"), 102, -13, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_116", "120\n120"), 21, 32, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_117", "120\n120"), 61, 32, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_118", "120\n120"), 102, 32, 26, 20, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_values_assume_one_perfectly_serv", "Values assume one perfectly served portion."), -113, 57, 94, 25, -12829636, false, 0.75F, 0, 0);
+					-97, 120, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_101", "120\n120"), -125, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_101", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_102", "120\n120"), -83, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_102", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_103", "120\n120"), -41, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_103", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_104", "120\n120"), -125, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_104", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_105", "120\n120"), -83, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_105", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_106", "120\n120"), -41, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_106", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_107", "120\n120"), -125, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_107", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_108", "120\n120"), -83, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_108", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_109", "120\n120"), -41, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_109", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_110", "120\n120"), 20, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_110", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_111", "120\n120"), 61, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_111", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_112", "120\n120"), 102, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_112", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_113", "120\n120"), 20, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_113", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_114", "120\n120"), 61, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_114", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_115", "120\n120"), 102, -13, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_115", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_116", "120\n120"), 21, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_116", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_117", "120\n120"), 61, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_117", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F,
+				0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_118", "120\n120"), 102, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_118", 3947580.0).intValue() & 0xFFFFFF)), false,
+				1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_values_assume_one_perfectly_serv", "Values assume one perfectly served portion."), -113, 57, 94, 25,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_values_assume_one_perfectly_serv", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 0, 0);
 	}
 
 	@Override
@@ -2065,6 +2234,42 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(enhanced_image_button_bookmark_cyan_copy);
+		enhanced_image_button_bookmark_magenta = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 12, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png")), e -> {
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
+				// Rendered manually in the ordered GUI layer block.
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta);
+		enhanced_image_button_bookmark_magenta_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 35, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png")), e -> {
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
+				// Rendered manually in the ordered GUI layer block.
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy);
+		enhanced_image_button_bookmark_magenta_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 58, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png")), e -> {
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
+				// Rendered manually in the ordered GUI layer block.
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy);
+		enhanced_image_button_bookmark_magenta_copy_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 81, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png")), e -> {
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
+				// Rendered manually in the ordered GUI layer block.
+			}
+		};
+		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy_copy);
 		button_itemslot_icon1 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -130, this.topPos + -81, 18, 18, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
@@ -2438,6 +2643,10 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton blue_bookmark;
 	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan;
 	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan_copy;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy;
+	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy_copy;
 
 	private static net.minecraft.resources.ResourceLocation guiTools$buttonTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
 		if (value == null || value.isBlank())

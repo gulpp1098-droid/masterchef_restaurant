@@ -2649,6 +2649,466 @@
           "y": 129,
           "locked": false
         }
+      },
+      {
+        "type": "enhanced_image_button",
+        "data": {
+          "image": "bookmark_magenta.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "togglePressedTexture": false,
+          "name": "enhanced_image_button_bookmark_magenta",
+          "text": "",
+          "isUndecorated": true,
+          "width": 21,
+          "height": 21,
+          "x": 226,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "enhanced_image_button",
+        "data": {
+          "image": "bookmark_orange.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "togglePressedTexture": false,
+          "name": "enhanced_image_button_bookmark_magenta_copy",
+          "text": "",
+          "isUndecorated": true,
+          "width": 21,
+          "height": 21,
+          "x": 249,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "enhanced_image_button",
+        "data": {
+          "image": "bookmark_blood.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "togglePressedTexture": false,
+          "name": "enhanced_image_button_bookmark_magenta_copy_copy",
+          "text": "",
+          "isUndecorated": true,
+          "width": 21,
+          "height": 21,
+          "x": 272,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "enhanced_image_button",
+        "data": {
+          "image": "bookmark_white.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "togglePressedTexture": false,
+          "name": "enhanced_image_button_bookmark_magenta_copy_copy_copy",
+          "text": "",
+          "isUndecorated": true,
+          "width": 21,
+          "height": 21,
+          "x": 295,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "dynamic_image",
+        "data": {
+          "name": "dynamic_image_8",
+          "image": "filter_all.png",
+          "width": 13,
+          "height": 13,
+          "x": 230,
+          "y": 208,
+          "locked": false
+        }
+      },
+      {
+        "type": "dynamic_image",
+        "data": {
+          "name": "dynamic_image_8_copy",
+          "image": "filter_unlockable.png",
+          "width": 13,
+          "height": 13,
+          "x": 253,
+          "y": 208,
+          "locked": false
+        }
+      },
+      {
+        "type": "dynamic_image",
+        "data": {
+          "name": "dynamic_image_8_copy_copy",
+          "image": "filter_locked.png",
+          "width": 13,
+          "height": 13,
+          "x": 276,
+          "y": 208,
+          "locked": false
+        }
+      },
+      {
+        "type": "dynamic_image",
+        "data": {
+          "name": "dynamic_image_8_copy_copy_copy",
+          "image": "filter_unlocked.png",
+          "width": 13,
+          "height": 13,
+          "x": 299,
+          "y": 208,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_0",
+          "text": "0",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 80,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_1",
+          "text": "1",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 91,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_2",
+          "text": "2",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 102,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_3",
+          "text": "3",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 113,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_4",
+          "text": "4",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 124,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_5",
+          "text": "5",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_6",
+          "text": "6",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 146,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_7",
+          "text": "7",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 157,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_8",
+          "text": "8",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 168,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [],
+          "name": "image_bookmark_tier_9",
+          "text": "9",
+          "isUndecorated": true,
+          "width": 13,
+          "height": 11,
+          "x": 47,
+          "y": 179,
+          "locked": false
+        }
       }
     ],
     "onOpen": "FillChefsDiaryFoodTier",

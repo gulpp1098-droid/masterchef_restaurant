@@ -853,21 +853,39 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_magenta.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "0.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeDependentFilter",
           "width": 21,
           "height": 21,
           "x": 226,
@@ -876,21 +894,39 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_orange.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta_copy",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeDependentFilter",
           "width": 21,
           "height": 21,
           "x": 249,
@@ -899,21 +935,39 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_blood.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta_copy_copy",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeDependentFilter",
           "width": 21,
           "height": 21,
           "x": 272,
@@ -922,21 +976,39 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_white.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
           "name": "enhanced_image_button_bookmark_magenta_copy_copy_copy",
           "text": "",
           "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeDependentFilter",
           "width": 21,
           "height": 21,
           "x": 295,
