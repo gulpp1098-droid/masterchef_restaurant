@@ -14,7 +14,6 @@ import net.minecraft.client.gui.components.ImageButton;
 import net.minecraft.client.gui.GuiGraphics;
 
 import net.mcreator.omnichef.world.inventory.ChefsDiaryFoodTierGUIMenu;
-import net.mcreator.omnichef.procedures.ChefsDiaryFoodTierPageTextProcedure;
 import net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage;
 import net.mcreator.omnichef.init.OmnichefModScreens;
 
@@ -2102,11 +2101,10 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
-		guiGraphics.drawString(this.font, ChefsDiaryFoodTierPageTextProcedure.execute(entity), 4, -98, -12829636, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_food_tier_gui.label_my_recipes"), -145, -98, -12829636, false);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label", java.util.Objects.toString(net.mcreator.omnichef.procedures.ChefsDiaryGroupNameTextProcedure.execute(entity), "")), -82,
-					-97, 120, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
+					-98, 120, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_101", "120\n120"), -125, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_101", 3947580.0).intValue() & 0xFFFFFF)), false,
 				1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_102", "120\n120"), -83, -58, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_102", 3947580.0).intValue() & 0xFFFFFF)), false,
@@ -2146,8 +2144,14 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_values_assume_one_perfectly_serv", "Values assume one perfectly served portion."), -113, 57, 94, 25,
 				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_values_assume_one_perfectly_serv", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 0, 0);
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:food_filter", "Filter: All"), 7, 61, this.leftPos, this.topPos, 120, 11,
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:food_filter", "Filter: All"), 7, 55, this.leftPos, this.topPos, 120, 11,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:food_filter", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:page", "Page 1 / 1"), 21, 65, this.leftPos, this.topPos, 79, 11,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:page", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:tier_progress", "tier_progress"), 4, -98, this.leftPos, this.topPos, 120, 9,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:tier_progress", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
 	}
 
 	@Override

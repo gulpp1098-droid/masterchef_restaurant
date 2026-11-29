@@ -43,9 +43,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 		super.render(guiGraphics, mouseX, mouseY, partialTicks);
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
-			String guiTools$sizedLabelText9 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1");
-			if (true && mouseX >= this.leftPos + 32 && mouseX < this.leftPos + 100 && mouseY >= this.topPos + 60 && mouseY < this.topPos + 70 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText9, 68, 1.00F))
-				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText9), mouseX, mouseY);
+			String guiTools$sizedLabelText8 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1");
+			if (true && mouseX >= this.leftPos + 32 && mouseX < this.leftPos + 100 && mouseY >= this.topPos + 60 && mouseY < this.topPos + 70 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText8, 68, 1.00F))
+				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText8), mouseX, mouseY);
 		}
 		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -66 && mouseY < this.topPos + -56) {
 			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock");
@@ -1712,9 +1712,6 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy", "State"), -113, -80, 120,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_2", "Recipe: 1 / 1"), -122, 40, 81,
-					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
-		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_copy_copy_copy_copy_2", "Unlocks 4 new recipes"), -142, 62, 120,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_copy_copy_copy_copy_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0);
 		if (true)
@@ -1729,6 +1726,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1"), 32, 60, 68,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_page_1_1", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:sized_text_label_text_label_copy_2", "Recipe: 1 / 1"), -138, 40, this.leftPos, this.topPos, 103, 10,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_text_label_copy_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 0, 2, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock"), 36, -66, this.leftPos, this.topPos, 95, 10,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:dependent_row_0", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, false, 2, 0, 0, "");

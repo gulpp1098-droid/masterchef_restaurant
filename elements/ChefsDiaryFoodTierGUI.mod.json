@@ -21,24 +21,6 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_food_wip",
-          "text": {
-            "fixedValue": "Tier Nr",
-            "name": "ChefsDiaryFoodTierPageText"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
         "type": "imagebutton",
         "data": {
           "name": "imagebutton_last_page_icon",
@@ -1908,7 +1890,7 @@
           "width": 120,
           "height": 10,
           "x": 132,
-          "y": 23,
+          "y": 22,
           "locked": false
         }
       },
@@ -3206,7 +3188,63 @@
           "width": 120,
           "height": 11,
           "x": 221,
-          "y": 181,
+          "y": 175,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "page",
+          "text": "Page 1 / 1",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 79,
+          "height": 11,
+          "x": 235,
+          "y": 185,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "tier_progress",
+          "text": "tier_progress",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 120,
+          "height": 9,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }

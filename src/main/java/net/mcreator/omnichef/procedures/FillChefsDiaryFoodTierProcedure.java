@@ -25,9 +25,12 @@ public class FillChefsDiaryFoodTierProcedure {
 		double unlockedIndex = 0;
 		double coins = 0;
 		double dishExp = 0;
+		double discoveredCount = 0;
 		com.google.gson.JsonArray foodArray = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray unlockedArray = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray foodDataArray = new com.google.gson.JsonArray();
+		com.google.gson.JsonArray allTierItems = new com.google.gson.JsonArray();
+		com.google.gson.JsonArray availableInputs = new com.google.gson.JsonArray();
 		String foodID = "";
 		String rewardText = "";
 		String groupName = "";
@@ -35,6 +38,7 @@ public class FillChefsDiaryFoodTierProcedure {
 		ItemStack displayStack = ItemStack.EMPTY;
 		boolean isUnlocked = false;
 		com.google.gson.JsonObject foodObject = new com.google.gson.JsonObject();
+		com.google.gson.JsonObject databaseObject = new com.google.gson.JsonObject();
 		if (!world.isClientSide()) {
 			index = 1;
 			for (int _i1 = 0; _i1 < 36; _i1++) {
@@ -132,6 +136,30 @@ public class FillChefsDiaryFoodTierProcedure {
 					_guiToolsLabelMenu23.sendMenuStateUpdate(_guiToolsLabelPlayer23, 0, "gui_tools:sized:" + _guiToolsTextId23, _guiToolsTextValue23, true);
 					_guiToolsLabelMenu23.sendMenuStateUpdate(_guiToolsLabelPlayer23, 0, "gui_tools:multiline:" + _guiToolsTextId23, _guiToolsTextValue23, true);
 				}
+			}
+			if (entity instanceof Player _guiToolsLabelPlayer27 && _guiToolsLabelPlayer27.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu27) {
+				String _guiToolsTextId27 = java.util.Objects.toString("page", "");
+				String _guiToolsTextValue27 = java.util.Objects.toString(("Page " + (int) (page + 1) + " / " + (int) Math.max(1, Math.ceil(foodDataArray.size() / 18))), "");
+				_guiToolsLabelMenu27.sendMenuStateUpdate(_guiToolsLabelPlayer27, 0, "gui_tools:sized:" + _guiToolsTextId27, _guiToolsTextValue27, true);
+				_guiToolsLabelMenu27.sendMenuStateUpdate(_guiToolsLabelPlayer27, 0, "gui_tools:multiline:" + _guiToolsTextId27, _guiToolsTextValue27, true);
+			}
+			databaseObject = ReadFoodDatabaseProcedure.execute(world);
+			allTierItems = GetFoodDataFromGroupTierProcedure.execute(world, tier, groupName);
+			availableInputs = GetAvailableRecipeInputsProcedure.execute(GetDiscoveredItemsProcedure.execute(world, entity), databaseObject);
+			index = 0;
+			for (int _i1 = 0; _i1 < (int) allTierItems.size(); _i1++) {
+				foodObject = foodArray.get((int) index).getAsJsonObject();
+				foodID = foodObject.get("id").getAsString();
+				if (GetDiaryItemStateProcedure.execute(availableInputs, databaseObject, -1, -1, foodID) == 3) {
+					discoveredCount = discoveredCount + 1;
+				}
+				index = index + 1;
+			}
+			if (entity instanceof Player _guiToolsLabelPlayer34 && _guiToolsLabelPlayer34.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu34) {
+				String _guiToolsTextId34 = java.util.Objects.toString("tier_progress", "");
+				String _guiToolsTextValue34 = java.util.Objects.toString(("Tier " + (int) tier + " | " + (int) allTierItems.size()), "");
+				_guiToolsLabelMenu34.sendMenuStateUpdate(_guiToolsLabelPlayer34, 0, "gui_tools:sized:" + _guiToolsTextId34, _guiToolsTextValue34, true);
+				_guiToolsLabelMenu34.sendMenuStateUpdate(_guiToolsLabelPlayer34, 0, "gui_tools:multiline:" + _guiToolsTextId34, _guiToolsTextValue34, true);
 			}
 		}
 	}

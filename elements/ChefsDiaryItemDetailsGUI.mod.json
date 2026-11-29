@@ -551,7 +551,7 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
           "name": "sized_text_label_text_label_copy_2",
           "text": "Recipe: 1 / 1",
@@ -560,12 +560,20 @@
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": false,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "width": 81,
+          "multilineStateKey": false,
+          "width": 103,
           "height": 10,
-          "x": 92,
+          "x": 76,
           "y": 160,
           "locked": false
         }
