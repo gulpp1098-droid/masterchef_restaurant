@@ -2651,18 +2651,27 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_magenta.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [],
           "name": "enhanced_image_button_bookmark_magenta",
           "text": "",
           "isUndecorated": true,
@@ -2674,18 +2683,27 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_orange.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [],
           "name": "enhanced_image_button_bookmark_magenta_copy",
           "text": "",
           "isUndecorated": true,
@@ -2697,18 +2715,27 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_blood.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [],
           "name": "enhanced_image_button_bookmark_magenta_copy_copy",
           "text": "",
           "isUndecorated": true,
@@ -2720,18 +2747,27 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_white.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 7,
+          "bottomSlice": 14,
+          "clickParameters": [],
           "name": "enhanced_image_button_bookmark_magenta_copy_copy_copy",
           "text": "",
           "isUndecorated": true,
@@ -3107,6 +3143,34 @@
           "height": 11,
           "x": 47,
           "y": 179,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "food_filter",
+          "text": "Filter: All",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 120,
+          "height": 11,
+          "x": 221,
+          "y": 181,
           "locked": false
         }
       }
