@@ -21,7 +21,7 @@ public class FillChefsDiaryDependentsProcedure {
 		double itemIndex = 0;
 		double pageCount = 0;
 		dependentItems = GetDiaryDependentItemsProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem);
-		pageCount = Math.max(1, Math.ceil(dependentItems.size() / (int) 5));
+		pageCount = Math.max(1, Math.floor(dependentItems.size() / (int) 5));
 		{
 			OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
 			_vars.DiaryDependentPage = Math.max(0, Math.min(entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryDependentPage, pageCount - 1));
