@@ -2704,7 +2704,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 0.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(31, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 31, x, y, z);
 					}
@@ -2718,7 +2718,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 1.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(32, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 32, x, y, z);
 					}
@@ -2732,7 +2732,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 2.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(33, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 33, x, y, z);
 					}
@@ -2746,7 +2746,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 3.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(34, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 34, x, y, z);
 					}
@@ -2760,7 +2760,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 4.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(35, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 35, x, y, z);
 					}
@@ -2774,7 +2774,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 5.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(36, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 36, x, y, z);
 					}
@@ -2788,7 +2788,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 6.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(37, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 37, x, y, z);
 					}
@@ -2802,7 +2802,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 7.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(38, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 38, x, y, z);
 					}
@@ -2816,7 +2816,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 8.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(39, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 39, x, y, z);
 					}
@@ -2830,7 +2830,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 9.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(40, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 40, x, y, z);
 					}
@@ -3125,6 +3125,21 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_7;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_8;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_9;
+
+	@Override
+	protected void containerTick() {
+		super.containerTick();
+		this.image_bookmark_tier_0.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 0.0);
+		this.image_bookmark_tier_1.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 1.0);
+		this.image_bookmark_tier_2.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 2.0);
+		this.image_bookmark_tier_3.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 3.0);
+		this.image_bookmark_tier_4.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 4.0);
+		this.image_bookmark_tier_5.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 5.0);
+		this.image_bookmark_tier_6.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 6.0);
+		this.image_bookmark_tier_7.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 7.0);
+		this.image_bookmark_tier_8.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 8.0);
+		this.image_bookmark_tier_9.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 9.0);
+	}
 
 	private static net.minecraft.resources.ResourceLocation guiTools$advancedTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
 		if (value == null || value.isBlank())
