@@ -15,7 +15,7 @@ public class ChefsDiaryChangeDependentPageProcedure {
 				_vars.DiaryDependentPage = entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryDependentPage + direction;
 				_vars.markSyncDirty();
 			}
-			FillChefsDiaryDependentsProcedure.execute(entity, ReadFoodDatabaseProcedure.execute(world));
+			FillChefsDiaryDependentsProcedure.execute(world, entity, ReadFoodDatabaseProcedure.execute(world));
 		}
 	}
 }

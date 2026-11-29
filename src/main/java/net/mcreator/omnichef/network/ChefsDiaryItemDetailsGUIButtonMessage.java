@@ -64,7 +64,7 @@ public record ChefsDiaryItemDetailsGUIButtonMessage(int buttonID, int x, int y, 
 				net.mcreator.omnichef.procedures.ChefsDiaryStatsProcedure.execute(world, x, y, z, entity);
 			}
 			if (buttonID == 19) {
-				net.mcreator.omnichef.procedures.ChefsDiaryGUIOpenProcedure.execute(world, x, y, z, entity);
+				net.mcreator.omnichef.procedures.ChefsDiaryFoodTiersProcedure.execute(world, x, y, z, entity);
 			}
 		}
 		guiTools$advancedButtons : {

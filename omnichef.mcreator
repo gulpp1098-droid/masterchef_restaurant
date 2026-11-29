@@ -13656,6 +13656,10 @@
           {
             "name": "databaseObject",
             "type": "jsonobject"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ],
         "files": [
@@ -16668,6 +16672,42 @@
         "return_type": "itemstack",
         "files": [
           "src/main/java/net/mcreator/omnichef/procedures/GetRecipeDisplayStackProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/GUI Procedures/ChefsDiary"
+    },
+    {
+      "name": "GetDiaryItemState",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_diary_item_state",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "availableInputs",
+            "type": "jsonarray"
+          },
+          {
+            "name": "databaeObject",
+            "type": "jsonobject"
+          },
+          {
+            "name": "foodStage",
+            "type": "number"
+          },
+          {
+            "name": "ingredientStage",
+            "type": "number"
+          },
+          {
+            "name": "foodID",
+            "type": "string"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/GetDiaryItemStateProcedure.java"
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/GUI Procedures/ChefsDiary"

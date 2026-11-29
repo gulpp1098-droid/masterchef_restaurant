@@ -37,6 +37,9 @@ public class FillChefsDiaryItemDetailProcedure {
 		double slotIndex = 0;
 		double alternativeIndex = 0;
 		double stationIndex = 0;
+		double ingredientStage = 0;
+		double foodStage = 0;
+		double itemState = 0;
 		com.google.gson.JsonArray unlockedArray = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray recipes = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray ingredientSlots = new com.google.gson.JsonArray();
@@ -69,39 +72,38 @@ public class FillChefsDiaryItemDetailProcedure {
 							true);
 				}
 				restaurantIndex = RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
-				if ((role).equals("INGREDIENT")) {
-					unlockedKey = "unlocked_ingredients";
-				} else {
-					unlockedKey = "unlocked_foods";
-				}
+				discoveredItems = GetDiscoveredItemsProcedure.execute(world, entity);
+				availableInputs = GetAvailableRecipeInputsProcedure.execute(discoveredItems, databaseObject);
+				ingredientStage = -1;
+				foodStage = -1;
 				if (restaurantIndex >= 0) {
-					unlockedArray = GetRestaurantArrayParameterProcedure.execute(restaurantIndex, "restaurants", unlockedKey, OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name,
-							OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path);
-					for (int _i1 = 0; _i1 < (int) unlockedArray.size(); _i1++) {
-						if ((unlockedArray.get((int) index).getAsString()).equals(foodID)) {
-							isUnlocked = true;
-						}
-						index = index + 1;
+					ingredientStage = GetRestaurantNumberParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name,
+							OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "ingredient_stage_tier");
+					foodStage = GetRestaurantNumberParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
+							"food_stage_tier");
+				}
+				itemState = GetDiaryItemStateProcedure.execute(availableInputs, databaseObject, foodStage, ingredientStage, foodID);
+				if (itemState == 3) {
+					if (entity instanceof Player _guiToolsLabelPlayer11 && _guiToolsLabelPlayer11.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu11) {
+						_guiToolsLabelMenu11.sendMenuStateUpdate(_guiToolsLabelPlayer11, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy", ""), java.util.Objects.toString("\u00A72Discovered", ""), true);
 					}
-					if (isUnlocked) {
-						if (entity instanceof Player _guiToolsLabelPlayer13 && _guiToolsLabelPlayer13.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu13) {
-							_guiToolsLabelMenu13.sendMenuStateUpdate(_guiToolsLabelPlayer13, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy", ""), java.util.Objects.toString("\u00A72Discovered", ""), true);
-						}
-					} else {
-						if (entity instanceof Player _guiToolsLabelPlayer14 && _guiToolsLabelPlayer14.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu14) {
-							_guiToolsLabelMenu14.sendMenuStateUpdate(_guiToolsLabelPlayer14, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy", ""), java.util.Objects.toString("\u00A74Not discovered", ""),
-									true);
-						}
+				} else if (itemState == 1) {
+					if (entity instanceof Player _guiToolsLabelPlayer12 && _guiToolsLabelPlayer12.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu12) {
+						_guiToolsLabelMenu12.sendMenuStateUpdate(_guiToolsLabelPlayer12, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy", ""), java.util.Objects.toString("\u00A76Unlockable", ""), true);
+					}
+				} else {
+					if (entity instanceof Player _guiToolsLabelPlayer13 && _guiToolsLabelPlayer13.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu13) {
+						_guiToolsLabelMenu13.sendMenuStateUpdate(_guiToolsLabelPlayer13, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy", ""), java.util.Objects.toString("\u00A74Locked", ""), true);
 					}
 				}
 				if (foodObject.get("can_serve").getAsBoolean()) {
-					if (entity instanceof Player _guiToolsLabelPlayer16 && _guiToolsLabelPlayer16.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu16) {
-						_guiToolsLabelMenu16.sendMenuStateUpdate(_guiToolsLabelPlayer16, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy_copy_copy", ""), java.util.Objects.toString("Can be served", ""),
+					if (entity instanceof Player _guiToolsLabelPlayer15 && _guiToolsLabelPlayer15.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu15) {
+						_guiToolsLabelMenu15.sendMenuStateUpdate(_guiToolsLabelPlayer15, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy_copy_copy", ""), java.util.Objects.toString("Can be served", ""),
 								true);
 					}
 				} else {
-					if (entity instanceof Player _guiToolsLabelPlayer17 && _guiToolsLabelPlayer17.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu17) {
-						_guiToolsLabelMenu17.sendMenuStateUpdate(_guiToolsLabelPlayer17, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy_copy_copy", ""),
+					if (entity instanceof Player _guiToolsLabelPlayer16 && _guiToolsLabelPlayer16.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu16) {
+						_guiToolsLabelMenu16.sendMenuStateUpdate(_guiToolsLabelPlayer16, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_copy_copy_copy", ""),
 								java.util.Objects.toString("Cooking ingredient only", ""), true);
 					}
 				}
@@ -109,12 +111,18 @@ public class FillChefsDiaryItemDetailProcedure {
 				slotIndex = 1;
 				for (int _i1 = 0; _i1 < 9; _i1++) {
 					if (entity instanceof Player _player && _player.containerMenu instanceof OmnichefModMenus.MenuAccessor _menu) {
+						ItemStack _displayStack18 = new ItemStack(Blocks.AIR).copy();
+						_menu.sendMenuStateUpdate(_player, 3, Integer.toString((int) slotIndex), _displayStack18, true);
 						ItemStack _displayStack19 = new ItemStack(Blocks.AIR).copy();
-						_menu.sendMenuStateUpdate(_player, 3, Integer.toString((int) slotIndex), _displayStack19, true);
-						ItemStack _displayStack20 = new ItemStack(Blocks.AIR).copy();
-						_menu.sendMenuStateUpdate(_player, 3, Integer.toString((int) (slotIndex + 14)), _displayStack20, true);
+						_menu.sendMenuStateUpdate(_player, 3, Integer.toString((int) (slotIndex + 14)), _displayStack19, true);
 					}
 					slotIndex = slotIndex + 1;
+				}
+				if (entity instanceof Player _guiToolsLabelPlayer20 && _guiToolsLabelPlayer20.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu20) {
+					String _guiToolsTextId20 = java.util.Objects.toString("recipe_stations", "");
+					String _guiToolsTextValue20 = java.util.Objects.toString("Requires: -", "");
+					_guiToolsLabelMenu20.sendMenuStateUpdate(_guiToolsLabelPlayer20, 0, "gui_tools:sized:" + _guiToolsTextId20, _guiToolsTextValue20, true);
+					_guiToolsLabelMenu20.sendMenuStateUpdate(_guiToolsLabelPlayer20, 0, "gui_tools:multiline:" + _guiToolsTextId20, _guiToolsTextValue20, true);
 				}
 				if (recipes.size() > 0) {
 					recipeObject = GetFoodRecipeFromDataProcedure.execute(foodObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryRecipeIndex);
@@ -141,8 +149,6 @@ public class FillChefsDiaryItemDetailProcedure {
 						}
 					}
 					displaySlots = GetRecipeDisplaySlotsProcedure.execute(recipeObject);
-					discoveredItems = GetDiscoveredItemsProcedure.execute(world, entity);
-					availableInputs = GetAvailableRecipeInputsProcedure.execute(discoveredItems, databaseObject);
 					slotIndex = 0;
 					for (int _i1 = 0; _i1 < (int) Math.min(displaySlots.size(), 9); _i1++) {
 						displaySlot = displaySlots.get((int) slotIndex).getAsJsonObject();
@@ -200,7 +206,7 @@ public class FillChefsDiaryItemDetailProcedure {
 						_guiToolsLabelMenu51.sendMenuStateUpdate(_guiToolsLabelPlayer51, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy_2", ""), java.util.Objects.toString("No recipe required", ""), true);
 					}
 				}
-				FillChefsDiaryDependentsProcedure.execute(entity, databaseObject);
+				FillChefsDiaryDependentsProcedure.execute(world, entity, databaseObject);
 			}
 		}
 	}

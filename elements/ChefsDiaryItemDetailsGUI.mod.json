@@ -585,7 +585,7 @@
           "name": "red_bookmark_copy",
           "text": "",
           "isUndecorated": true,
-          "onClick": "ChefsDiaryGUIOpen",
+          "onClick": "ChefsDiaryFoodTiers",
           "width": 35,
           "height": 26,
           "x": 25,
@@ -1329,7 +1329,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 96,
-          "y": 64,
+          "y": 82,
           "locked": false
         }
       },
@@ -1350,7 +1350,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 122,
-          "y": 64,
+          "y": 82,
           "locked": false
         }
       },
@@ -1371,7 +1371,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 148,
-          "y": 64,
+          "y": 82,
           "locked": false
         }
       },
@@ -1392,7 +1392,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 96,
-          "y": 90,
+          "y": 108,
           "locked": false
         }
       },
@@ -1413,7 +1413,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 122,
-          "y": 90,
+          "y": 108,
           "locked": false
         }
       },
@@ -1434,7 +1434,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 148,
-          "y": 90,
+          "y": 108,
           "locked": false
         }
       },
@@ -1455,7 +1455,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 96,
-          "y": 117,
+          "y": 135,
           "locked": false
         }
       },
@@ -1476,7 +1476,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 122,
-          "y": 117,
+          "y": 135,
           "locked": false
         }
       },
@@ -1497,7 +1497,7 @@
           "maskOpacity": 50,
           "scale": 100,
           "x": 148,
-          "y": 117,
+          "y": 135,
           "locked": false
         }
       },
@@ -1608,6 +1608,111 @@
           "height": 10,
           "x": 73,
           "y": 60,
+          "locked": false
+        }
+      },
+      {
+        "type": "item_display",
+        "data": {
+          "name": "display_24",
+          "displayId": 24,
+          "maskEnabled": true,
+          "showTooltip": true,
+          "showTooltipWhenMasked": true,
+          "showCount": false,
+          "showCountWhenMasked": false,
+          "maskColor": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "maskOpacity": 50,
+          "scale": 100,
+          "x": 227,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "item_display",
+        "data": {
+          "name": "display_25",
+          "displayId": 25,
+          "maskEnabled": true,
+          "showTooltip": true,
+          "showTooltipWhenMasked": true,
+          "showCount": false,
+          "showCountWhenMasked": false,
+          "maskColor": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "maskOpacity": 50,
+          "scale": 100,
+          "x": 227,
+          "y": 74,
+          "locked": false
+        }
+      },
+      {
+        "type": "item_display",
+        "data": {
+          "name": "display_26",
+          "displayId": 26,
+          "maskEnabled": true,
+          "showTooltip": true,
+          "showTooltipWhenMasked": true,
+          "showCount": false,
+          "showCountWhenMasked": false,
+          "maskColor": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "maskOpacity": 50,
+          "scale": 100,
+          "x": 227,
+          "y": 100,
+          "locked": false
+        }
+      },
+      {
+        "type": "item_display",
+        "data": {
+          "name": "display_27",
+          "displayId": 27,
+          "maskEnabled": true,
+          "showTooltip": true,
+          "showTooltipWhenMasked": true,
+          "showCount": false,
+          "showCountWhenMasked": false,
+          "maskColor": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "maskOpacity": 50,
+          "scale": 100,
+          "x": 227,
+          "y": 125,
+          "locked": false
+        }
+      },
+      {
+        "type": "item_display",
+        "data": {
+          "name": "display_28",
+          "displayId": 28,
+          "maskEnabled": true,
+          "showTooltip": true,
+          "showTooltipWhenMasked": true,
+          "showCount": false,
+          "showCountWhenMasked": false,
+          "maskColor": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "maskOpacity": 50,
+          "scale": 100,
+          "x": 227,
+          "y": 151,
           "locked": false
         }
       }

@@ -269,7 +269,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip15 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip15;
-				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -56 || mouseY >= this.topPos + -40)
+				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -38 || mouseY >= this.topPos + -22)
 					break guiTools$itemDisplayTooltip15;
 				boolean guiTools$displayMasked15 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack15 = menu.getMenuState(3, "15", net.minecraft.world.item.ItemStack.EMPTY);
@@ -280,7 +280,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip16 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip16;
-				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -56 || mouseY >= this.topPos + -40)
+				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -38 || mouseY >= this.topPos + -22)
 					break guiTools$itemDisplayTooltip16;
 				boolean guiTools$displayMasked16 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack16 = menu.getMenuState(3, "16", net.minecraft.world.item.ItemStack.EMPTY);
@@ -291,7 +291,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip17 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip17;
-				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -56 || mouseY >= this.topPos + -40)
+				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -38 || mouseY >= this.topPos + -22)
 					break guiTools$itemDisplayTooltip17;
 				boolean guiTools$displayMasked17 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack17 = menu.getMenuState(3, "17", net.minecraft.world.item.ItemStack.EMPTY);
@@ -302,7 +302,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip18 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip18;
-				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -30 || mouseY >= this.topPos + -14)
+				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -12 || mouseY >= this.topPos + 4)
 					break guiTools$itemDisplayTooltip18;
 				boolean guiTools$displayMasked18 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack18 = menu.getMenuState(3, "18", net.minecraft.world.item.ItemStack.EMPTY);
@@ -313,7 +313,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip19 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip19;
-				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -30 || mouseY >= this.topPos + -14)
+				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -12 || mouseY >= this.topPos + 4)
 					break guiTools$itemDisplayTooltip19;
 				boolean guiTools$displayMasked19 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack19 = menu.getMenuState(3, "19", net.minecraft.world.item.ItemStack.EMPTY);
@@ -324,7 +324,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip20 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip20;
-				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -30 || mouseY >= this.topPos + -14)
+				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -12 || mouseY >= this.topPos + 4)
 					break guiTools$itemDisplayTooltip20;
 				boolean guiTools$displayMasked20 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack20 = menu.getMenuState(3, "20", net.minecraft.world.item.ItemStack.EMPTY);
@@ -335,7 +335,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip21 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip21;
-				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + -3 || mouseY >= this.topPos + 13)
+				if (mouseX < this.leftPos + -118 || mouseX >= this.leftPos + -102 || mouseY < this.topPos + 15 || mouseY >= this.topPos + 31)
 					break guiTools$itemDisplayTooltip21;
 				boolean guiTools$displayMasked21 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack21 = menu.getMenuState(3, "21", net.minecraft.world.item.ItemStack.EMPTY);
@@ -346,7 +346,7 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip22 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip22;
-				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + -3 || mouseY >= this.topPos + 13)
+				if (mouseX < this.leftPos + -92 || mouseX >= this.leftPos + -76 || mouseY < this.topPos + 15 || mouseY >= this.topPos + 31)
 					break guiTools$itemDisplayTooltip22;
 				boolean guiTools$displayMasked22 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack22 = menu.getMenuState(3, "22", net.minecraft.world.item.ItemStack.EMPTY);
@@ -357,13 +357,68 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 			guiTools$itemDisplayTooltip23 : {
 				if (!(true))
 					break guiTools$itemDisplayTooltip23;
-				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + -3 || mouseY >= this.topPos + 13)
+				if (mouseX < this.leftPos + -66 || mouseX >= this.leftPos + -50 || mouseY < this.topPos + 15 || mouseY >= this.topPos + 31)
 					break guiTools$itemDisplayTooltip23;
 				boolean guiTools$displayMasked23 = false;
 				net.minecraft.world.item.ItemStack guiTools$tooltipStack23 = menu.getMenuState(3, "23", net.minecraft.world.item.ItemStack.EMPTY);
 				if (guiTools$tooltipStack23 == null || guiTools$tooltipStack23.isEmpty())
 					break guiTools$itemDisplayTooltip23;
 				guiGraphics.renderTooltip(font, guiTools$tooltipStack23, mouseX, mouseY);
+			}
+			guiTools$itemDisplayTooltip24 : {
+				if (!(true))
+					break guiTools$itemDisplayTooltip24;
+				if (mouseX < this.leftPos + 13 || mouseX >= this.leftPos + 29 || mouseY < this.topPos + -72 || mouseY >= this.topPos + -56)
+					break guiTools$itemDisplayTooltip24;
+				boolean guiTools$displayMasked24 = !(false);
+				net.minecraft.world.item.ItemStack guiTools$tooltipStack24 = menu.getMenuState(3, "24", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$tooltipStack24 == null || guiTools$tooltipStack24.isEmpty())
+					break guiTools$itemDisplayTooltip24;
+				guiGraphics.renderTooltip(font, guiTools$tooltipStack24, mouseX, mouseY);
+			}
+			guiTools$itemDisplayTooltip25 : {
+				if (!(true))
+					break guiTools$itemDisplayTooltip25;
+				if (mouseX < this.leftPos + 13 || mouseX >= this.leftPos + 29 || mouseY < this.topPos + -46 || mouseY >= this.topPos + -30)
+					break guiTools$itemDisplayTooltip25;
+				boolean guiTools$displayMasked25 = !(false);
+				net.minecraft.world.item.ItemStack guiTools$tooltipStack25 = menu.getMenuState(3, "25", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$tooltipStack25 == null || guiTools$tooltipStack25.isEmpty())
+					break guiTools$itemDisplayTooltip25;
+				guiGraphics.renderTooltip(font, guiTools$tooltipStack25, mouseX, mouseY);
+			}
+			guiTools$itemDisplayTooltip26 : {
+				if (!(true))
+					break guiTools$itemDisplayTooltip26;
+				if (mouseX < this.leftPos + 13 || mouseX >= this.leftPos + 29 || mouseY < this.topPos + -20 || mouseY >= this.topPos + -4)
+					break guiTools$itemDisplayTooltip26;
+				boolean guiTools$displayMasked26 = !(false);
+				net.minecraft.world.item.ItemStack guiTools$tooltipStack26 = menu.getMenuState(3, "26", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$tooltipStack26 == null || guiTools$tooltipStack26.isEmpty())
+					break guiTools$itemDisplayTooltip26;
+				guiGraphics.renderTooltip(font, guiTools$tooltipStack26, mouseX, mouseY);
+			}
+			guiTools$itemDisplayTooltip27 : {
+				if (!(true))
+					break guiTools$itemDisplayTooltip27;
+				if (mouseX < this.leftPos + 13 || mouseX >= this.leftPos + 29 || mouseY < this.topPos + 5 || mouseY >= this.topPos + 21)
+					break guiTools$itemDisplayTooltip27;
+				boolean guiTools$displayMasked27 = !(false);
+				net.minecraft.world.item.ItemStack guiTools$tooltipStack27 = menu.getMenuState(3, "27", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$tooltipStack27 == null || guiTools$tooltipStack27.isEmpty())
+					break guiTools$itemDisplayTooltip27;
+				guiGraphics.renderTooltip(font, guiTools$tooltipStack27, mouseX, mouseY);
+			}
+			guiTools$itemDisplayTooltip28 : {
+				if (!(true))
+					break guiTools$itemDisplayTooltip28;
+				if (mouseX < this.leftPos + 13 || mouseX >= this.leftPos + 29 || mouseY < this.topPos + 31 || mouseY >= this.topPos + 47)
+					break guiTools$itemDisplayTooltip28;
+				boolean guiTools$displayMasked28 = !(false);
+				net.minecraft.world.item.ItemStack guiTools$tooltipStack28 = menu.getMenuState(3, "28", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$tooltipStack28 == null || guiTools$tooltipStack28.isEmpty())
+					break guiTools$itemDisplayTooltip28;
+				guiGraphics.renderTooltip(font, guiTools$tooltipStack28, mouseX, mouseY);
 			}
 		}
 	}
@@ -964,9 +1019,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked15 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -38), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack15, this.leftPos + -118, this.topPos + -56);
+					guiGraphics.renderFakeItem(guiTools$displayStack15, this.leftPos + -118, this.topPos + -38);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -980,9 +1035,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked16 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -38), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack16, this.leftPos + -92, this.topPos + -56);
+					guiGraphics.renderFakeItem(guiTools$displayStack16, this.leftPos + -92, this.topPos + -38);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -996,9 +1051,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked17 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -56), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -38), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack17, this.leftPos + -66, this.topPos + -56);
+					guiGraphics.renderFakeItem(guiTools$displayStack17, this.leftPos + -66, this.topPos + -38);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1012,9 +1067,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked18 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -12), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -118, this.topPos + -30);
+					guiGraphics.renderFakeItem(guiTools$displayStack18, this.leftPos + -118, this.topPos + -12);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1028,9 +1083,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked19 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -12), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -92, this.topPos + -30);
+					guiGraphics.renderFakeItem(guiTools$displayStack19, this.leftPos + -92, this.topPos + -12);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1044,9 +1099,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked20 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -30), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -12), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -66, this.topPos + -30);
+					guiGraphics.renderFakeItem(guiTools$displayStack20, this.leftPos + -66, this.topPos + -12);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1060,9 +1115,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked21 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -118), (1.0F - 1.0f) * (this.topPos + 15), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -118, this.topPos + -3);
+					guiGraphics.renderFakeItem(guiTools$displayStack21, this.leftPos + -118, this.topPos + 15);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1076,9 +1131,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked22 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -92), (1.0F - 1.0f) * (this.topPos + 15), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -92, this.topPos + -3);
+					guiGraphics.renderFakeItem(guiTools$displayStack22, this.leftPos + -92, this.topPos + 15);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1092,9 +1147,9 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 				boolean guiTools$displayMasked23 = false;
 				guiGraphics.pose().pushPose();
 				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + -3), 0.0F);
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -66), (1.0F - 1.0f) * (this.topPos + 15), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -66, this.topPos + -3);
+					guiGraphics.renderFakeItem(guiTools$displayStack23, this.leftPos + -66, this.topPos + 15);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -1145,6 +1200,131 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
 						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 7 + guiTools$xOffset, this.topPos + 57 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 15, 15);
 					}
+				}
+			}
+			guiTools$itemDisplay24 : {
+				if (!(true))
+					break guiTools$itemDisplay24;
+				net.minecraft.world.item.ItemStack guiTools$displayStack24 = menu.getMenuState(3, "24", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$displayStack24 == null || guiTools$displayStack24.isEmpty())
+					break guiTools$itemDisplay24;
+				boolean guiTools$displayMasked24 = !(false);
+				guiGraphics.pose().pushPose();
+				try {
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -72), 0.0F);
+					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
+					if (guiTools$displayMasked24) {
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						try {
+							guiGraphics.renderFakeItem(guiTools$displayStack24, this.leftPos + 13, this.topPos + -72);
+						} finally {
+							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
+						}
+					} else {
+						guiGraphics.renderFakeItem(guiTools$displayStack24, this.leftPos + 13, this.topPos + -72);
+					}
+				} finally {
+					guiGraphics.pose().popPose();
+				}
+			}
+			guiTools$itemDisplay25 : {
+				if (!(true))
+					break guiTools$itemDisplay25;
+				net.minecraft.world.item.ItemStack guiTools$displayStack25 = menu.getMenuState(3, "25", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$displayStack25 == null || guiTools$displayStack25.isEmpty())
+					break guiTools$itemDisplay25;
+				boolean guiTools$displayMasked25 = !(false);
+				guiGraphics.pose().pushPose();
+				try {
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -46), 0.0F);
+					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
+					if (guiTools$displayMasked25) {
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						try {
+							guiGraphics.renderFakeItem(guiTools$displayStack25, this.leftPos + 13, this.topPos + -46);
+						} finally {
+							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
+						}
+					} else {
+						guiGraphics.renderFakeItem(guiTools$displayStack25, this.leftPos + 13, this.topPos + -46);
+					}
+				} finally {
+					guiGraphics.pose().popPose();
+				}
+			}
+			guiTools$itemDisplay26 : {
+				if (!(true))
+					break guiTools$itemDisplay26;
+				net.minecraft.world.item.ItemStack guiTools$displayStack26 = menu.getMenuState(3, "26", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$displayStack26 == null || guiTools$displayStack26.isEmpty())
+					break guiTools$itemDisplay26;
+				boolean guiTools$displayMasked26 = !(false);
+				guiGraphics.pose().pushPose();
+				try {
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + -20), 0.0F);
+					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
+					if (guiTools$displayMasked26) {
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						try {
+							guiGraphics.renderFakeItem(guiTools$displayStack26, this.leftPos + 13, this.topPos + -20);
+						} finally {
+							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
+						}
+					} else {
+						guiGraphics.renderFakeItem(guiTools$displayStack26, this.leftPos + 13, this.topPos + -20);
+					}
+				} finally {
+					guiGraphics.pose().popPose();
+				}
+			}
+			guiTools$itemDisplay27 : {
+				if (!(true))
+					break guiTools$itemDisplay27;
+				net.minecraft.world.item.ItemStack guiTools$displayStack27 = menu.getMenuState(3, "27", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$displayStack27 == null || guiTools$displayStack27.isEmpty())
+					break guiTools$itemDisplay27;
+				boolean guiTools$displayMasked27 = !(false);
+				guiGraphics.pose().pushPose();
+				try {
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + 5), 0.0F);
+					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
+					if (guiTools$displayMasked27) {
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						try {
+							guiGraphics.renderFakeItem(guiTools$displayStack27, this.leftPos + 13, this.topPos + 5);
+						} finally {
+							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
+						}
+					} else {
+						guiGraphics.renderFakeItem(guiTools$displayStack27, this.leftPos + 13, this.topPos + 5);
+					}
+				} finally {
+					guiGraphics.pose().popPose();
+				}
+			}
+			guiTools$itemDisplay28 : {
+				if (!(true))
+					break guiTools$itemDisplay28;
+				net.minecraft.world.item.ItemStack guiTools$displayStack28 = menu.getMenuState(3, "28", net.minecraft.world.item.ItemStack.EMPTY);
+				if (guiTools$displayStack28 == null || guiTools$displayStack28.isEmpty())
+					break guiTools$itemDisplay28;
+				boolean guiTools$displayMasked28 = !(false);
+				guiGraphics.pose().pushPose();
+				try {
+					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 13), (1.0F - 1.0f) * (this.topPos + 31), 0.0F);
+					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
+					if (guiTools$displayMasked28) {
+						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 0.5f);
+						try {
+							guiGraphics.renderFakeItem(guiTools$displayStack28, this.leftPos + 13, this.topPos + 31);
+						} finally {
+							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
+						}
+					} else {
+						guiGraphics.renderFakeItem(guiTools$displayStack28, this.leftPos + 13, this.topPos + 31);
+					}
+				} finally {
+					guiGraphics.pose().popPose();
 				}
 			}
 		}
