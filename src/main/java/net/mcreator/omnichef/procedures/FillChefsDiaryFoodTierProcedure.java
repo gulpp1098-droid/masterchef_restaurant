@@ -153,7 +153,7 @@ public class FillChefsDiaryFoodTierProcedure {
 			}
 			if (entity instanceof Player _guiToolsLabelPlayer32 && _guiToolsLabelPlayer32.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu32) {
 				String _guiToolsTextId32 = java.util.Objects.toString("page", "");
-				String _guiToolsTextValue32 = java.util.Objects.toString(("Page " + (int) (page + 1) + " / " + (int) Math.max(1, Math.ceil(foodDataArray.size() / 18))), "");
+				String _guiToolsTextValue32 = java.util.Objects.toString(("Page " + (int) (page + 1) + " / " + (int) Math.max(1, Math.floor((foodDataArray.size() + 17) / 18))), "");
 				_guiToolsLabelMenu32.sendMenuStateUpdate(_guiToolsLabelPlayer32, 0, "gui_tools:sized:" + _guiToolsTextId32, _guiToolsTextValue32, true);
 				_guiToolsLabelMenu32.sendMenuStateUpdate(_guiToolsLabelPlayer32, 0, "gui_tools:multiline:" + _guiToolsTextId32, _guiToolsTextValue32, true);
 			}

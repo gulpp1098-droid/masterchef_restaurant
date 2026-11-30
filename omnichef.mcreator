@@ -17026,7 +17026,8 @@
         "files": [
           "src/main/java/net/mcreator/omnichef/FoodVariantTooltipRenderer.java"
         ]
-      }
+      },
+      "path": "~/Restaurant Functioning/Custom Elements"
     }
   ],
   "variable_elements": [
