@@ -17015,6 +17015,18 @@
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/ItemTooltips"
+    },
+    {
+      "name": "FoodVariantTooltipRenderer",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "food_variant_tooltip_renderer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/FoodVariantTooltipRenderer.java"
+        ]
+      }
     }
   ],
   "variable_elements": [

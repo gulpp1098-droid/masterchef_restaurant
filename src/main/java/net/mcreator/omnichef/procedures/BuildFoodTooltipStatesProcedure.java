@@ -53,10 +53,10 @@ public class BuildFoodTooltipStatesProcedure {
 			groupObject = databaseObj.get(groupName).getAsJsonObject();
 			tiers = groupObject.get("tiers").getAsJsonObject();
 			tierIndex = 0;
-			for (int _i2 = 0; _i2 < (int) foodArray.size(); _i2++) {
+			for (int _i2 = 0; _i2 < (int) groupObject.get("tier_count").getAsDouble(); _i2++) {
 				foodArray = tiers.get(("" + (int) tierIndex)).getAsJsonArray();
 				foodIndex = 0;
-				for (int _i3 = 0; _i3 < (int) groupObject.get("tier_count").getAsDouble(); _i3++) {
+				for (int _i3 = 0; _i3 < (int) foodArray.size(); _i3++) {
 					foodObject = foodArray.get((int) foodIndex).getAsJsonObject();
 					foodID = foodObject.get("id").getAsString();
 					states.addProperty(foodID, GetDiaryItemStateProcedure.execute(availableInputs, databaseObj, foodStage, ingredientStage, foodID));

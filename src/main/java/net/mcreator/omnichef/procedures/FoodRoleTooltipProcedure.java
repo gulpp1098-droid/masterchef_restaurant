@@ -8,7 +8,6 @@ import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.registries.BuiltInRegistries;
 
@@ -93,27 +92,6 @@ public class FoodRoleTooltipProcedure {
 			}
 			if (!shiftHeld) {
 				tooltip.add(Component.literal("\u00A78Hold Shift to preview variants"));
-			} else {
-				variantIndex = 0;
-				for (int _i1 = 0; _i1 < (int) Math.min(variantCount, 5); _i1++) {
-					variantID = net.mcreator.omnichef.FoodRoleClientCache.getVariants(foodID).get((int) variantIndex);
-					variantMod = variantID.substring(0, variantID.indexOf(':'));
-					variantStack = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse((variantID).toLowerCase(java.util.Locale.ENGLISH)))).copy();
-					variantName = variantStack.getDisplayName().getString() + "[" + variantMod + "]";
-					if ((variantName).length() > 60) {
-						variantName = variantName.substring(0, 56) + "...";
-					}
-					tooltip.add(Component.literal(("\u00A77" + variantName)));
-					variantIndex = variantIndex + 1;
-				}
-				if (variantCount > 5) {
-					tooltip.add(Component.literal(("\u00A78And " + new java.text.DecimalFormat("0").format(variantCount - 5) + " more")));
-				}
-				if (canServe) {
-					tooltip.add(Component.literal("\u00A78Restaurant use only; recipes may differ"));
-				} else {
-					tooltip.add(Component.literal("\u00A78Shared unlock; recipe requirements may differ"));
-				}
 			}
 		}
 	}
