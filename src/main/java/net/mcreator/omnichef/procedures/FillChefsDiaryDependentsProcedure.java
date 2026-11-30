@@ -46,18 +46,20 @@ public class FillChefsDiaryDependentsProcedure {
 			foodStage = GetRestaurantNumberParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
 					"food_stage_tier");
 		}
-		selectedDiscoveryID = GetFoodDiscoveryIDProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem);
-		simulatedDiscovered = discoveredItems.deepCopy();
-		simulatedDiscovered.add(selectedDiscoveryID);
-		simulatedAvailable = GetAvailableRecipeInputsProcedure.execute(simulatedDiscovered, databaseObject);
-		for (int _i1 = 0; _i1 < (int) dependentItems.size(); _i1++) {
-			candidateID = dependentItems.get((int) checkIndex).getAsString();
-			if (GetDiaryItemStateProcedure.execute(availableInputs, databaseObject, foodStage, ingredientStage, candidateID) == 2) {
-				if (GetDiaryItemStateProcedure.execute(simulatedAvailable, databaseObject, foodStage, ingredientStage, candidateID) == 1) {
-					newRecipesCount = newRecipesCount + 1;
+		if (IsFoodInDatabaseProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem)) {
+			selectedDiscoveryID = GetFoodDiscoveryIDProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem);
+			simulatedDiscovered = discoveredItems.deepCopy();
+			simulatedDiscovered.add(selectedDiscoveryID);
+			simulatedAvailable = GetAvailableRecipeInputsProcedure.execute(simulatedDiscovered, databaseObject);
+			for (int _i1 = 0; _i1 < (int) dependentItems.size(); _i1++) {
+				candidateID = dependentItems.get((int) checkIndex).getAsString();
+				if (GetDiaryItemStateProcedure.execute(availableInputs, databaseObject, foodStage, ingredientStage, candidateID) == 2) {
+					if (GetDiaryItemStateProcedure.execute(simulatedAvailable, databaseObject, foodStage, ingredientStage, candidateID) == 1) {
+						newRecipesCount = newRecipesCount + 1;
+					}
 				}
+				checkIndex = checkIndex + 1;
 			}
-			checkIndex = checkIndex + 1;
 		}
 		if (newRecipesCount > 0) {
 			if (entity instanceof Player _guiToolsLabelPlayer5 && _guiToolsLabelPlayer5.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu5) {

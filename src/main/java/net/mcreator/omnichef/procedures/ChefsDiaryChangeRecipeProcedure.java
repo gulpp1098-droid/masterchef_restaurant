@@ -15,7 +15,7 @@ public class ChefsDiaryChangeRecipeProcedure {
 		com.google.gson.JsonArray recipes = new com.google.gson.JsonArray();
 		if (!world.isClientSide()) {
 			databaseObject = ReadFoodDatabaseProcedure.execute(world);
-			foodObject = GetFoodDataFromIDProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem);
+			foodObject = GetDiaryItemDataProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem);
 			if (foodObject.has("recipes")) {
 				recipes = foodObject.get("recipes").getAsJsonArray();
 				newIndex = entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryRecipeIndex + direction;

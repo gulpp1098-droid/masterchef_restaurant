@@ -16,6 +16,7 @@ public class ChefsDiaryOpenRelatedItemProcedure {
 		ItemStack selectedStack = ItemStack.EMPTY;
 		String selectedID = "";
 		com.google.gson.JsonObject databaseObject = new com.google.gson.JsonObject();
+		com.google.gson.JsonObject itemData = new com.google.gson.JsonObject();
 		if (!world.isClientSide()) {
 			selectedStack = (entity instanceof Player _guiToolsDisplayPlayer1 && _guiToolsDisplayPlayer1.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsDisplayMenu1
 					? _guiToolsDisplayMenu1.getMenuState(3, Integer.toString((int) normalDisplayID), ItemStack.EMPTY)
@@ -28,7 +29,8 @@ public class ChefsDiaryOpenRelatedItemProcedure {
 			if (!(selectedStack.getItem() == ItemStack.EMPTY.getItem())) {
 				selectedID = BuiltInRegistries.ITEM.getKey(selectedStack.getItem()).toString();
 				databaseObject = ReadFoodDatabaseProcedure.execute(world);
-				if (IsFoodInDatabaseProcedure.execute(databaseObject, selectedID)) {
+				itemData = GetDiaryItemDataProcedure.execute(databaseObject, selectedID);
+				if (itemData.has("id")) {
 					{
 						OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
 						_vars.DiarySelectedItem = selectedID;
