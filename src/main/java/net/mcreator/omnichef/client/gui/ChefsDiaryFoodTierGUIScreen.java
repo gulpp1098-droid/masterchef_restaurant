@@ -79,6 +79,9 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	@Override
 	public void updateMenuState(int elementType, String name, Object elementState) {
 		menuStateUpdateActive = true;
+		if (elementType == 0 && name.equals("gui_tools:input:input_search") && elementState instanceof String guiTools$text && guiTools$input0 != null) {
+			guiTools$input0.setValue(guiTools$text);
+		}
 		menuStateUpdateActive = false;
 	}
 
@@ -322,6 +325,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				guiGraphics.renderTooltip(font, guiTools$tooltipStack35, mouseX, mouseY);
 			}
 		}
+		if (guiTools$input0 != null)
+			guiTools$input0.render(guiGraphics, mouseX, mouseY, partialTicks);
 	}
 
 	@Override
@@ -2213,10 +2218,13 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		}
 		RenderSystem.disableBlend();
+		guiTools$advancedNineSlice(guiGraphics, net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/button_icon.png"), this.leftPos + -164, this.topPos + 95, 120, 20, 165, 31, 2, 163, 2, 29);
 	}
 
 	@Override
 	public boolean keyPressed(int key, int b, int c) {
+		if (guiTools$input0 != null && guiTools$input0.isFocused() && key != 256)
+			return guiTools$input0.keyPressed(key, b, c);
 		if (key == 256) {
 			this.minecraft.player.closeContainer();
 			return true;
@@ -2863,6 +2871,45 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(image_bookmark_tier_9);
+		guiTools$input0 = new net.minecraft.client.gui.components.EditBox(this.font, this.leftPos + -164, this.topPos + 95, 120, 20, net.minecraft.network.chat.Component.literal("input_search")) {
+			@Override
+			public int getInnerWidth() {
+				return Math.max(1, (int) ((super.getInnerWidth() - 8) / 1.0F));
+			}
+
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+				graphics.enableScissor(getX() + 4, getY(), getX() + getWidth() - 4, getY() + getHeight());
+				graphics.pose().pushPose();
+				try {
+					graphics.pose().translate(getX() + 4, (getY() + (getHeight() - 8F * 1.0F) / 2F), 0F);
+					graphics.pose().scale(1.0F, 1.0F, 1F);
+					graphics.pose().translate(-getX(), -getY(), 0F);
+					super.renderWidget(graphics, mouseX, mouseY, partialTicks);
+				} finally {
+					graphics.pose().popPose();
+					graphics.disableScissor();
+				}
+			}
+
+			@Override
+			public void onClick(double mouseX, double mouseY) {
+				super.onClick(getX() + (mouseX - getX() - 4) / 1.0F, mouseY);
+			}
+		};
+		guiTools$input0.setMaxLength(128);
+		guiTools$input0.setTextColor(-1);
+		guiTools$input0.setBordered(false);
+		guiTools$input0.setHint(net.minecraft.network.chat.Component.literal("Search..."));
+		guiTools$input0.setValue(menu.getMenuState(0, "gui_tools:input:input_search", ""));
+		guiTools$input0.setResponder(content -> {
+			if (!menuStateUpdateActive) {
+				menu.sendMenuStateUpdate(entity, 0, "gui_tools:input:input_search", content, false);
+			}
+		});
+		this.addWidget(guiTools$input0);
+		if (!menuStateUpdateActive)
+			menu.sendMenuStateUpdate(entity, 0, "gui_tools:input:input_search", guiTools$input0.getValue(), false);
 	}
 
 	private void guiTools$renderSizedTextLabel(GuiGraphics guiGraphics, String text, int x, int y, int boxWidth, int color, boolean shadow, float scale, int overflowMode) {
@@ -3194,4 +3241,44 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				com.mojang.blaze3d.systems.RenderSystem.disableBlend();
 		}
 	}
+
+	private static void guiTools$advancedPatch(net.minecraft.client.gui.GuiGraphics graphics, net.minecraft.resources.ResourceLocation texture, int x, int y, int w, int h, int sx, int sy, int sw, int sh, int tw, int th) {
+		if (texture == null || w <= 0 || h <= 0 || sw <= 0 || sh <= 0)
+			return;
+		boolean blend = org.lwjgl.opengl.GL11.glIsEnabled(org.lwjgl.opengl.GL11.GL_BLEND);
+		com.mojang.blaze3d.systems.RenderSystem.enableBlend();
+		com.mojang.blaze3d.systems.RenderSystem.defaultBlendFunc();
+		graphics.pose().pushPose();
+		try {
+			graphics.pose().translate(x, y, 0.0F);
+			graphics.pose().scale(w / (float) sw, h / (float) sh, 1.0F);
+			graphics.blit(texture, 0, 0, sx, sy, sw, sh, tw, th);
+		} finally {
+			graphics.pose().popPose();
+			if (!blend)
+				com.mojang.blaze3d.systems.RenderSystem.disableBlend();
+		}
+	}
+
+	private static void guiTools$advancedNineSlice(net.minecraft.client.gui.GuiGraphics graphics, net.minecraft.resources.ResourceLocation texture, int x, int y, int width, int height, int sourceWidth, int sourceHeight, int left, int right, int top,
+			int bottom) {
+		if (texture == null || width <= 0 || height <= 0)
+			return;
+		int borderWidth = Math.max(0, left) + Math.max(0, sourceWidth - right);
+		int targetLeft = borderWidth == 0 ? 0 : width >= borderWidth ? left : Math.round(width * Math.max(0, left) / (float) borderWidth);
+		int targetRight = width >= borderWidth ? Math.max(0, sourceWidth - right) : width - targetLeft;
+		int borderHeight = Math.max(0, top) + Math.max(0, sourceHeight - bottom);
+		int targetTop = borderHeight == 0 ? 0 : height >= borderHeight ? top : Math.round(height * Math.max(0, top) / (float) borderHeight);
+		int targetBottom = height >= borderHeight ? Math.max(0, sourceHeight - bottom) : height - targetTop;
+		int[] sx = {0, left, right, sourceWidth}, sy = {0, top, bottom, sourceHeight};
+		int[] dx = {0, targetLeft, width - targetRight, width}, dy = {0, targetTop, height - targetBottom, height};
+		for (int row = 0; row < 3; row++)
+			for (int column = 0; column < 3; column++) {
+				int w = dx[column + 1] - dx[column], h = dy[row + 1] - dy[row];
+				if (w > 0 && h > 0)
+					guiTools$advancedPatch(graphics, texture, x + dx[column], y + dy[row], w, h, sx[column], sy[row], sx[column + 1] - sx[column], sy[row + 1] - sy[row], sourceWidth, sourceHeight);
+			}
+	}
+
+	private net.minecraft.client.gui.components.EditBox guiTools$input0;
 }

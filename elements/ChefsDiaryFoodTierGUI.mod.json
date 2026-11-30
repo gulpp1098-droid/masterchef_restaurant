@@ -3381,6 +3381,35 @@
           "y": 22,
           "locked": false
         }
+      },
+      {
+        "type": "advanced_input",
+        "data": {
+          "placeholder": "Search...",
+          "initialText": "",
+          "image": "button_icon.png",
+          "focusedImage": "",
+          "padding": 4,
+          "maxLength": 128,
+          "fontScale": 100,
+          "nineSlice": true,
+          "leftSlice": 2,
+          "rightSlice": 2,
+          "topSlice": 2,
+          "bottomSlice": 2,
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "input_search",
+          "text": "",
+          "isUndecorated": true,
+          "width": 120,
+          "height": 20,
+          "x": 50,
+          "y": 215,
+          "locked": false
+        }
       }
     ],
     "onOpen": "FillChefsDiaryFoodTier",

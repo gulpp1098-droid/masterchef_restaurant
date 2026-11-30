@@ -44,30 +44,30 @@ public class ChefsDiaryItemDetailsGUIScreen extends AbstractContainerScreen<Chef
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
 			String guiTools$sizedLabelText8 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_page_1_1", "Page 1 / 1");
-			if (true && mouseX >= this.leftPos + 32 && mouseX < this.leftPos + 100 && mouseY >= this.topPos + 60 && mouseY < this.topPos + 70 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText8, 68, 1.00F))
+			if (true && (mouseX >= this.leftPos + 32 && mouseX < this.leftPos + 100 && mouseY >= this.topPos + 60 && mouseY < this.topPos + 70) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText8, 68, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText8), mouseX, mouseY);
 		}
-		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -66 && mouseY < this.topPos + -56) {
+		if (true && (mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -66 && mouseY < this.topPos + -56)) {
 			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_0", "Need 1 to Unlock");
 			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
 		}
-		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -41 && mouseY < this.topPos + -31) {
+		if (true && (mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -41 && mouseY < this.topPos + -31)) {
 			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_1", "Need 1 to Unlock");
 			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
 		}
-		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -15 && mouseY < this.topPos + -5) {
+		if (true && (mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + -15 && mouseY < this.topPos + -5)) {
 			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_2", "Need 1 to Unlock");
 			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
 		}
-		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + 10 && mouseY < this.topPos + 20) {
+		if (true && (mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + 10 && mouseY < this.topPos + 20)) {
 			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_3", "Need 1 to Unlock");
 			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
 		}
-		if (true && mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + 35 && mouseY < this.topPos + 45) {
+		if (true && (mouseX >= this.leftPos + 36 && mouseX < this.leftPos + 131 && mouseY >= this.topPos + 35 && mouseY < this.topPos + 45)) {
 			String guiTools$text = menu.getMenuState(0, "gui_tools:sized:dependent_row_4", "Need 1 to Unlock");
 			if (guiTools$advancedTextTruncated(this.font, guiTools$text, 95, 10, 1.0F, false, ""))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$text), mouseX, mouseY);
