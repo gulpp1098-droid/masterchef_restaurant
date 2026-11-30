@@ -32,9 +32,11 @@ public class BuildFoodTooltipStatesProcedure {
 		double foodIndex = 0;
 		double intermediateIndex = 0;
 		restaurantIndex = RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
-		groupObject = databaseObject;
+		databaseObj = databaseObject;
 		if (restaurantIndex < 0) {
-			return states;
+			result.add("states", states);
+			result.add("keys", keys);
+			return result;
 		}
 		discoveredItems = GetDiscoveredItemsProcedure.execute(world, entity);
 		availableInputs = GetAvailableRecipeInputsProcedure.execute(discoveredItems, databaseObject);
@@ -51,7 +53,7 @@ public class BuildFoodTooltipStatesProcedure {
 			groupObject = databaseObj.get(groupName).getAsJsonObject();
 			tiers = groupObject.get("tiers").getAsJsonObject();
 			tierIndex = 0;
-			for (int _i2 = 0; _i2 < (int) groupObject.get("tier_count").getAsDouble(); _i2++) {
+			for (int _i2 = 0; _i2 < (int) foodArray.size(); _i2++) {
 				foodArray = tiers.get(("" + (int) tierIndex)).getAsJsonArray();
 				foodIndex = 0;
 				for (int _i3 = 0; _i3 < (int) groupObject.get("tier_count").getAsDouble(); _i3++) {
@@ -69,7 +71,7 @@ public class BuildFoodTooltipStatesProcedure {
 		diagnostics = technical.get("diagnostics").getAsJsonObject();
 		intermediates = diagnostics.get("preparation_intermediates").getAsJsonArray();
 		for (int _i1 = 0; _i1 < (int) intermediates.size(); _i1++) {
-			foodID = foodArray.get((int) intermediateIndex).getAsString();
+			foodID = intermediates.get((int) intermediateIndex).getAsString();
 			if (IsRecipeInputAvailableProcedure.execute(availableInputs, databaseObj, foodID)) {
 				states.addProperty(foodID, 4);
 			} else {
