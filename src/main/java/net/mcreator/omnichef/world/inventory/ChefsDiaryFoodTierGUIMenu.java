@@ -2,6 +2,7 @@ package net.mcreator.omnichef.world.inventory;
 
 import net.neoforged.neoforge.items.ItemStackHandler;
 import net.neoforged.neoforge.items.IItemHandler;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerContainerEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -19,6 +20,7 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.omnichef.procedures.FillChefsDiaryFoodTierProcedure;
+import net.mcreator.omnichef.procedures.ChefsDiarySearchTickProcedure;
 import net.mcreator.omnichef.init.OmnichefModMenus;
 
 import java.util.function.Supplier;
@@ -88,6 +90,18 @@ public class ChefsDiaryFoodTierGUIMenu extends AbstractContainerMenu implements 
 	@Override
 	public Map<String, Object> getMenuState() {
 		return menuState;
+	}
+
+	@SubscribeEvent
+	public static void onPlayerTick(PlayerTickEvent.Post event) {
+		Player entity = event.getEntity();
+		if (entity.containerMenu instanceof ChefsDiaryFoodTierGUIMenu menu) {
+			Level world = menu.world;
+			double x = menu.x;
+			double y = menu.y;
+			double z = menu.z;
+			ChefsDiarySearchTickProcedure.execute(world, entity);
+		}
 	}
 
 	@SubscribeEvent

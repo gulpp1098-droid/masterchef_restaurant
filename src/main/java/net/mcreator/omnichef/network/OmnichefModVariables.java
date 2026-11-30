@@ -114,6 +114,7 @@ public class OmnichefModVariables {
 		clone.DiaryDependentFilter = original.DiaryDependentFilter;
 		clone.DiaryFoodFilter = original.DiaryFoodFilter;
 		clone.DiaryAvailableTiers = original.DiaryAvailableTiers;
+		clone.DiaryFoodSearch = original.DiaryFoodSearch;
 		if (!event.isWasDeath()) {
 			clone.RestaurantBoundaryData = original.RestaurantBoundaryData;
 			clone.RestaurantPreviewData = original.RestaurantPreviewData;
@@ -344,6 +345,7 @@ public class OmnichefModVariables {
 		public double DiaryDependentFilter = 0;
 		public double DiaryFoodFilter = 0;
 		public String DiaryAvailableTiers = "\"\"";
+		public String DiaryFoodSearch = "\"\"";
 
 		@Override
 		public CompoundTag serializeNBT(HolderLookup.Provider lookupProvider) {
@@ -380,6 +382,7 @@ public class OmnichefModVariables {
 			nbt.putDouble("DiaryDependentFilter", DiaryDependentFilter);
 			nbt.putDouble("DiaryFoodFilter", DiaryFoodFilter);
 			nbt.putString("DiaryAvailableTiers", DiaryAvailableTiers);
+			nbt.putString("DiaryFoodSearch", DiaryFoodSearch);
 			return nbt;
 		}
 
@@ -417,6 +420,7 @@ public class OmnichefModVariables {
 			DiaryDependentFilter = nbt.getDouble("DiaryDependentFilter");
 			DiaryFoodFilter = nbt.getDouble("DiaryFoodFilter");
 			DiaryAvailableTiers = nbt.getString("DiaryAvailableTiers");
+			DiaryFoodSearch = nbt.getString("DiaryFoodSearch");
 		}
 
 		public void markSyncDirty() {

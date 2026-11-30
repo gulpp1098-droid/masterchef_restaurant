@@ -1,7 +1,10 @@
 package net.mcreator.omnichef.procedures;
 
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.registries.BuiltInRegistries;
 
 import net.mcreator.omnichef.network.OmnichefModVariables;
 
@@ -16,13 +19,16 @@ public class GetFilteredDiaryFoodDataProcedure {
 		com.google.gson.JsonArray discoveredItems = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray availableInputs = new com.google.gson.JsonArray();
 		String foodID = "";
+		String searchText = "";
+		String itemName = "";
 		double restaurantIndex = 0;
 		double ingredientStage = 0;
 		double foodStage = 0;
 		double itemState = 0;
 		double index = 0;
 		foodArray = GetFoodDataFromGroupTierProcedure.execute(world, tier, groupName);
-		if (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodFilter == 0) {
+		searchText = (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodSearch).toLowerCase();
+		if (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodFilter == 0 && (searchText).equals("")) {
 			return foodArray;
 		}
 		databaseObject = ReadFoodDatabaseProcedure.execute(world);
@@ -40,8 +46,9 @@ public class GetFilteredDiaryFoodDataProcedure {
 		for (int _i1 = 0; _i1 < (int) foodArray.size(); _i1++) {
 			foodObject = foodArray.get((int) index).getAsJsonObject();
 			foodID = foodObject.get("id").getAsString();
+			itemName = (new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse((foodID).toLowerCase(java.util.Locale.ENGLISH)))).getDisplayName().getString()).toLowerCase();
 			itemState = GetDiaryItemStateProcedure.execute(availableInputs, databaseObject, foodStage, ingredientStage, foodID);
-			if (itemState == entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodFilter) {
+			if ((0 == entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodFilter || itemState == entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryFoodFilter) && ((searchText).equals("") || itemName.contains(searchText))) {
 				filteredArray.add(foodObject);
 			}
 			index = index + 1;
