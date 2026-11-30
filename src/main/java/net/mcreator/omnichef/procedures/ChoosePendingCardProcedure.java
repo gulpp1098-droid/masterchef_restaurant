@@ -128,6 +128,7 @@ public class ChoosePendingCardProcedure {
 					}
 				}
 				CreateOverlayDataTransferProcedure.execute(world, entity);
+				SendFoodTooltipStatesToPlayerProcedure.execute(world, entity, database);
 			}
 		}
 	}

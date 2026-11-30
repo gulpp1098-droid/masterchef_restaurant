@@ -35,6 +35,7 @@ public class RestaurantLevelUpCheckProcedure {
 						_player3.displayClientMessage(Component.literal(("Your restaurant reached Level " + (int) (restaurantLevel + 1) + "!")).withStyle(ChatFormatting.GREEN), false);
 					CreateOverlayDataTransferProcedure.execute(world, ownerentity);
 					CreateGUIDataTransferProcedure.execute(world, ownerentity);
+					SendFoodTooltipStatesToPlayerProcedure.execute(world, ownerentity, ReadFoodDatabaseProcedure.execute(world));
 				}
 				return restaurantLevel + 1;
 			}

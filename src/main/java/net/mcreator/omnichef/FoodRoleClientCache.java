@@ -16,6 +16,7 @@ import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 public class FoodRoleClientCache {
     private static final Map<String, String> ROLES = new HashMap<>();
     private static final Map<String, Integer> TIERS = new HashMap<>();
+    private static final Map<String, Integer> STATES = new HashMap<>();
     private static final Map<String, String> DISCOVERIES = new HashMap<>();
     private static final Map<String, Boolean> SERVABLE = new HashMap<>();
     private static final Map<String, List<String>> VARIANTS = new HashMap<>();
@@ -23,6 +24,19 @@ public class FoodRoleClientCache {
     public static void receive(JsonObject payload) {
         if (payload == null) return;
         if (payload.has("reset") && payload.get("reset").getAsBoolean()) clear();
+
+        if (payload.has("reset_states")
+        && payload.get("reset_states").getAsBoolean()) {
+    STATES.clear();
+}
+
+JsonObject states = payload.getAsJsonObject("states");
+
+if (states != null) {
+    for (var entry : states.entrySet()) {
+        STATES.put(entry.getKey(), entry.getValue().getAsInt());
+    }
+}
 
         JsonObject roles = payload.getAsJsonObject("roles");
         if (roles == null) return;
@@ -45,7 +59,9 @@ public class FoodRoleClientCache {
                 role = entry.getValue().getAsString();
             }
 
-            if (!"FOOD".equals(role) && !"INGREDIENT".equals(role)) continue;
+            if (!"FOOD".equals(role)
+        && !"INGREDIENT".equals(role)
+        && !"INTERMEDIATE".equals(role)) continue;
             ROLES.put(itemId, role);
             if (tier >= 0) TIERS.put(itemId, tier);
             else TIERS.remove(itemId);
@@ -61,6 +77,10 @@ public class FoodRoleClientCache {
             }
         }
     }
+
+    public static int getState(String itemId) {
+    return STATES.getOrDefault(getDiscoveryID(itemId), 0);
+}
 
     public static String getRole(String itemId) {
         return ROLES.getOrDefault(itemId, "");
@@ -97,6 +117,7 @@ public class FoodRoleClientCache {
         DISCOVERIES.clear();
         SERVABLE.clear();
         VARIANTS.clear();
+        STATES.clear();
     }
 
     @SubscribeEvent

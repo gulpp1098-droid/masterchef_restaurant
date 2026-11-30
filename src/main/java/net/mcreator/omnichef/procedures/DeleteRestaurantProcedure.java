@@ -119,6 +119,7 @@ public class DeleteRestaurantProcedure {
 				_vars.Restaurant_ID = -1;
 				_vars.markSyncDirty();
 			}
+			SendFoodTooltipStatesToPlayerProcedure.execute(world, entity, ReadFoodDatabaseProcedure.execute(world));
 			if (entity instanceof Player _player)
 				_player.closeContainer();
 		}

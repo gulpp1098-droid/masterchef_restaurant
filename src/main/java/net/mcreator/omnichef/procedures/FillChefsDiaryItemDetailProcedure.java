@@ -60,7 +60,7 @@ public class FillChefsDiaryItemDetailProcedure {
 				role = foodObject.get("role").getAsString();
 				if ((role).equals("INTERMEDIATE")) {
 					if (entity instanceof Player _guiToolsLabelPlayer4 && _guiToolsLabelPlayer4.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsLabelMenu4) {
-						_guiToolsLabelMenu4.sendMenuStateUpdate(_guiToolsLabelPlayer4, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy", ""), java.util.Objects.toString("Preparation intermediate", ""), true);
+						_guiToolsLabelMenu4.sendMenuStateUpdate(_guiToolsLabelPlayer4, 0, "gui_tools:sized:" + java.util.Objects.toString("sized_text_label_text_label_copy", ""), java.util.Objects.toString("Intermediate", ""), true);
 					}
 				} else {
 					tier = foodObject.get("tier").getAsDouble();
