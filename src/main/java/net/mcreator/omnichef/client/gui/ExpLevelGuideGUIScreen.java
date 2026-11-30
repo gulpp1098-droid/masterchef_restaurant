@@ -174,13 +174,14 @@ public class ExpLevelGuideGUIScreen extends AbstractContainerScreen<ExpLevelGuid
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_after_customers_finish_eating_t",
 						"After a meal, customers leave coins on their Service Table. What they ordered and how satisfied they were both affect the payment.\nI can collect the money from the table once they leave."),
-				-145, -78, 130, 84, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_a_table_with_waiting_payment_wil", "A table holding uncollected payment cannot welcome another group."), -145, 23, 130, 48, -12829636,
-				false, 1.00F, 0, 0);
+				-145, -78, 130, 84, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_after_customers_finish_eating_t", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_a_table_with_waiting_payment_wil", "A table holding uncollected payment cannot welcome another group."), -145, 23, 130, 48,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_a_table_with_waiting_payment_wil", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_experience_is_added_to_your_rest",
 				"Good service builds my restaurant\u2019s reputation. Perfect orders bring the full reward, while mistakes reduce it.\nLeaving too many parts of an order missing may even cost me reputation. With enough of it, my restaurant will reach new levels and opportunities."),
-				4, -78, 130, 126, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_reputation_and_earnings", "Reputation and Earnings"), -145, -98, 120, 40, -12829636, false, 1.00F, 0, 0);
+				4, -78, 130, 126, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_experience_is_added_to_your_rest", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_reputation_and_earnings", "Reputation and Earnings"), -145, -98, 120, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_reputation_and_earnings", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

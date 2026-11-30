@@ -50,22 +50,22 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
 			String guiTools$sizedLabelText0 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_1_name", "");
-			if (true && mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 19 && mouseY < this.topPos + 27 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 54, 0.75F))
+			if (true && (mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 19 && mouseY < this.topPos + 27) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 54, 0.75F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText0), mouseX, mouseY);
 			String guiTools$sizedLabelText1 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_2_name", "");
-			if (true && mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 36 && mouseY < this.topPos + 44 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 54, 0.75F))
+			if (true && (mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 36 && mouseY < this.topPos + 44) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 54, 0.75F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText1), mouseX, mouseY);
 			String guiTools$sizedLabelText2 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_3_name", "");
-			if (true && mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 54 && mouseY < this.topPos + 62 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText2, 54, 0.75F))
+			if (true && (mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 54 && mouseY < this.topPos + 62) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText2, 54, 0.75F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText2), mouseX, mouseY);
 			String guiTools$sizedLabelText3 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_4_name", "");
-			if (true && mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 71 && mouseY < this.topPos + 79 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText3, 54, 0.75F))
+			if (true && (mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 71 && mouseY < this.topPos + 79) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText3, 54, 0.75F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText3), mouseX, mouseY);
 			String guiTools$sizedLabelText4 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_5_name", "");
-			if (true && mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 89 && mouseY < this.topPos + 97 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText4, 54, 0.75F))
+			if (true && (mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 89 && mouseY < this.topPos + 97) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText4, 54, 0.75F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText4), mouseX, mouseY);
 			String guiTools$sizedLabelText5 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_6_name", "");
-			if (true && mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 106 && mouseY < this.topPos + 114 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText5, 54, 0.75F))
+			if (true && (mouseX >= this.leftPos + 110 && mouseX < this.leftPos + 164 && mouseY >= this.topPos + 106 && mouseY < this.topPos + 114) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText5, 54, 0.75F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText5), mouseX, mouseY);
 		}
 		guiTools$itemDisplayTooltips : {
@@ -172,16 +172,7 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 92), (1.0F - 1.0f) * (this.topPos + 14), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 92, this.topPos + 14);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 92, this.topPos + 14);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 92, this.topPos + 14);
 					if (!guiTools$displayMasked0)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack0, this.leftPos + 92, this.topPos + 14);
 				} finally {
@@ -199,16 +190,7 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 92), (1.0F - 1.0f) * (this.topPos + 32), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 92, this.topPos + 32);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 92, this.topPos + 32);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 92, this.topPos + 32);
 					if (!guiTools$displayMasked1)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack1, this.leftPos + 92, this.topPos + 32);
 				} finally {
@@ -226,16 +208,7 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 92), (1.0F - 1.0f) * (this.topPos + 49), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 92, this.topPos + 49);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 92, this.topPos + 49);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 92, this.topPos + 49);
 					if (!guiTools$displayMasked2)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack2, this.leftPos + 92, this.topPos + 49);
 				} finally {
@@ -253,16 +226,7 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 92), (1.0F - 1.0f) * (this.topPos + 67), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked3) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 92, this.topPos + 67);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 92, this.topPos + 67);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 92, this.topPos + 67);
 					if (!guiTools$displayMasked3)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack3, this.leftPos + 92, this.topPos + 67);
 				} finally {
@@ -280,16 +244,7 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 92), (1.0F - 1.0f) * (this.topPos + 84), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked4) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 92, this.topPos + 84);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 92, this.topPos + 84);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 92, this.topPos + 84);
 					if (!guiTools$displayMasked4)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack4, this.leftPos + 92, this.topPos + 84);
 				} finally {
@@ -330,16 +285,7 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 92), (1.0F - 1.0f) * (this.topPos + 102), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked5) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 92, this.topPos + 102);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 92, this.topPos + 102);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 92, this.topPos + 102);
 					if (!guiTools$displayMasked5)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack5, this.leftPos + 92, this.topPos + 102);
 				} finally {
@@ -396,17 +342,23 @@ public class ClientOrderGUIScreen extends AbstractContainerScreen<ClientOrderGUI
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_1_name", ""), 110, 19, 54, -12829636, false, 0.75F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_1_name", ""), 110, 19, 54,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_1_name", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_2_name", ""), 110, 36, 54, -12829636, false, 0.75F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_2_name", ""), 110, 36, 54,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_2_name", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_3_name", ""), 110, 54, 54, -12829636, false, 0.75F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_3_name", ""), 110, 54, 54,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_3_name", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_4_name", ""), 110, 71, 54, -12829636, false, 0.75F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_4_name", ""), 110, 71, 54,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_4_name", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_5_name", ""), 110, 89, 54, -12829636, false, 0.75F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_5_name", ""), 110, 89, 54,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_5_name", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_6_name", ""), 110, 106, 54, -12829636, false, 0.75F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_6_name", ""), 110, 106, 54,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_6_name", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 2);
 	}
 
 	@Override

@@ -184,11 +184,11 @@ public class LocationGuideP2GUIScreen extends AbstractContainerScreen<LocationGu
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_before_placing_down_your_blocks",
 						"Every new area must share a full side with an area I already own. Diagonal connections do not count.\nApparently, my restaurant cannot be held together by one corner and optimism."),
-				-145, -87, 130, 95, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 95, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_before_placing_down_your_blocks", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_after_that_you_can_claim_3_more",
 						"My areas cannot overlap or touch areas claimed by another restaurant. The first area of a new restaurant must be placed even farther away. This should prevent two chefs from accidentally sharing the same kitchen."),
-				4, -98, 130, 98, -12829636, false, 1.00F, 0, 0);
+				4, -98, 130, 98, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_after_that_you_can_claim_3_more", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

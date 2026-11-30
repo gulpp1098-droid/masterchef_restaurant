@@ -179,12 +179,14 @@ public class ChefsDiaryMenuGUIScreen extends AbstractContainerScreen<ChefsDiaryM
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple",
 						"I can check my menus using the menu button in my inventory.\nOne tells me what to prepare for service; the other lets me plan further ahead. A little preparation should save me a few frantic trips to the pantry."),
-				-145, -87, 130, 52, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 52, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_contains_the_dishes_your_custome", "These are the dishes for my current or upcoming service. While the restaurant is open, my guests choose their orders from this menu."), 4,
-				-87, 125, 40, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_contains_the_dishes_your_custome_copy",
-				"A preview of the menu that follows my current service. I can gather its ingredients in advance, but my guests will not order from it during the current opening."), 4, -15, 125, 74, -12829636, false, 1.00F, 0, 0);
+				-87, 125, 40, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_contains_the_dishes_your_custome", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_contains_the_dishes_your_custome_copy",
+						"A preview of the menu that follows my current service. I can gather its ingredients in advance, but my guests will not order from it during the current opening."),
+				4, -15, 125, 74, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_contains_the_dishes_your_custome_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

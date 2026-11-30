@@ -51,10 +51,10 @@ public class ChefsDiaryStatsGUIScreen extends AbstractContainerScreen<ChefsDiary
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
 			String guiTools$sizedLabelText0 = menu.getMenuState(0, "gui_tools:sized:restaurant_s_name", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRestaurantNameProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -145 && mouseX < this.leftPos + -15 && mouseY >= this.topPos + -3 && mouseY < this.topPos + 7 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 130, 1.00F))
+			if (true && (mouseX >= this.leftPos + -145 && mouseX < this.leftPos + -15 && mouseY >= this.topPos + -3 && mouseY < this.topPos + 7) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 130, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText0), mouseX, mouseY);
 			String guiTools$sizedLabelText1 = menu.getMenuState(0, "gui_tools:sized:restaurant_s_owner", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRestaurantOwnerProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -145 && mouseX < this.leftPos + -15 && mouseY >= this.topPos + 10 && mouseY < this.topPos + 20 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 130, 1.00F))
+			if (true && (mouseX >= this.leftPos + -145 && mouseX < this.leftPos + -15 && mouseY >= this.topPos + 10 && mouseY < this.topPos + 20) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 130, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText1), mouseX, mouseY);
 		}
 	}
@@ -186,15 +186,17 @@ public class ChefsDiaryStatsGUIScreen extends AbstractContainerScreen<ChefsDiary
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_stats_gui.label_restaurant_stars"), 4, -98, -12829636, false);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:restaurant_s_name", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRestaurantNameProcedure.execute(entity), "")), -145, -3, 130,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:restaurant_s_name", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:restaurant_s_owner", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRestaurantOwnerProcedure.execute(entity), "")), -145, 10, 130,
-					-12829636, false, 1.00F, 2);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_a_little_record_of_how_far_my_re",
-				"A little record of how far my restaurant has come. Every busy shift adds another chapter, though some days are better left out of the story."), -145, -75, 130, 69, -12829636, false, 1.00F, 0, 0);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:restaurant_s_owner", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_a_little_record_of_how_far_my_re",
+						"A little record of how far my restaurant has come. Every busy shift adds another chapter, though some days are better left out of the story."),
+				-145, -75, 130, 69, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_a_little_record_of_how_far_my_re", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_these_stars_mark_the_milestones",
 				"These stars mark the milestones along my restaurant's journey. \nWhen my reputation reaches the next milestone, I need to impress a critic before I can keep climbing. Until then, there is always another meal worth getting right."),
-				4, -56, 130, 111, -12829636, false, 1.00F, 0, 0);
+				4, -56, 130, 111, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_these_stars_mark_the_milestones", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

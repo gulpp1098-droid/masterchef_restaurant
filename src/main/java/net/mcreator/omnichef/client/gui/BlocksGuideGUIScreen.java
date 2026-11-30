@@ -179,16 +179,7 @@ public class BlocksGuideGUIScreen extends AbstractContainerScreen<BlocksGuideGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 57), (1.0F - 1.0f) * (this.topPos + -83), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 57, this.topPos + -83);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 57, this.topPos + -83);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 57, this.topPos + -83);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -204,16 +195,7 @@ public class BlocksGuideGUIScreen extends AbstractContainerScreen<BlocksGuideGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 30), (1.0F - 1.0f) * (this.topPos + -83), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 30, this.topPos + -83);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 30, this.topPos + -83);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 30, this.topPos + -83);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -229,16 +211,7 @@ public class BlocksGuideGUIScreen extends AbstractContainerScreen<BlocksGuideGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 3), (1.0F - 1.0f) * (this.topPos + -83), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 3, this.topPos + -83);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 3, this.topPos + -83);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 3, this.topPos + -83);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -254,16 +227,7 @@ public class BlocksGuideGUIScreen extends AbstractContainerScreen<BlocksGuideGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 111), (1.0F - 1.0f) * (this.topPos + -83), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked3) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 111, this.topPos + -83);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 111, this.topPos + -83);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 111, this.topPos + -83);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -279,16 +243,7 @@ public class BlocksGuideGUIScreen extends AbstractContainerScreen<BlocksGuideGUI
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 84), (1.0F - 1.0f) * (this.topPos + -83), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked4) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 84, this.topPos + -83);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 84, this.topPos + -83);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 84, this.topPos + -83);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -310,8 +265,9 @@ public class BlocksGuideGUIScreen extends AbstractContainerScreen<BlocksGuideGUI
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_before_customers_can_visit_your",
 				"An empty room and a dream are apparently not enough. To run this place properly, I need:\n- Reception\n- Service Table\n- Chair\n- Preparation Station\n- Extra Queue Rugs(opt.)\nEach piece has its own job. Without them, my restaurant is mostly just a room where I stand around holding a spatula."),
-				-145, -79, 130, 160, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_what_my_restaurant_needs", "What My Restaurant Needs."), -145, -98, 124, 21, -12829636, false, 1.00F, 0, 0);
+				-145, -79, 130, 160, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_before_customers_can_visit_your", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_what_my_restaurant_needs", "What My Restaurant Needs."), -145, -98, 124, 21,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_what_my_restaurant_needs", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

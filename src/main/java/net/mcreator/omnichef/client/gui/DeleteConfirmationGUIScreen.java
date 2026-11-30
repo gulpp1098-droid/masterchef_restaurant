@@ -122,7 +122,7 @@ public class DeleteConfirmationGUIScreen extends AbstractContainerScreen<DeleteC
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_your_restaurant_progress_will_be", "Do you want to delete your restaurant? Process is pernament and cannot be reversed. You will lose all your progress."), -97, -69, 205, 51,
-				-12829636, false, 1.00F, 0, 3);
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_your_restaurant_progress_will_be", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 3);
 	}
 
 	@Override

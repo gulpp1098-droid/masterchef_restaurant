@@ -325,8 +325,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				guiGraphics.renderTooltip(font, guiTools$tooltipStack35, mouseX, mouseY);
 			}
 		}
-		if (guiTools$input0 != null)
-			guiTools$input0.render(guiGraphics, mouseX, mouseY, partialTicks);
 	}
 
 	@Override
@@ -2880,14 +2878,17 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			@Override
 			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 				graphics.enableScissor(getX() + 4, getY(), getX() + getWidth() - 4, getY() + getHeight());
-				graphics.pose().pushPose();
 				try {
-					graphics.pose().translate(getX() + 4, (getY() + (getHeight() - 8F * 1.0F) / 2F), 0F);
-					graphics.pose().scale(1.0F, 1.0F, 1F);
-					graphics.pose().translate(-getX(), -getY(), 0F);
-					super.renderWidget(graphics, mouseX, mouseY, partialTicks);
+					graphics.pose().pushPose();
+					try {
+						graphics.pose().translate(getX() + 4, (getY() + (getHeight() - 8F * 1.0F) / 2F), 0F);
+						graphics.pose().scale(1.0F, 1.0F, 1F);
+						graphics.pose().translate(-getX(), -getY(), 0F);
+						super.renderWidget(graphics, mouseX, mouseY, partialTicks);
+					} finally {
+						graphics.pose().popPose();
+					}
 				} finally {
-					graphics.pose().popPose();
 					graphics.disableScissor();
 				}
 			}
@@ -2907,7 +2908,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				menu.sendMenuStateUpdate(entity, 0, "gui_tools:input:input_search", content, false);
 			}
 		});
-		this.addWidget(guiTools$input0);
+		this.addRenderableWidget(guiTools$input0);
 		if (!menuStateUpdateActive)
 			menu.sendMenuStateUpdate(entity, 0, "gui_tools:input:input_search", guiTools$input0.getValue(), false);
 	}

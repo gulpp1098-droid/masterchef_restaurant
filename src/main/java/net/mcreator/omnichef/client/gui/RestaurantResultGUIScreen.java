@@ -43,43 +43,43 @@ public class RestaurantResultGUIScreen extends AbstractContainerScreen<Restauran
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
 			String guiTools$sizedLabelText0 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_day_18_results", "DAY 18 RESULTS");
-			if (true && mouseX >= this.leftPos + -110 && mouseX < this.leftPos + 10 && mouseY >= this.topPos + -8 && mouseY < this.topPos + 2 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -110 && mouseX < this.leftPos + 10 && mouseY >= this.topPos + -8 && mouseY < this.topPos + 2) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText0), mouseX, mouseY);
 			String guiTools$sizedLabelText1 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_customers_20", "CUSTOMERS: 20");
-			if (true && mouseX >= this.leftPos + -125 && mouseX < this.leftPos + -5 && mouseY >= this.topPos + 12 && mouseY < this.topPos + 25 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 120, 1.25F))
+			if (true && (mouseX >= this.leftPos + -125 && mouseX < this.leftPos + -5 && mouseY >= this.topPos + 12 && mouseY < this.topPos + 25) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 120, 1.25F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText1), mouseX, mouseY);
 			String guiTools$sizedLabelText2 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfaction", "SATISFACTION");
-			if (true && mouseX >= this.leftPos + -149 && mouseX < this.leftPos + -29 && mouseY >= this.topPos + 103 && mouseY < this.topPos + 113 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText2, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -149 && mouseX < this.leftPos + -29 && mouseY >= this.topPos + 103 && mouseY < this.topPos + 113) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText2, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText2), mouseX, mouseY);
 			String guiTools$sizedLabelText3 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_coins_earned", "COINS EARNED");
-			if (true && mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 123 && mouseY < this.topPos + 133 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText3, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 123 && mouseY < this.topPos + 133) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText3, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText3), mouseX, mouseY);
 			String guiTools$sizedLabelText4 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_coins_earned_copy", "REPUTATION EARNED");
-			if (true && mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 143 && mouseY < this.topPos + 153 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText4, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 143 && mouseY < this.topPos + 153) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText4, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText4), mouseX, mouseY);
 			String guiTools$sizedLabelText5 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_perfect", "PERFECT");
-			if (true && mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 30 && mouseY < this.topPos + 40 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText5, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 30 && mouseY < this.topPos + 40) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText5, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText5), mouseX, mouseY);
 			String guiTools$sizedLabelText6 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfied", "SATISFIED");
-			if (true && mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 50 && mouseY < this.topPos + 60 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText6, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 50 && mouseY < this.topPos + 60) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText6, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText6), mouseX, mouseY);
 			String guiTools$sizedLabelText7 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_lost", "LOST");
-			if (true && mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 70 && mouseY < this.topPos + 80 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText7, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + -126 && mouseX < this.leftPos + -6 && mouseY >= this.topPos + 70 && mouseY < this.topPos + 80) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText7, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText7), mouseX, mouseY);
 			String guiTools$sizedLabelText8 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_day_18_results_copy", "SERVICE NOTES");
-			if (true && mouseX >= this.leftPos + 53 && mouseX < this.leftPos + 173 && mouseY >= this.topPos + -8 && mouseY < this.topPos + 2 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText8, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + 53 && mouseX < this.leftPos + 173 && mouseY >= this.topPos + -8 && mouseY < this.topPos + 2) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText8, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText8), mouseX, mouseY);
 			String guiTools$sizedLabelText9 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_customers_20_copy", "Orders with mistakes");
-			if (true && mouseX >= this.leftPos + 37 && mouseX < this.leftPos + 165 && mouseY >= this.topPos + 14 && mouseY < this.topPos + 24 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText9, 128, 1.00F))
+			if (true && (mouseX >= this.leftPos + 37 && mouseX < this.leftPos + 165 && mouseY >= this.topPos + 14 && mouseY < this.topPos + 24) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText9, 128, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText9), mouseX, mouseY);
 			String guiTools$sizedLabelText10 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_perfect_copy", "Missing food");
-			if (true && mouseX >= this.leftPos + 31 && mouseX < this.leftPos + 151 && mouseY >= this.topPos + 30 && mouseY < this.topPos + 40 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText10, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + 31 && mouseX < this.leftPos + 151 && mouseY >= this.topPos + 30 && mouseY < this.topPos + 40) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText10, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText10), mouseX, mouseY);
 			String guiTools$sizedLabelText11 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfied_copy", "Extra food");
-			if (true && mouseX >= this.leftPos + 31 && mouseX < this.leftPos + 151 && mouseY >= this.topPos + 50 && mouseY < this.topPos + 60 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText11, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + 31 && mouseX < this.leftPos + 151 && mouseY >= this.topPos + 50 && mouseY < this.topPos + 60) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText11, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText11), mouseX, mouseY);
 			String guiTools$sizedLabelText12 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_lost_copy", "Wrong food");
-			if (true && mouseX >= this.leftPos + 31 && mouseX < this.leftPos + 151 && mouseY >= this.topPos + 70 && mouseY < this.topPos + 80 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText12, 120, 1.00F))
+			if (true && (mouseX >= this.leftPos + 31 && mouseX < this.leftPos + 151 && mouseY >= this.topPos + 70 && mouseY < this.topPos + 80) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText12, 120, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText12), mouseX, mouseY);
 		}
 	}
@@ -206,37 +206,54 @@ public class RestaurantResultGUIScreen extends AbstractContainerScreen<Restauran
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_day_18_results", "DAY 18 RESULTS"), -110, -8, 120, -1, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_day_18_results", "DAY 18 RESULTS"), -110, -8, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_day_18_results", 16777215.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_customers_20", "CUSTOMERS: 20"), -125, 12, 120, -12829636, false, 1.25F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_customers_20", "CUSTOMERS: 20"), -125, 12, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_customers_20", 3947580.0).intValue() & 0xFFFFFF)), false, 1.25F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfaction", "SATISFACTION"), -149, 103, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfaction", "SATISFACTION"), -149, 103, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_satisfaction", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_coins_earned", "COINS EARNED"), -126, 123, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_coins_earned", "COINS EARNED"), -126, 123, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_coins_earned", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_coins_earned_copy", "REPUTATION EARNED"), -126, 143, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_coins_earned_copy", "REPUTATION EARNED"), -126, 143, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_coins_earned_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_perfect", "PERFECT"), -126, 30, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_perfect", "PERFECT"), -126, 30, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_perfect", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfied", "SATISFIED"), -126, 50, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfied", "SATISFIED"), -126, 50, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_satisfied", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_lost", "LOST"), -126, 70, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_lost", "LOST"), -126, 70, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_lost", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_day_18_results_copy", "SERVICE NOTES"), 53, -8, 120, -1, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_day_18_results_copy", "SERVICE NOTES"), 53, -8, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_day_18_results_copy", 16777215.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_customers_20_copy", "Orders with mistakes"), 37, 14, 128, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_customers_20_copy", "Orders with mistakes"), 37, 14, 128,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_customers_20_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_perfect_copy", "Missing food"), 31, 30, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_perfect_copy", "Missing food"), 31, 30, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_perfect_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfied_copy", "Extra food"), 31, 50, 120, -12829636, false, 1.00F, 2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_satisfied_copy", "Extra food"), 31, 50, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_satisfied_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
-			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_lost_copy", "Wrong food"), 31, 70, 120, -12829636, false, 1.00F, 2);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_1062", "10\n\n6\n\n2"), -126, 29, 120, 40, -12829636, false, 1.00F, 0, 1);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_1002010", "100%\n\n+20\n\n+10"), -126, 102, 120, 40, -12829636, false, 1.00F, 0, 1);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_1062_copy", "3\n\n1\n\n2"), 25, 29, 120, 40, -12829636, false, 1.00F, 0, 1);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_one_order_may_contain_several_mi", "One order may contain several mistakes."), 32, 85, 114, 40, -12829636, false, 1.00F, 0, 2);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_one_order_may_contain_several_mi_copy", "Check food types and amounts before serving."), 32, 125, 114, 40, -12829636, false, 1.00F, 0,
-				2);
+			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_lost_copy", "Wrong food"), 31, 70, 120,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_lost_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_1062", "10\n\n6\n\n2"), -126, 29, 120, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_1062", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 1);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_1002010", "100%\n\n+20\n\n+10"), -126, 102, 120, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_1002010", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 1);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_1062_copy", "3\n\n1\n\n2"), 25, 29, 120, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_1062_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 1);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_one_order_may_contain_several_mi", "One order may contain several mistakes."), 32, 85, 114, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_one_order_may_contain_several_mi", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 2);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_one_order_may_contain_several_mi_copy", "Check food types and amounts before serving."), 32, 125, 114, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_one_order_may_contain_several_mi_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 2);
 	}
 
 	@Override

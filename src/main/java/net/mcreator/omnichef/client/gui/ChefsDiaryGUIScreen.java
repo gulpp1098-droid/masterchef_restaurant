@@ -303,10 +303,11 @@ public class ChefsDiaryGUIScreen extends AbstractContainerScreen<ChefsDiaryGUIMe
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_gui.label_overview_wip"), -145, -98, -12829636, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_gui.label_welcome_chef"), -102, -79, -3407872, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_gui.label_basic_tutorial"), 4, -98, -12829636, false);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_this_diary_will_guide_you_throug", "I have always dreamt of becoming a real"), -102, -68, 87, 22, -12829636, false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_this_diary_will_guide_you_throug", "I have always dreamt of becoming a real"), -102, -68, 87, 22,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_this_diary_will_guide_you_throug", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_the_basics_of_running_your_own_r", "chef. Now it is finally my time. All I need is a restaurant, a menu, some hungry customers... and preferably no kitchen fires."), -145, -39,
-				130, 110, -12829636, false, 1.00F, 0, 0);
+				130, 110, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_the_basics_of_running_your_own_r", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

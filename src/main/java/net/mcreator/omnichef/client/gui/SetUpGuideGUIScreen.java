@@ -166,11 +166,12 @@ public class SetUpGuideGUIScreen extends AbstractContainerScreen<SetUpGuideGUIMe
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_now_it_is_time_to_prepare_your_r",
 				"I have claimed enough space, so now I can turn it into something resembling a real restaurant.\nI should place the Reception first and leave enough room for its queue. The Reception, Service Tables and Chairs must remain inside my claimed areas."),
-				-145, -78, 130, 163, -12829636, false, 1.00F, 0, 0);
+				-145, -78, 130, 163, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_now_it_is_time_to_prepare_your_r", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_service_tables_are_where_custome",
 				"Service Tables need Chairs beside them, and I will need a Preparation Station somewhere nearby if I want to serve anything.\nMy first opening does not need to be grand. One Reception, one Service Table and one Chair are enough to welcome a customer. Ambitious? No. Functional? Barely."),
-				4, -98, 130, 141, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_putting_it_all_together", "Putting It All Together"), -145, -98, 79, 21, -12829636, false, 1.00F, 0, 0);
+				4, -98, 130, 141, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_service_tables_are_where_custome", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_putting_it_all_together", "Putting It All Together"), -145, -98, 79, 21,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_putting_it_all_together", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

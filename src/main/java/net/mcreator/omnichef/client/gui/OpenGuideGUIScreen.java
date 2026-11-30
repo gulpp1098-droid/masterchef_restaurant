@@ -167,16 +167,20 @@ public class OpenGuideGUIScreen extends AbstractContainerScreen<OpenGuideGUIMenu
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.open_guide_gui.label_overview_wip"), -145, -98, -12829636, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.open_guide_gui.label_inside_this_area_you_can"), 4, -25, -65485, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.open_guide_gui.label_inside_this_area_you_can_copy"), -145, -15, -65485, false);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_when_your_restaurant_is_ready_y",
-				"When everything is ready, I can finally open the doors with my Golden Spatula. For that, I need a valid Reception, one Service Table and one Chair."), -145, -87, 130, 71, -12829636, false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_when_your_restaurant_is_ready_y",
+						"When everything is ready, I can finally open the doors with my Golden Spatula. For that, I need a valid Reception, one Service Table and one Chair."),
+				-145, -87, 130, 71, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_when_your_restaurant_is_ready_y", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_once_open_customers_will_begin", "Once the doors open, customers will begin arriving. They wait in the queue, find a table and order food from my current menu."), 4, -87, 130,
-				51, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_restaurant_is_closed_8_hours_aft",
-				"My doors stay open for eight in-game hours \u2014 around 13 minutes \u2014 unless I close them earlier. Apparently, even dreams need business hours."), 4, -12, 130, 84, -12829636, false, 1.00F, 0, 0);
+				51, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_once_open_customers_will_begin", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_restaurant_is_closed_8_hours_aft",
+						"My doors stay open for eight in-game hours \u2014 around 13 minutes \u2014 unless I close them earlier. Apparently, even dreams need business hours."),
+				4, -12, 130, 84, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_restaurant_is_closed_8_hours_aft", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_when_your_restaurant_is_ready_y_copy", "I can open once each day, between 6:00 and 15:00. If I miss that time, the kitchen stays quiet until tomorrow."), -145, -2, 130, 71,
-				-12829636, false, 1.00F, 0, 0);
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_when_your_restaurant_is_ready_y_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

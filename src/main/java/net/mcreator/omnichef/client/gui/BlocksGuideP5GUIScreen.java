@@ -220,16 +220,7 @@ public class BlocksGuideP5GUIScreen extends AbstractContainerScreen<BlocksGuideP
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 58), (1.0F - 1.0f) * (this.topPos + 54), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 58, this.topPos + 54);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 58, this.topPos + 54);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 58, this.topPos + 54);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -245,16 +236,7 @@ public class BlocksGuideP5GUIScreen extends AbstractContainerScreen<BlocksGuideP
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 55), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 55, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 55, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 55, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -270,16 +252,7 @@ public class BlocksGuideP5GUIScreen extends AbstractContainerScreen<BlocksGuideP
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 85), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 85, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 85, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 85, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -295,16 +268,7 @@ public class BlocksGuideP5GUIScreen extends AbstractContainerScreen<BlocksGuideP
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 25), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked3) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 25, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 25, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 25, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -327,7 +291,7 @@ public class BlocksGuideP5GUIScreen extends AbstractContainerScreen<BlocksGuideP
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.blocks_guide_p_5_gui.label_service_table"), -145, -98, -12829636, false);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_customers_will_gladly_come_and_e",
 				"Queue Rugs extend the waiting line from my Reception. Every new rug must remain connected to the previous one.\nIf I remove one, every rug after it is removed from the queue as well. Extra rugs are optional, but they give more hungry customers somewhere to wait."),
-				-145, -85, 130, 41, -12829636, false, 1.00F, 0, 0);
+				-145, -85, 130, 41, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_customers_will_gladly_come_and_e", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

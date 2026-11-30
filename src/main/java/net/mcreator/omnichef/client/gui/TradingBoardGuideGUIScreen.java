@@ -272,16 +272,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 59), (1.0F - 1.0f) * (this.topPos + 53), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 59, this.topPos + 53);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 59, this.topPos + 53);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 59, this.topPos + 53);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -306,16 +297,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 25), (1.0F - 1.5f) * (this.topPos + -61), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 25, this.topPos + -61);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 25, this.topPos + -61);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 25, this.topPos + -61);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -331,16 +313,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 55), (1.0F - 1.5f) * (this.topPos + -61), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 55, this.topPos + -61);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 55, this.topPos + -61);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 55, this.topPos + -61);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -356,16 +329,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 85), (1.0F - 1.5f) * (this.topPos + -61), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked3) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 85, this.topPos + -61);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 85, this.topPos + -61);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 85, this.topPos + -61);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -381,16 +345,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 25), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked4) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 25, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 25, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 25, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -406,16 +361,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 85), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked5) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 85, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 85, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 85, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -431,16 +377,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 55), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked6) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + 55, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + 55, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack6, this.leftPos + 55, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -456,16 +393,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 85), (1.0F - 1.5f) * (this.topPos + -1), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked7) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + 85, this.topPos + -1);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + 85, this.topPos + -1);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack7, this.leftPos + 85, this.topPos + -1);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -481,16 +409,7 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 25), (1.0F - 1.5f) * (this.topPos + -1), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked8) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + 25, this.topPos + -1);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + 25, this.topPos + -1);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack8, this.leftPos + 25, this.topPos + -1);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -512,8 +431,9 @@ public class TradingBoardGuideGUIScreen extends AbstractContainerScreen<TradingB
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_before_customers_can_visit_your",
 				"I am not the only one with a pantry to fill. Local growers and fellow cooks pin their offers here, trading what they can spare for what they need.\nThe notes change each day. They only offer ingredients I have already unlocked.\nNot every deal is a bargain, but it might save tonight\u2019s service."),
-				-145, -78, 130, 160, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_what_my_restaurant_needs", "Trading Board"), -145, -98, 104, 11, -12829636, false, 1.00F, 0, 0);
+				-145, -78, 130, 160, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_before_customers_can_visit_your", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_what_my_restaurant_needs", "Trading Board"), -145, -98, 104, 11,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_what_my_restaurant_needs", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

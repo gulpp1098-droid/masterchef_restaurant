@@ -175,10 +175,14 @@ public class ChefsDiaryTipsP2GUIScreen extends AbstractContainerScreen<ChefsDiar
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_tips_p_2_gui.label_food_wip"), -145, -98, -12829636, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_tips_p_2_gui.label_food_wip_copy"), 4, -98, -12829636, false);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple",
-				"Perfectly Served \u2014 100% satisfaction\nSatisfied \u2014 50\u201399% satisfaction\nUnsatisfied \u2014 below 50% or left hungry without food"), -145, -87, 130, 71, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple_copy",
-				"Coins Earned \u2014 today\u2019s income\nReputation \u2014 gained or lost today  \nNumbers are honest, even when I wish they were not."), 4, -87, 130, 70, -12829636, false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple",
+						"Perfectly Served \u2014 100% satisfaction\nSatisfied \u2014 50\u201399% satisfaction\nUnsatisfied \u2014 below 50% or left hungry without food"),
+				-145, -87, 130, 71, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple_copy",
+						"Coins Earned \u2014 today\u2019s income\nReputation \u2014 gained or lost today  \nNumbers are honest, even when I wish they were not."),
+				4, -87, 130, 70, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

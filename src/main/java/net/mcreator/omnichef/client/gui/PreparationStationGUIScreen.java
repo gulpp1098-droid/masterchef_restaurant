@@ -196,9 +196,12 @@ public class PreparationStationGUIScreen extends AbstractContainerScreen<Prepara
 
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_chefs_reminderone_guest_one_d",
-				"One guest, one dish.\nEverything in the input slots gets packed together \u2014 including whole stacks!\nCheck the amounts before pressing Prepare."), 194, 30, 52, 47, -12829636, false, 0.50F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_chefs_reminder", "Chef\u2019s \nreminder"), 194, 7, 120, 40, -13434880, false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_chefs_reminderone_guest_one_d",
+						"One guest, one dish.\nEverything in the input slots gets packed together \u2014 including whole stacks!\nCheck the amounts before pressing Prepare."),
+				194, 30, 52, 47, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_chefs_reminderone_guest_one_d", 3947580.0).intValue() & 0xFFFFFF)), false, 0.50F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_chefs_reminder", "Chef\u2019s \nreminder"), 194, 7, 120, 40,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_chefs_reminder", 3342336.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

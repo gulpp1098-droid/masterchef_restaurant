@@ -173,11 +173,11 @@ public class ServeGuideP2GUIScreen extends AbstractContainerScreen<ServeGuideP2G
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_customers_lose_patiance_while_wa",
 						"Once everything they asked for is ready, I arrange it at the Preparation Station.\nIt gathers the food into a single Prepared Dish that I can carry to the table. I should check it once more before leaving the kitchen."),
-				-145, -87, 130, 137, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 137, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_customers_lose_patiance_while_wa", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_some_customers_may_order_more_th",
 						"Each customer accepts only one serving. Exact orders earn 100% satisfaction; 50\u201399% means satisfied, and below 50% means unhappy.\nMissing, wrong or extra food lowers the result."),
-				4, -87, 130, 103, -12829636, false, 1.00F, 0, 0);
+				4, -87, 130, 103, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_some_customers_may_order_more_th", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

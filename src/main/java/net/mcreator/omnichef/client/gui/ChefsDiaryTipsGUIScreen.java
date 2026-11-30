@@ -177,9 +177,11 @@ public class ChefsDiaryTipsGUIScreen extends AbstractContainerScreen<ChefsDiaryT
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.chefs_diary_tips_gui.label_food_wip_copy"), 4, -98, -12829636, false);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple", "The Timeline shows which groups should arrive and when. Critics have their own marker \u2014 apparently they enjoy making an entrance."),
-				-145, -87, 130, 43, -12829636, false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple_copy",
-				"Closing early stops new arrivals. Waiting guests will leave, while those already seated can finish. Once closed, the restaurant stays closed until tomorrow."), 4, -87, 130, 43, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 43, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		this.guiTools$renderMultilineLabel(guiGraphics,
+				menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple_copy",
+						"Closing early stops new arrivals. Waiting guests will leave, while those already seated can finish. Once closed, the restaurant stays closed until tomorrow."),
+				4, -87, 130, 43, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

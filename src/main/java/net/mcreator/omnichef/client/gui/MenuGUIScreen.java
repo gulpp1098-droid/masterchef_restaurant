@@ -65,22 +65,22 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
 			String guiTools$sizedLabelText0 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_1", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food1NameReturnProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -18 && mouseX < this.leftPos + 67 && mouseY >= this.topPos + 37 && mouseY < this.topPos + 47 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 85, 1.00F))
+			if (true && (mouseX >= this.leftPos + -18 && mouseX < this.leftPos + 67 && mouseY >= this.topPos + 37 && mouseY < this.topPos + 47) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 85, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText0), mouseX, mouseY);
 			String guiTools$sizedLabelText1 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_2", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food2NameReturnProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -18 && mouseX < this.leftPos + 67 && mouseY >= this.topPos + 73 && mouseY < this.topPos + 83 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 85, 1.00F))
+			if (true && (mouseX >= this.leftPos + -18 && mouseX < this.leftPos + 67 && mouseY >= this.topPos + 73 && mouseY < this.topPos + 83) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 85, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText1), mouseX, mouseY);
 			String guiTools$sizedLabelText2 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_3", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food3NameReturnProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -18 && mouseX < this.leftPos + 67 && mouseY >= this.topPos + 108 && mouseY < this.topPos + 118 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText2, 85, 1.00F))
+			if (true && (mouseX >= this.leftPos + -18 && mouseX < this.leftPos + 67 && mouseY >= this.topPos + 108 && mouseY < this.topPos + 118) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText2, 85, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText2), mouseX, mouseY);
 			String guiTools$sizedLabelText3 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_4", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food4NameReturnProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + 71 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 37 && mouseY < this.topPos + 47 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText3, 85, 1.00F))
+			if (true && (mouseX >= this.leftPos + 71 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 37 && mouseY < this.topPos + 47) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText3, 85, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText3), mouseX, mouseY);
 			String guiTools$sizedLabelText4 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_5", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food5NameReturnProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + 71 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 73 && mouseY < this.topPos + 83 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText4, 85, 1.00F))
+			if (true && (mouseX >= this.leftPos + 71 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 73 && mouseY < this.topPos + 83) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText4, 85, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText4), mouseX, mouseY);
 			String guiTools$sizedLabelText5 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_6", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food6NameReturnProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + 71 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 109 && mouseY < this.topPos + 119 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText5, 85, 1.00F))
+			if (true && (mouseX >= this.leftPos + 71 && mouseX < this.leftPos + 156 && mouseY >= this.topPos + 109 && mouseY < this.topPos + 119) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText5, 85, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText5), mouseX, mouseY);
 		}
 		guiTools$itemDisplayTooltips : {
@@ -197,16 +197,7 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -17), (1.0F - 1.0f) * (this.topPos + 14), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -17, this.topPos + 14);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -17, this.topPos + 14);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -17, this.topPos + 14);
 					if (!guiTools$displayMasked0)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack0, this.leftPos + -17, this.topPos + 14);
 				} finally {
@@ -224,16 +215,7 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -17), (1.0F - 1.0f) * (this.topPos + 50), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -17, this.topPos + 50);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -17, this.topPos + 50);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -17, this.topPos + 50);
 					if (!guiTools$displayMasked1)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack1, this.leftPos + -17, this.topPos + 50);
 				} finally {
@@ -251,16 +233,7 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -17), (1.0F - 1.0f) * (this.topPos + 86), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -17, this.topPos + 86);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -17, this.topPos + 86);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + -17, this.topPos + 86);
 					if (!guiTools$displayMasked2)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack2, this.leftPos + -17, this.topPos + 86);
 				} finally {
@@ -278,16 +251,7 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 72), (1.0F - 1.0f) * (this.topPos + 14), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked3) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 72, this.topPos + 14);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 72, this.topPos + 14);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack3, this.leftPos + 72, this.topPos + 14);
 					if (!guiTools$displayMasked3)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack3, this.leftPos + 72, this.topPos + 14);
 				} finally {
@@ -305,16 +269,7 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 72), (1.0F - 1.0f) * (this.topPos + 50), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked4) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 72, this.topPos + 50);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 72, this.topPos + 50);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack4, this.leftPos + 72, this.topPos + 50);
 					if (!guiTools$displayMasked4)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack4, this.leftPos + 72, this.topPos + 50);
 				} finally {
@@ -332,16 +287,7 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 				try {
 					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + 72), (1.0F - 1.0f) * (this.topPos + 86), 0.0F);
 					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					if (guiTools$displayMasked5) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 72, this.topPos + 86);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 72, this.topPos + 86);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack5, this.leftPos + 72, this.topPos + 86);
 					if (!guiTools$displayMasked5)
 						guiGraphics.renderItemDecorations(font, guiTools$displayStack5, this.leftPos + 72, this.topPos + 86);
 				} finally {
@@ -419,22 +365,22 @@ public class MenuGUIScreen extends AbstractContainerScreen<MenuGUIMenu> implemen
 		guiGraphics.drawString(this.font, Food6RewardReturnProcedure.execute(entity), 110, 92, -12829636, false);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_1", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food1NameReturnProcedure.execute(entity), "")), -18, 37, 85,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_1", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_2", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food2NameReturnProcedure.execute(entity), "")), -18, 73, 85,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_2", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_3", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food3NameReturnProcedure.execute(entity), "")), -18, 108, 85,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_3", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_4", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food4NameReturnProcedure.execute(entity), "")), 71, 37, 85,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_4", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_5", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food5NameReturnProcedure.execute(entity), "")), 71, 73, 85,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_5", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_food_6", java.util.Objects.toString(net.mcreator.omnichef.procedures.Food6NameReturnProcedure.execute(entity), "")), 71, 109, 85,
-					-12829636, false, 1.00F, 2);
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_food_6", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 	}
 
 	@Override

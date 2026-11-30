@@ -215,16 +215,7 @@ public class SpatulaGuideGUIScreen extends AbstractContainerScreen<SpatulaGuideG
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 55), (1.0F - 1.5f) * (this.topPos + -31), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 55, this.topPos + -31);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 55, this.topPos + -31);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + 55, this.topPos + -31);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -240,16 +231,7 @@ public class SpatulaGuideGUIScreen extends AbstractContainerScreen<SpatulaGuideG
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 55), (1.0F - 1.5f) * (this.topPos + -61), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 55, this.topPos + -61);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 55, this.topPos + -61);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + 55, this.topPos + -61);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -265,16 +247,7 @@ public class SpatulaGuideGUIScreen extends AbstractContainerScreen<SpatulaGuideG
 				try {
 					guiGraphics.pose().translate((1.0F - 1.5f) * (this.leftPos + 55), (1.0F - 1.5f) * (this.topPos + -1), 0.0F);
 					guiGraphics.pose().scale(1.5f, 1.5f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 55, this.topPos + -1);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 55, this.topPos + -1);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 55, this.topPos + -1);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -297,7 +270,7 @@ public class SpatulaGuideGUIScreen extends AbstractContainerScreen<SpatulaGuideG
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.spatula_guide_gui.label_overview_wip"), -145, -98, -12829636, false);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_every_chef_needs_a_proper_tool",
 				"I managed to craft this Golden Spatula with my own hands! With it, I can mark out land for my restaurant, expand it as the business grows and keep track of everything I have built.\nIt may be golden, but it still refuses to cook for me. I should keep it somewhere safe."),
-				-145, -87, 130, 165, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 165, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_every_chef_needs_a_proper_tool", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

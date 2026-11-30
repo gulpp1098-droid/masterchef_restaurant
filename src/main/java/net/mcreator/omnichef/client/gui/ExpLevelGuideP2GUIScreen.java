@@ -174,10 +174,10 @@ public class ExpLevelGuideP2GUIScreen extends AbstractContainerScreen<ExpLevelGu
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_after_customers_finish_eating_t",
 						"Most levels are earned when my reputation reaches the next goal.\nEvery tenth level is different. Reputation only makes my restaurant eligible \u2014 a Critic must award the next star."),
-				-145, -87, 130, 84, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 84, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_after_customers_finish_eating_t", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_experience_is_added_to_your_rest",
 				"Critics are not predictable. Once I am eligible, each opening has a 30% chance of bringing one to my restaurant. Only a perfectly served order earns the next level and restaurant star. If I fail, another Critic may visit on a later day. My reputation cannot fall below a star milestone I have already earned. At least one bad meal cannot erase my entire career."),
-				4, -98, 130, 168, -12829636, false, 1.00F, 0, 0);
+				4, -98, 130, 168, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_experience_is_added_to_your_rest", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

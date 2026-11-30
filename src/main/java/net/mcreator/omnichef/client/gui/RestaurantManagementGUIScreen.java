@@ -207,7 +207,8 @@ public class RestaurantManagementGUIScreen extends AbstractContainerScreen<Resta
 		guiGraphics.drawString(this.font, MaxTablesReturnProcedure.execute(entity), 108, -49, -12829636, false);
 		guiGraphics.drawString(this.font, MaxQueueReturnProcedure.execute(entity), 108, -17, -12829636, false);
 		guiGraphics.drawString(this.font, MaxLocationsReturnProcedure.execute(entity), 108, 13, -12829636, false);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_first_linesecond_line", "Limits"), 96, -81, 42, 13, -1, false, 0.75F, 0, 2);
+		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_first_linesecond_line", "Limits"), 96, -81, 42, 13,
+				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_first_linesecond_line", 16777215.0).intValue() & 0xFFFFFF)), false, 0.75F, 0, 2);
 	}
 
 	@Override

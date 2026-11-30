@@ -178,10 +178,10 @@ public class ChefsDiaryMenuP2GUIScreen extends AbstractContainerScreen<ChefsDiar
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple",
 						"I cannot serve every dish I have merely heard about. Recipe Cards permanently add new recipes to my repertoire, and only discovered dishes can appear on my menus.\nApparently, culinary genius still requires paperwork."),
-				-145, -87, 130, 110, -12829636, false, 1.00F, 0, 0);
+				-145, -87, 130, 110, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_contains_the_dishes_your_custome",
 				"Every recipe I discover joins my restaurant\u2019s collection and may appear when a future menu is planned. A dish discovered today will not replace anything already written on my Next Menu.\nAs my reputation grows, more of my collection can appear each day. More choice for my guests\u2014and considerably more shopping for me."),
-				4, -87, 130, 40, -12829636, false, 1.00F, 0, 0);
+				4, -87, 130, 40, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_contains_the_dishes_your_custome", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override

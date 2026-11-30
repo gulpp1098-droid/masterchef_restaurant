@@ -43,10 +43,10 @@ public class RecipesInfoGUIScreen extends AbstractContainerScreen<RecipesInfoGUI
 		this.renderTooltip(guiGraphics, mouseX, mouseY);
 		guiTools$sizedTextLabelTooltips : {
 			String guiTools$sizedLabelText0 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_recipe_tier_1", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRecipeTierProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -80 && mouseX < this.leftPos + 32 && mouseY >= this.topPos + -62 && mouseY < this.topPos + -52 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 112, 1.00F))
+			if (true && (mouseX >= this.leftPos + -80 && mouseX < this.leftPos + 32 && mouseY >= this.topPos + -62 && mouseY < this.topPos + -52) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText0, 112, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText0), mouseX, mouseY);
 			String guiTools$sizedLabelText1 = menu.getMenuState(0, "gui_tools:sized:sized_text_label_recipe_tier_1_copy", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRecipeDiscoveryExpProcedure.execute(entity), ""));
-			if (true && mouseX >= this.leftPos + -80 && mouseX < this.leftPos + 74 && mouseY >= this.topPos + -47 && mouseY < this.topPos + -37 && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 154, 1.00F))
+			if (true && (mouseX >= this.leftPos + -80 && mouseX < this.leftPos + 74 && mouseY >= this.topPos + -47 && mouseY < this.topPos + -37) && this.guiTools$isSizedTextTruncated(guiTools$sizedLabelText1, 154, 1.00F))
 				guiGraphics.renderTooltip(font, net.minecraft.network.chat.Component.literal(guiTools$sizedLabelText1), mouseX, mouseY);
 		}
 	}
@@ -85,11 +85,11 @@ public class RecipesInfoGUIScreen extends AbstractContainerScreen<RecipesInfoGUI
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.recipes_info_gui.label_recipes_info"), -30, -80, -12829636, false);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics, menu.getMenuState(0, "gui_tools:sized:sized_text_label_recipe_tier_1", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRecipeTierProcedure.execute(entity), "")), -80, -62,
-					112, -12829636, false, 1.00F, 2);
+					112, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_recipe_tier_1", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 		if (true)
 			this.guiTools$renderSizedTextLabel(guiGraphics,
-					menu.getMenuState(0, "gui_tools:sized:sized_text_label_recipe_tier_1_copy", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRecipeDiscoveryExpProcedure.execute(entity), "")), -80, -47, 154, -12829636, false,
-					1.00F, 2);
+					menu.getMenuState(0, "gui_tools:sized:sized_text_label_recipe_tier_1_copy", java.util.Objects.toString(net.mcreator.omnichef.procedures.ReturnRecipeDiscoveryExpProcedure.execute(entity), "")), -80, -47, 154,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:sized_text_label_recipe_tier_1_copy", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 2);
 	}
 
 	@Override

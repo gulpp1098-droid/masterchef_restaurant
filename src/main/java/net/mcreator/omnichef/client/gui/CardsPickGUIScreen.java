@@ -139,16 +139,7 @@ public class CardsPickGUIScreen extends AbstractContainerScreen<CardsPickGUIMenu
 				try {
 					guiGraphics.pose().translate((1.0F - 2.0f) * (this.leftPos + -117), (1.0F - 2.0f) * (this.topPos + -25), 0.0F);
 					guiGraphics.pose().scale(2.0f, 2.0f, 1.0F);
-					if (guiTools$displayMasked0) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -117, this.topPos + -25);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -117, this.topPos + -25);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack0, this.leftPos + -117, this.topPos + -25);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -164,16 +155,7 @@ public class CardsPickGUIScreen extends AbstractContainerScreen<CardsPickGUIMenu
 				try {
 					guiGraphics.pose().translate((1.0F - 2.0f) * (this.leftPos + -7), (1.0F - 2.0f) * (this.topPos + -24), 0.0F);
 					guiGraphics.pose().scale(2.0f, 2.0f, 1.0F);
-					if (guiTools$displayMasked1) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -7, this.topPos + -24);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -7, this.topPos + -24);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack1, this.leftPos + -7, this.topPos + -24);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -189,16 +171,7 @@ public class CardsPickGUIScreen extends AbstractContainerScreen<CardsPickGUIMenu
 				try {
 					guiGraphics.pose().translate((1.0F - 2.0f) * (this.leftPos + 103), (1.0F - 2.0f) * (this.topPos + -24), 0.0F);
 					guiGraphics.pose().scale(2.0f, 2.0f, 1.0F);
-					if (guiTools$displayMasked2) {
-						com.mojang.blaze3d.systems.RenderSystem.setShaderColor(0.0f, 0.0f, 0.0f, 1.0f);
-						try {
-							guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 103, this.topPos + -24);
-						} finally {
-							com.mojang.blaze3d.systems.RenderSystem.setShaderColor(1, 1, 1, 1);
-						}
-					} else {
-						guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 103, this.topPos + -24);
-					}
+					guiGraphics.renderFakeItem(guiTools$displayStack2, this.leftPos + 103, this.topPos + -24);
 				} finally {
 					guiGraphics.pose().popPose();
 				}
@@ -220,13 +193,13 @@ public class CardsPickGUIScreen extends AbstractContainerScreen<CardsPickGUIMenu
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.cards_pick_gui.label_new_recipe_unlocked"), -47, -75, -256, false);
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.cards_pick_gui.label_pick_one_of_cards_to_unlock_new"), -90, -60, -1, false);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_tier_nrfood_name", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card1InfoReturnProcedure.execute(entity), "")), -128, 38,
-				54, 22, -1, false, 1.00F, 0, 2);
+				54, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_tier_nrfood_name", 16777215.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 2);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_tier_nrfood_name_copy", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card2InfoReturnProcedure.execute(entity), "")), -18,
-				38, 54, 22, -1, false, 1.00F, 0, 2);
+				38, 54, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_tier_nrfood_name_copy", 16777215.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 2);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_tier_nrfood_name_copy_2", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card3InfoReturnProcedure.execute(entity), "")),
-				92, 38, 54, 22, -1, false, 1.00F, 0, 2);
+				92, 38, 54, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_tier_nrfood_name_copy_2", 16777215.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 2);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_your_chosen_dish_may_appear_on_f", "Your chosen dish may appear on future menus. Pick something you can obtain or prepare."), -117, 69,
-				261, 24, -1, false, 1.00F, 0, 2);
+				261, 24, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_your_chosen_dish_may_appear_on_f", 16777215.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 2);
 	}
 
 	@Override

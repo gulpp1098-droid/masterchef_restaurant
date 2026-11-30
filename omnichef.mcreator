@@ -17221,12 +17221,12 @@
       "~SkewerTropicalFish@CUSTOM:SkewerTropicalFish",
       "~SkewerRabbit@CUSTOM:SkewerRabbit",
       "~Skewer@CUSTOM:Skewer",
-      "~GlazedChicken@CUSTOM:GlazedChicken",
-      "~Meatballs@CUSTOM:Meatballs",
       "~ChickenNuggets@CUSTOM:ChickenNuggets",
+      "~Meatballs@CUSTOM:Meatballs",
       "~Kebab@CUSTOM:Kebab",
+      "~Jerky@CUSTOM:Jerky",
       "~Hotdog@CUSTOM:Hotdog",
-      "~Jerky@CUSTOM:Jerky"
+      "~GlazedChicken@CUSTOM:GlazedChicken"
     ]
   },
   "tab_element_order": {},
