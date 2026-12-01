@@ -7473,7 +7473,8 @@
         ],
         "files": [
           "src/main/java/net/mcreator/omnichef/procedures/DeleteRestaurantProcedure.java"
-        ]
+        ],
+        "return_type": "logic"
       },
       "path": "~/Restaurant Functioning/Procedures/System Procedures/DeleteRestaurant"
     },
@@ -7527,7 +7528,8 @@
         ],
         "files": [
           "src/main/java/net/mcreator/omnichef/procedures/RemoveRestaurantFromFileProcedure.java"
-        ]
+        ],
+        "return_type": "logic"
       },
       "path": "~/Restaurant Functioning/Procedures/System Procedures/DeleteRestaurant"
     },
@@ -17028,6 +17030,30 @@
         ]
       },
       "path": "~/Restaurant Functioning/Custom Elements"
+    },
+    {
+      "name": "FindRestaurantIndexInArray",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "find_restaurant_index_in_array",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "restaurantArray",
+            "type": "jsonarray"
+          },
+          {
+            "name": "restaurantID",
+            "type": "number"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/FindRestaurantIndexInArrayProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/Return Procedures"
     }
   ],
   "variable_elements": [

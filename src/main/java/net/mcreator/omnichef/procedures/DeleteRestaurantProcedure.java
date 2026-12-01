@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
@@ -15,9 +16,9 @@ import net.mcreator.omnichef.network.OmnichefModVariables;
 import net.mcreator.omnichef.init.OmnichefModBlocks;
 
 public class DeleteRestaurantProcedure {
-	public static void execute(LevelAccessor world, Entity entity) {
+	public static boolean execute(LevelAccessor world, Entity entity) {
 		if (entity == null)
-			return;
+			return false;
 		com.google.gson.JsonArray tablesArray = new com.google.gson.JsonArray();
 		String receptionString = "";
 		String tableString = "";
@@ -35,6 +36,13 @@ public class DeleteRestaurantProcedure {
 		restaurantIndex = RestaurantIndexSearchByIDProcedure.execute(world, restaurantID);
 		if (CanDeleteRestaurantProcedure.execute(world, entity, restaurantID)) {
 			tablesArray = GetRestaurantArrayParameterProcedure.execute(restaurantIndex, "restaurants", "tables", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path);
+			receptionString = GetRestaurantStringParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
+					"reception");
+			if (!RemoveRestaurantFromFileProcedure.execute(world, restaurantID)) {
+				if (entity instanceof Player _player && !_player.level().isClientSide())
+					_player.displayClientMessage(Component.literal("Failed to delete the restaurant."), false);
+				return false;
+			}
 			tableIndex = 0;
 			for (int _i1 = 0; _i1 < (int) tablesArray.size(); _i1++) {
 				tableString = tablesArray.get((int) tableIndex).getAsString();
@@ -76,8 +84,6 @@ public class DeleteRestaurantProcedure {
 				}
 				tableIndex = tableIndex + 1;
 			}
-			receptionString = GetRestaurantStringParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
-					"reception");
 			receX = new Object() {
 				double convert(String s) {
 					try {
@@ -113,7 +119,6 @@ public class DeleteRestaurantProcedure {
 				}
 				SetNumberNBTProcedure.execute(world, receX, receY, receZ, 0, "RestaurantID");
 			}
-			RemoveRestaurantFromFileProcedure.execute(world, restaurantID);
 			{
 				OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
 				_vars.Restaurant_ID = -1;
@@ -123,6 +128,7 @@ public class DeleteRestaurantProcedure {
 			if (entity instanceof Player _player)
 				_player.closeContainer();
 		}
+		return false;
 	}
 
 	private static double getBlockNBTNumber(LevelAccessor world, BlockPos pos, String tag) {

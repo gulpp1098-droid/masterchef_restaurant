@@ -10,10 +10,7 @@ import net.mcreator.omnichef.network.OmnichefModVariables;
 
 import java.lang.reflect.Array;
 
-import java.io.IOException;
-import java.io.FileReader;
 import java.io.File;
-import java.io.BufferedReader;
 
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.arguments.DoubleArgumentType;
@@ -35,28 +32,7 @@ public class DebugRemoveRestaurantProcedure {
 		if (!world.isClientSide()) {
 			if (Level.OVERWORLD == (world instanceof Level _lvl ? _lvl.dimension() : (world instanceof WorldGenLevel _wgl ? _wgl.getLevel().dimension() : Level.OVERWORLD))) {
 				if (OmnichefModVariables.MapVariables.get(world).ModDataReady) {
-					index = RestaurantIndexSearchByIDProcedure.execute(world, DoubleArgumentType.getDouble(arguments, "Restaurant_ID"));
-					if (index >= 0) {
-						ListOfRestaurants = new File(OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, File.separator + OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name);
-						{
-							try {
-								BufferedReader bufferedReader = new BufferedReader(new FileReader(ListOfRestaurants));
-								StringBuilder jsonstringbuilder = new StringBuilder();
-								String line;
-								while ((line = bufferedReader.readLine()) != null) {
-									jsonstringbuilder.append(line);
-								}
-								bufferedReader.close();
-								Object = new com.google.gson.Gson().fromJson(jsonstringbuilder.toString(), com.google.gson.JsonObject.class);
-								Array = Object.get("restaurants").getAsJsonArray();
-								Array.remove(((int) index));
-								Object.add("restaurants", Array);
-								saveSuccessful = SaveJsonAtomicallyProcedure.execute(Object, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name);
-							} catch (IOException e) {
-								e.printStackTrace();
-							}
-						}
-					}
+					RemoveRestaurantFromFileProcedure.execute(world, DoubleArgumentType.getDouble(arguments, "Restaurant_ID"));
 				}
 			}
 		}
