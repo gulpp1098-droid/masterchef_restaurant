@@ -17085,6 +17085,30 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "generate_menu_group",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "unlockedItems",
+            "type": "jsonarray"
+          },
+          {
+            "name": "databaseObject",
+            "type": "jsonobject"
+          },
+          {
+            "name": "restaurantLevel",
+            "type": "number"
+          },
+          {
+            "name": "groupName",
+            "type": "string"
+          }
+        ],
+        "return_type": "jsonarray",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/GenerateMenuGroupProcedure.java"
+        ]
+      },
       "path": "~/Restaurant Functioning/Procedures/System Procedures"
     }
   ],

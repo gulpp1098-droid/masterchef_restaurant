@@ -33,7 +33,7 @@ public class GenerateMenuGroupProcedure {
 		menuSize = GetMenuGroupLimitProcedure.execute(restaurantLevel, groupName);
 		highestTier = -1;
 		for (int _i1 = 0; _i1 < (int) tierCount; _i1++) {
-			tierArray = databaseObj.get((new java.text.DecimalFormat("0").format(tierIndex))).getAsJsonArray();
+			tierArray = tierObject.get((new java.text.DecimalFormat("0").format(tierIndex))).getAsJsonArray();
 			tierArray = FilterAvailableFoodsFromTierArrayProcedure.execute(unlockedItem, tierArray);
 			availableTiers.add((new java.text.DecimalFormat("0").format(tierIndex)), tierArray);
 			if (tierArray.size() > 0) {
@@ -47,7 +47,7 @@ public class GenerateMenuGroupProcedure {
 			for (int _i1 = 0; _i1 < (int) tierCount; _i1++) {
 				tierArray = availableTiers.get((new java.text.DecimalFormat("0").format(tierIndex))).getAsJsonArray();
 				if (tierArray.size() > 0) {
-					weight = Math.round(Math.pow(95 * 0.6, highestTier - tierIndex) + 5);
+					weight = Math.round(95 * Math.pow(0.6, highestTier - tierIndex) + 5);
 					totalWeight = totalWeight + weight;
 				}
 				tierIndex = tierIndex + 1;
@@ -62,7 +62,7 @@ public class GenerateMenuGroupProcedure {
 			for (int _i1 = 0; _i1 < (int) tierCount; _i1++) {
 				tierArray = availableTiers.get((new java.text.DecimalFormat("0").format(tierIndex))).getAsJsonArray();
 				if (tierArray.size() > 0) {
-					weight = Math.round(Math.pow(95 * 0.6, highestTier - tierIndex) + 5);
+					weight = Math.round(95 * Math.pow(0.6, highestTier - tierIndex) + 5);
 					runningWeight = runningWeight + weight;
 					if (randomWeight <= runningWeight) {
 						selectedTier = tierIndex;

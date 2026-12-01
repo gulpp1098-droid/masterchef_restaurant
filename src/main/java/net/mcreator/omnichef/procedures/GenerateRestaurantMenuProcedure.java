@@ -2,8 +2,6 @@ package net.mcreator.omnichef.procedures;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.item.Tier;
-import net.minecraft.util.RandomSource;
-import net.minecraft.util.Mth;
 
 import net.mcreator.omnichef.network.OmnichefModVariables;
 
@@ -22,6 +20,8 @@ public class GenerateRestaurantMenuProcedure {
 		com.google.gson.JsonArray UnlockedFood = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray ingredientUnlocks = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray foodUnlocks = new com.google.gson.JsonArray();
+		com.google.gson.JsonArray foodMenu = new com.google.gson.JsonArray();
+		com.google.gson.JsonArray sideMenu = new com.google.gson.JsonArray();
 		com.google.gson.JsonObject Meal = new com.google.gson.JsonObject();
 		com.google.gson.JsonObject FoodDatabase = new com.google.gson.JsonObject();
 		com.google.gson.JsonObject menusObject = new com.google.gson.JsonObject();
@@ -59,6 +59,7 @@ public class GenerateRestaurantMenuProcedure {
 		double randomFoodIndex = 0;
 		double unlockIndex = 0;
 		double discoveryIndex = 0;
+		double menuIndex = 0;
 		restaurantIndex = RestaurantIndexSearchByIDProcedure.execute(world, restaurantIndexDependency);
 		FoodDatabase = ReadFoodDatabaseProcedure.execute(world);
 		ingredientUnlocks = GetRestaurantArrayParameterProcedure.execute(restaurantIndex, "restaurants", "unlocked_ingredients", OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name,
@@ -103,84 +104,12 @@ public class GenerateRestaurantMenuProcedure {
 			}
 			unlockIndex = unlockIndex + 1;
 		}
-		MaxRestaurantLevel = OmnichefModVariables.MapVariables.get(world).MaxRestaurantLevel;
-		CurrentRestaurantLevel = restaurantLevelDependency;
-		TierCount = FoodDatabase.get("tier_count").getAsDouble();
-		CurrentTier = Math.floor((CurrentRestaurantLevel / MaxRestaurantLevel) * TierCount);
-		if (CurrentTier >= TierCount) {
-			CurrentTier = TierCount - 1;
-		}
-		if (CurrentTier < 0) {
-			CurrentTier = 0;
-		}
-		LevelProgress = CurrentRestaurantLevel / MaxRestaurantLevel;
-		minMenuPercent = 0.05;
-		maxMenuPercent = 0.5;
-		menuPercent = minMenuPercent + (maxMenuPercent - minMenuPercent) * LevelProgress;
-		MenuSize = Math.ceil(UnlockedFood.size() * menuPercent);
-		if (MenuSize > UnlockedFood.size()) {
-			MenuSize = UnlockedFood.size();
-		}
-		for (int _i1 = 0; _i1 < (int) (CurrentTier + 1); _i1++) {
-			Tier = GetFoodDataFromTierProcedure.execute(world, (int) loopTier);
-			Tier = FilterAvailableFoodsFromTierArrayProcedure.execute(UnlockedFood, Tier);
-			availableTiers.add(("" + (int) loopTier), Tier);
-			if (Tier.size() > 0) {
-				amountOfTiers = amountOfTiers + 1;
-			}
-			loopTier = loopTier + 1;
-		}
-		MenuSize = Math.min(UnlockedFood.size(), Math.max(MenuSize, Math.max(2, amountOfTiers)));
-		loopTier = 0;
-		for (int _i1 = 0; _i1 < (int) (CurrentTier + 1); _i1++) {
-			Tier = availableTiers.get(("" + (int) loopTier)).getAsJsonArray();
-			if (Tier.size() > 0) {
-				randomFoodIndex = Mth.nextInt(RandomSource.create(), 0, (int) (Tier.size() - 1));
-				MealID = Tier.get((int) randomFoodIndex).getAsString();
-				menuArray.add(MealID);
-				Tier = RemoveFoodFromArrayProcedure.execute(Tier, MealID);
-				availableTiers.add(("" + (int) loopTier), Tier);
-			}
-			loopTier = loopTier + 1;
-		}
-		while (menuArray.size() < MenuSize) {
-			totalWeight = 0;
-			loopTier = 0;
-			for (int _i1 = 0; _i1 < (int) (CurrentTier + 1); _i1++) {
-				Tier = availableTiers.get(("" + (int) loopTier)).getAsJsonArray();
-				if (Tier.size() > 0) {
-					distance = CurrentTier - loopTier;
-					weight = Math.round(95 * Math.pow(0.6, distance) + 5);
-					totalWeight = totalWeight + weight;
-				}
-				loopTier = loopTier + 1;
-			}
-			if (totalWeight <= 0) {
-				break;
-			}
-			randomWeight = Mth.nextInt(RandomSource.create(), 1, (int) totalWeight);
-			runningWeight = 0;
-			selectedTier = -1;
-			loopTier = 0;
-			for (int _i1 = 0; _i1 < (int) (CurrentTier + 1); _i1++) {
-				Tier = availableTiers.get(("" + (int) loopTier)).getAsJsonArray();
-				if (Tier.size() > 0) {
-					distance = CurrentTier - loopTier;
-					weight = Math.round(95 * Math.pow(0.6, distance) + 5);
-					runningWeight = runningWeight + weight;
-					if (randomWeight <= runningWeight) {
-						selectedTier = loopTier;
-						break;
-					}
-				}
-				loopTier = loopTier + 1;
-			}
-			Tier = availableTiers.get(("" + (int) selectedTier)).getAsJsonArray();
-			randomFoodIndex = Mth.nextInt(RandomSource.create(), 0, (int) (Tier.size() - 1));
-			MealID = Tier.get((int) randomFoodIndex).getAsString();
-			menuArray.add(MealID);
-			Tier = RemoveFoodFromArrayProcedure.execute(Tier, MealID);
-			availableTiers.add(("" + (int) selectedTier), Tier);
+		foodMenu = GenerateMenuGroupProcedure.execute(UnlockedFood, FoodDatabase, restaurantLevelDependency, "foods");
+		sideMenu = GenerateMenuGroupProcedure.execute(UnlockedFood, FoodDatabase, restaurantLevelDependency, "ingredients");
+		menuArray = foodMenu;
+		for (int _i1 = 0; _i1 < (int) sideMenu.size(); _i1++) {
+			menuArray.add(sideMenu.get((int) menuIndex).getAsString());
+			menuIndex = menuIndex + 1;
 		}
 		Menufile = new File(OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, File.separator + OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name);
 		{
