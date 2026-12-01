@@ -81,17 +81,17 @@ public class RemoveRestaurantFromFileProcedure {
 		}
 		clientsSaved = SaveJsonAtomicallyProcedure.execute(clientData, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).ClientsDatabase_File_Name);
 		if (!clientsSaved) {
-			SaveJsonAtomicallyProcedure.execute(clientsBackup, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).ClientsDatabase_File_Name);
 			return false;
 		}
 		foodSaved = SaveJsonAtomicallyProcedure.execute(foodData, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name);
 		if (!foodSaved) {
-			SaveJsonAtomicallyProcedure.execute(foodBackup, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name);
+			SaveJsonAtomicallyProcedure.execute(clientsBackup, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).ClientsDatabase_File_Name);
 			return false;
 		}
 		restaurantsSaved = SaveJsonAtomicallyProcedure.execute(restaurantData, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name);
 		if (!restaurantsSaved) {
-			SaveJsonAtomicallyProcedure.execute(restaurantsBackup, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name);
+			SaveJsonAtomicallyProcedure.execute(clientsBackup, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).ClientsDatabase_File_Name);
+			SaveJsonAtomicallyProcedure.execute(foodBackup, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name);
 			return false;
 		}
 		return true;

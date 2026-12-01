@@ -1,8 +1,12 @@
 package net.mcreator.omnichef.procedures;
 
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.server.level.ServerLevel;
 
 import net.mcreator.omnichef.network.OmnichefModVariables;
+
+import java.util.UUID;
 
 public class SettleRestaurantShiftProcedure {
 	public static boolean execute(LevelAccessor world, double restaurantID) {
@@ -23,6 +27,8 @@ public class SettleRestaurantShiftProcedure {
 		double gateReputation = 0;
 		double actualChange = 0;
 		double previousLevel = 0;
+		String owner = "";
+		Entity ownerentity = null;
 		if (world.isClientSide()) {
 			return false;
 		}
@@ -101,9 +107,23 @@ public class SettleRestaurantShiftProcedure {
 			previousLevel = restaurantLevel;
 			restaurantLevel = RestaurantLevelUpCheckProcedure.execute(world, restaurantID);
 			if (restaurantLevel == previousLevel) {
-				return true;
+				break;
 			}
 		}
+		owner = restaurant.get("owner").getAsString();
+		ownerentity = world instanceof ServerLevel _level38 ? getEntityFromUUID(_level38, owner) : null;
+		if (ownerentity != null) {
+			CreateOverlayDataTransferProcedure.execute(world, ownerentity);
+			CreateGUIDataTransferProcedure.execute(world, ownerentity);
+		}
 		return true;
+	}
+
+	private static Entity getEntityFromUUID(ServerLevel level, String uuid) {
+		try {
+			return level.getEntity(UUID.fromString(uuid));
+		} catch (IllegalArgumentException e) {
+			return null;
+		}
 	}
 }
