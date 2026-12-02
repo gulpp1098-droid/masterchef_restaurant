@@ -17173,6 +17173,22 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "generate_order_quantities",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "orderArray",
+            "type": "jsonarray"
+          },
+          {
+            "name": "databaseObject",
+            "type": "jsonobject"
+          }
+        ],
+        "return_type": "jsonarray",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/GenerateOrderQuantitiesProcedure.java"
+        ]
+      },
       "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures"
     }
   ],

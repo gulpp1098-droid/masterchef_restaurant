@@ -6,12 +6,9 @@ import net.neoforged.fml.loading.FMLPaths;
 
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.Mth;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.omnichef.network.OmnichefModVariables;
@@ -169,12 +166,8 @@ public class RestaurantIsOpenProcedure {
 					membersObject.addProperty("critic", false);
 				}
 				FoodAmountOrder = Math.min(Mth.nextInt(RandomSource.create(), (int) MinFood, (int) MaxFood), availableFoodList.size());
-				for (int _i2 = 0; _i2 < (int) FoodAmountOrder; _i2++) {
-					chosedFood = availableFoodList.get((int) (Mth.nextInt(RandomSource.create(), 0, (int) (availableFoodList.size() - 1)))).getAsString();
-					availableFoodList = RemoveFoodFromArrayProcedure.execute(availableFoodList, chosedFood);
-					foodArray.add(chosedFood);
-					foodAmountArray.add(GetFoodOrderQuantityByIDProcedure.execute(foodDatabase, new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse((chosedFood).toLowerCase(java.util.Locale.ENGLISH)))).getMaxStackSize(), chosedFood));
-				}
+				foodArray = GenerateOrderItemsProcedure.execute(availableFoodList, foodDatabase, FoodAmountOrder);
+				foodAmountArray = GenerateOrderQuantitiesProcedure.execute(foodArray, foodDatabase);
 				membersObject.add("food", foodArray);
 				membersObject.add("food_amount", foodAmountArray);
 				membersObject.addProperty("potential_base_exp", GetClientOrderBaseExpFromArraysProcedure.execute(foodAmountArray, foodArray, foodDatabase));

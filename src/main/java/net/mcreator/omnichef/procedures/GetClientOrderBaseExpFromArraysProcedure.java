@@ -18,6 +18,10 @@ public class GetClientOrderBaseExpFromArraysProcedure {
 		double baseExp = 0;
 		double totalBaseExp = 0;
 		double avarageQuantity = 0;
+		double totalQuantity = 0;
+		double extraCapacity = 0;
+		double expectedQuantity = 0;
+		double extraIndex = 0;
 		database = databaseObject;
 		foodArray = orderFoods;
 		foodAmountArray = orderAmounts;
@@ -26,10 +30,20 @@ public class GetClientOrderBaseExpFromArraysProcedure {
 			foodID = foodArray.get((int) index).getAsString();
 			amount = foodAmountArray.get((int) index).getAsDouble();
 			baseExp = GetFoodBaseExpByIDProcedure.execute(database, foodID);
-			avarageQuantity = GetFoodAvarageOrderQuantityByIDProcedure.execute(database, new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse((foodID).toLowerCase(java.util.Locale.ENGLISH)))).getMaxStackSize(), foodID);
-			totalBaseExp = totalBaseExp + (baseExp * amount) / avarageQuantity;
+			totalBaseExp = totalBaseExp + baseExp;
+			totalQuantity = totalQuantity + amount;
+			extraCapacity = extraCapacity + Math.min(8, new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse((foodID).toLowerCase(java.util.Locale.ENGLISH)))).getMaxStackSize()) - 1;
 			index = index + 1;
 		}
-		return totalBaseExp;
+		if (loopSize <= 0) {
+			return 0;
+		}
+		expectedQuantity = loopSize;
+		extraIndex = 1;
+		for (int _i1 = 0; _i1 < (int) Math.min(7, extraCapacity); _i1++) {
+			expectedQuantity = 8 + Math.pow((8 - extraIndex) / 8, 2);
+			extraIndex = extraIndex + 1;
+		}
+		return totalBaseExp * (totalQuantity / expectedQuantity);
 	}
 }

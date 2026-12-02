@@ -44,7 +44,7 @@ public class GenerateOrderQuantitiesProcedure {
 			for (int _i2 = 0; _i2 < (int) orderArr.size(); _i2++) {
 				foodID = orderArr.get((int) index).getAsString();
 				quantity = quantities.get(foodID).getAsDouble();
-				if (quantity < foodWeights.get(foodID).getAsDouble() / quantity) {
+				if (quantity < quantityLimits.get(foodID).getAsDouble()) {
 					weight = foodWeights.get(foodID).getAsDouble() / quantity;
 					totalWeight = totalWeight + weight;
 				}
@@ -69,13 +69,13 @@ public class GenerateOrderQuantitiesProcedure {
 				}
 				index = index + 1;
 			}
-			index = 0;
-			for (int _i2 = 0; _i2 < (int) orderArr.size(); _i2++) {
-				foodID = orderArr.get((int) index).getAsString();
-				quantity = quantities.get(foodID).getAsDouble();
-				quantityArray.add(quantity);
-				index = index + 1;
-			}
+		}
+		index = 0;
+		for (int _i1 = 0; _i1 < (int) orderArr.size(); _i1++) {
+			foodID = orderArr.get((int) index).getAsString();
+			quantity = quantities.get(foodID).getAsDouble();
+			quantityArray.add(quantity);
+			index = index + 1;
 		}
 		return quantityArray;
 	}
