@@ -33,6 +33,8 @@ public class RestaurantLevelUpCheckProcedure {
 				if (ownerentity != null) {
 					if (ownerentity instanceof Player _player3 && !_player3.level().isClientSide())
 						_player3.displayClientMessage(Component.literal(("Your restaurant reached Level " + (int) (restaurantLevel + 1) + "!")).withStyle(ChatFormatting.GREEN), false);
+					GeneratePendingCardsProcedure.execute(world, restaurantID);
+					RefreshDiscoveryProgressStateProcedure.execute(world, ownerentity);
 					CreateOverlayDataTransferProcedure.execute(world, ownerentity);
 					CreateGUIDataTransferProcedure.execute(world, ownerentity);
 					SendFoodTooltipStatesToPlayerProcedure.execute(world, ownerentity, ReadFoodDatabaseProcedure.execute(world));

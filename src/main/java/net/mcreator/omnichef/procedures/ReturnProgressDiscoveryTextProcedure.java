@@ -23,6 +23,9 @@ public class ReturnProgressDiscoveryTextProcedure {
 		if (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID <= 0) {
 			return "";
 		}
+		if (!(entity.getData(OmnichefModVariables.PLAYER_VARIABLES).FoodDiscoveryState).equals("")) {
+			return entity.getData(OmnichefModVariables.PLAYER_VARIABLES).FoodDiscoveryState;
+		}
 		if (!data.has("discovery_current")) {
 			return "";
 		}

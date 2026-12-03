@@ -185,6 +185,7 @@ public class CreatingNewRestaurantProcedure {
 						_vars.Restaurant_ID = OmnichefModVariables.MapVariables.get(world).RestaurantID;
 						_vars.markSyncDirty();
 					}
+					RefreshDiscoveryProgressStateProcedure.execute(world, entity);
 					CreateOverlayDataTransferProcedure.execute(world, entity);
 					SendFoodTooltipStatesToPlayerProcedure.execute(world, entity, ReadFoodDatabaseProcedure.execute(world));
 					if (Owner instanceof Player _player69 && !_player69.level().isClientSide())

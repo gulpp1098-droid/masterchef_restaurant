@@ -51,6 +51,7 @@ public class PlayerJoinsTheWorldProcedure {
 			}
 		}
 		if (OmnichefModVariables.MapVariables.get(world).ModDataReady) {
+			RefreshDiscoveryProgressStateProcedure.execute(world, entity);
 			CreateOverlayDataTransferProcedure.execute(world, entity);
 			SendFoodRolesToPlayerProcedure.execute(world, entity, ReadFoodDatabaseProcedure.execute(world));
 			SendFoodTooltipStatesToPlayerProcedure.execute(world, entity, ReadFoodDatabaseProcedure.execute(world));
