@@ -166,8 +166,11 @@ public class RestaurantIsOpenProcedure {
 					membersObject.addProperty("critic", false);
 				}
 				FoodAmountOrder = Math.min(Mth.nextInt(RandomSource.create(), (int) MinFood, (int) MaxFood), availableFoodList.size());
-				foodArray = GenerateOrderItemsProcedure.execute(availableFoodList, foodDatabase, FoodAmountOrder);
-				foodAmountArray = GenerateOrderQuantitiesProcedure.execute(foodArray, foodDatabase);
+				if (membersObject.get("critic").getAsBoolean()) {
+					FoodAmountOrder = Math.min(Math.min(MaxFood + 1, 6), availableFoodList.size());
+				}
+				foodArray = GenerateOrderItemsProcedure.execute(availableFoodList, foodDatabase, membersObject.get("critic").getAsBoolean(), FoodAmountOrder);
+				foodAmountArray = GenerateOrderQuantitiesProcedure.execute(foodArray, foodDatabase, membersObject.get("critic").getAsBoolean());
 				membersObject.add("food", foodArray);
 				membersObject.add("food_amount", foodAmountArray);
 				membersObject.addProperty("potential_base_exp", GetClientOrderBaseExpFromArraysProcedure.execute(foodAmountArray, foodArray, foodDatabase));

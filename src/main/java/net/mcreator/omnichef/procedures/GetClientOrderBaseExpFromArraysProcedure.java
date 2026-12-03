@@ -41,7 +41,7 @@ public class GetClientOrderBaseExpFromArraysProcedure {
 		expectedQuantity = loopSize;
 		extraIndex = 1;
 		for (int _i1 = 0; _i1 < (int) Math.min(7, extraCapacity); _i1++) {
-			expectedQuantity = 8 + Math.pow((8 - extraIndex) / 8, 2);
+			expectedQuantity = expectedQuantity + Math.pow((8 - extraIndex) / 8, 2);
 			extraIndex = extraIndex + 1;
 		}
 		return totalBaseExp * (totalQuantity / expectedQuantity);

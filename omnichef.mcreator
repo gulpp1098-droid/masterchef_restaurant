@@ -17156,6 +17156,10 @@
             "type": "jsonobject"
           },
           {
+            "name": "isCritic",
+            "type": "logic"
+          },
+          {
             "name": "orderSize",
             "type": "number"
           }
@@ -17182,11 +17186,43 @@
           {
             "name": "databaseObject",
             "type": "jsonobject"
+          },
+          {
+            "name": "isCritic",
+            "type": "logic"
           }
         ],
         "return_type": "jsonarray",
         "files": [
           "src/main/java/net/mcreator/omnichef/procedures/GenerateOrderQuantitiesProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures"
+    },
+    {
+      "name": "GetRandomOrderItemIndex",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_random_order_item_index",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemPool",
+            "type": "jsonarray"
+          },
+          {
+            "name": "databaseObject",
+            "type": "jsonobject"
+          },
+          {
+            "name": "isCritic",
+            "type": "logic"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/GetRandomOrderItemIndexProcedure.java"
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures"

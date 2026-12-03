@@ -1,10 +1,7 @@
 package net.mcreator.omnichef.procedures;
 
-import net.minecraft.util.RandomSource;
-import net.minecraft.util.Mth;
-
 public class GenerateOrderItemsProcedure {
-	public static com.google.gson.JsonArray execute(com.google.gson.JsonArray menuArray, com.google.gson.JsonObject databaseObject, double orderSize) {
+	public static com.google.gson.JsonArray execute(com.google.gson.JsonArray menuArray, com.google.gson.JsonObject databaseObject, boolean isCritic, double orderSize) {
 		if (menuArray == null || databaseObject == null)
 			return new com.google.gson.JsonArray();
 		com.google.gson.JsonArray menuArr = new com.google.gson.JsonArray();
@@ -35,13 +32,13 @@ public class GenerateOrderItemsProcedure {
 		foodCount = GetOrderFoodCountProcedure.execute(foodPool.size(), sidePool.size(), actualOrderSize);
 		sideCount = actualOrderSize - foodCount;
 		for (int _i1 = 0; _i1 < (int) foodCount; _i1++) {
-			randomIndex = Mth.nextInt(RandomSource.create(), 0, (int) (foodPool.size() - 1));
+			randomIndex = GetRandomOrderItemIndexProcedure.execute(foodPool, databaseObj, isCritic);
 			foodID = foodPool.get((int) randomIndex).getAsString();
 			orderArray.add(foodID);
 			foodPool.remove(((int) randomIndex));
 		}
 		for (int _i1 = 0; _i1 < (int) sideCount; _i1++) {
-			randomIndex = Mth.nextInt(RandomSource.create(), 0, (int) (sidePool.size() - 1));
+			randomIndex = GetRandomOrderItemIndexProcedure.execute(sidePool, databaseObj, isCritic);
 			foodID = sidePool.get((int) randomIndex).getAsString();
 			orderArray.add(foodID);
 			sidePool.remove(((int) randomIndex));

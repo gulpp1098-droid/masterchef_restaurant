@@ -7,7 +7,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.registries.BuiltInRegistries;
 
 public class GenerateOrderQuantitiesProcedure {
-	public static com.google.gson.JsonArray execute(com.google.gson.JsonArray orderArray, com.google.gson.JsonObject databaseObject) {
+	public static com.google.gson.JsonArray execute(com.google.gson.JsonArray orderArray, com.google.gson.JsonObject databaseObject, boolean isCritic) {
 		if (orderArray == null || databaseObject == null)
 			return new com.google.gson.JsonArray();
 		com.google.gson.JsonObject databaseObj = new com.google.gson.JsonObject();
@@ -37,7 +37,11 @@ public class GenerateOrderQuantitiesProcedure {
 			foodWeights.addProperty(foodID, (1 / Math.sqrt(Math.max(1, score))));
 			index = index + 1;
 		}
-		extraPortions = Math.min(Mth.nextInt(RandomSource.create(), 0, 7), Mth.nextInt(RandomSource.create(), 0, 7));
+		if (isCritic) {
+			extraPortions = Math.max(Mth.nextInt(RandomSource.create(), 0, 7), Mth.nextInt(RandomSource.create(), 0, 7));
+		} else {
+			extraPortions = Math.min(Mth.nextInt(RandomSource.create(), 0, 7), Mth.nextInt(RandomSource.create(), 0, 7));
+		}
 		for (int _i1 = 0; _i1 < (int) extraPortions; _i1++) {
 			totalWeight = 0;
 			index = 0;
