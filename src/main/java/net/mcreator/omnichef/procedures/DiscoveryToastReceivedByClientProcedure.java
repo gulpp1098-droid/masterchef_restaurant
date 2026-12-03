@@ -10,7 +10,7 @@ public class DiscoveryToastReceivedByClientProcedure {
 	public static void execute(LevelAccessor world, String inboundString) {
 		if (inboundString == null)
 			return;
-		if (!world.isClientSide()) {
+		if (world.isClientSide()) {
 			if ((inboundString).equals("INGREDIENT")) {
 				Minecraft.getInstance().getToasts().addToast(new IngredientDiscoveryToast());
 			} else if ((inboundString).equals("FOOD")) {

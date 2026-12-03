@@ -48,9 +48,11 @@ public class AddIngredientExpProcedure {
 				if (owner instanceof ServerPlayer) {
 					CreateOverlayDataTransferProcedure.execute(world, owner);
 					if (unlockEarned) {
-						if (owner instanceof ServerPlayer player1)
-							PacketDistributor.sendToPlayer(player1, new DiscoveryToastMessage("INGREDIENT"));
 						RefreshDiscoveryProgressStateProcedure.execute(world, owner);
+						if ((owner.getData(OmnichefModVariables.PLAYER_VARIABLES).IngredientDiscoveryState).equals("Selection available")) {
+							if (owner instanceof ServerPlayer player1)
+								PacketDistributor.sendToPlayer(player1, new DiscoveryToastMessage("INGREDIENT"));
+						}
 					}
 				}
 			}
