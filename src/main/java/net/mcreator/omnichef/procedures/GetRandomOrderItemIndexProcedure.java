@@ -23,7 +23,7 @@ public class GetRandomOrderItemIndexProcedure {
 			secondIndex = Mth.nextInt(RandomSource.create(), 0, (int) (itemPoolArr.size() - 1));
 			firstTier = GetFoodTierByIDProcedure.execute(databaseObj, itemPoolArr.get((int) firstIndex).getAsString());
 			secondTier = GetFoodTierByIDProcedure.execute(databaseObj, itemPoolArr.get((int) secondIndex).getAsString());
-			if (secondIndex > firstIndex) {
+			if (secondTier > firstTier) {
 				return secondIndex;
 			}
 		}

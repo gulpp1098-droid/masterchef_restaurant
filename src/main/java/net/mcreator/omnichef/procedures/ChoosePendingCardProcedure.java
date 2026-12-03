@@ -127,6 +127,7 @@ public class ChoosePendingCardProcedure {
 						}
 					}
 				}
+				RefreshDiscoveryProgressStateProcedure.execute(world, entity);
 				CreateOverlayDataTransferProcedure.execute(world, entity);
 				SendFoodTooltipStatesToPlayerProcedure.execute(world, entity, database);
 			}

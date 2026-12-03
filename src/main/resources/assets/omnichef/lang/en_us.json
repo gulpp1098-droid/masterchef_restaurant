@@ -232,5 +232,9 @@
   "item.omnichef.wine": "Wine",
   "item.omnichef.wrap": "Warp",
   "item.omnichef.wrap_algea": "Algea Warp",
-  "item.omnichef.batter": "Batter"
+  "item.omnichef.batter": "Batter",
+  "toasts.omnichef.ingredient_discovery.title": "Ingredient Discovery",
+  "toasts.omnichef.ingredient_discovery.description": "New ingredient selection available!",
+  "toasts.omnichef.food_discovery.title": "Food Discovery",
+  "toasts.omnichef.food_discovery.description": "New food recipe available!"
 }

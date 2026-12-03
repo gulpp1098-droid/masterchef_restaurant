@@ -1,0 +1,12 @@
+{
+  "_fv": 89,
+  "_type": "toast",
+  "definition": {
+    "title": "Food Discovery",
+    "description": "New food recipe available!",
+    "icon": "food_icon",
+    "background": "",
+    "durationTime": 5000,
+    "drawShadows": false
+  }
+}

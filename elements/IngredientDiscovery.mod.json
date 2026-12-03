@@ -1,0 +1,12 @@
+{
+  "_fv": 89,
+  "_type": "toast",
+  "definition": {
+    "title": "Ingredient Discovery",
+    "description": "New ingredient selection available!",
+    "icon": "base_icon",
+    "background": "",
+    "durationTime": 5000,
+    "drawShadows": false
+  }
+}

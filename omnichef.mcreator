@@ -17226,6 +17226,87 @@
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures"
+    },
+    {
+      "name": "IngredientDiscovery",
+      "type": "toast",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ingredient_discovery",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/client/toasts/IngredientDiscoveryToast.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Toasts"
+    },
+    {
+      "name": "FoodDiscovery",
+      "type": "toast",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "food_discovery",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/client/toasts/FoodDiscoveryToast.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Toasts"
+    },
+    {
+      "name": "GetDiscoveryProgressState",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_discovery_progress_state",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "pendingCards",
+            "type": "jsonarray"
+          },
+          {
+            "name": "databaseObject",
+            "type": "jsonobject"
+          },
+          {
+            "name": "stageTier",
+            "type": "number"
+          },
+          {
+            "name": "groupName",
+            "type": "string"
+          }
+        ],
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/GetDiscoveryProgressStateProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/System Procedures"
+    },
+    {
+      "name": "RefreshDiscoveryProgressState",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refresh_discovery_progress_state",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/RefreshDiscoveryProgressStateProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/System Procedures"
     }
   ],
   "variable_elements": [
@@ -17510,6 +17591,18 @@
       "type": "string",
       "scope": "player_persistent",
       "value": "\"\""
+    },
+    {
+      "name": "IngredientDiscoveryState",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": "\"\""
+    },
+    {
+      "name": "FoodDiscoveryState",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": "\"\""
     }
   ],
   "sound_elements": [
@@ -17786,7 +17879,11 @@
       "item.omnichef.wine": "Wine",
       "item.omnichef.wrap": "Warp",
       "item.omnichef.wrap_algea": "Algea Warp",
-      "item.omnichef.batter": "Batter"
+      "item.omnichef.batter": "Batter",
+      "toasts.omnichef.ingredient_discovery.title": "Ingredient Discovery",
+      "toasts.omnichef.ingredient_discovery.description": "New ingredient selection available!",
+      "toasts.omnichef.food_discovery.title": "Food Discovery",
+      "toasts.omnichef.food_discovery.description": "New food recipe available!"
     }
   },
   "metadata": {
@@ -18117,6 +18214,10 @@
           },
           {
             "name": "Armor",
+            "children": []
+          },
+          {
+            "name": "Toasts",
             "children": []
           }
         ]
