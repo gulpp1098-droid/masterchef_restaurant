@@ -17262,6 +17262,10 @@
       "metadata": {
         "dependencies": [
           {
+            "name": "discoveredItems",
+            "type": "jsonarray"
+          },
+          {
             "name": "pendingCards",
             "type": "jsonarray"
           },
@@ -17304,6 +17308,42 @@
         ],
         "files": [
           "src/main/java/net/mcreator/omnichef/procedures/RefreshDiscoveryProgressStateProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/System Procedures"
+    },
+    {
+      "name": "DiscoveryToastReceivedByClient",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "discovery_toast_received_by_client",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "inboundString",
+            "type": "string"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/DiscoveryToastReceivedByClientProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/System Procedures"
+    },
+    {
+      "name": "DiscoveryToast",
+      "type": "packet",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "discovery_toast",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/network/DiscoveryToastMessage.java"
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/System Procedures"

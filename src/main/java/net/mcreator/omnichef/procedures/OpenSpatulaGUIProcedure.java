@@ -39,6 +39,7 @@ public class OpenSpatulaGUIProcedure {
 						restaurantIndex = RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
 						if (restaurantIndex >= 0) {
 							GeneratePendingCardsProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
+							RefreshDiscoveryProgressStateProcedure.execute(world, entity);
 							{
 								OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
 								_vars.FoodUnlockGroup = "INGREDIENT";

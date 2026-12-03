@@ -1,12 +1,13 @@
 package net.mcreator.omnichef.procedures;
 
+import net.neoforged.neoforge.network.PacketDistributor;
+
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.client.Minecraft;
 
 import net.mcreator.omnichef.network.OmnichefModVariables;
-import net.mcreator.omnichef.client.toasts.IngredientDiscoveryToast;
+import net.mcreator.omnichef.network.DiscoveryToastMessage;
 
 public class AddIngredientExpProcedure {
 	public static void execute(LevelAccessor world, double amount, double restaurantID) {
@@ -47,7 +48,8 @@ public class AddIngredientExpProcedure {
 				if (owner instanceof ServerPlayer) {
 					CreateOverlayDataTransferProcedure.execute(world, owner);
 					if (unlockEarned) {
-						Minecraft.getInstance().getToasts().addToast(new IngredientDiscoveryToast());
+						if (owner instanceof ServerPlayer player1)
+							PacketDistributor.sendToPlayer(player1, new DiscoveryToastMessage("INGREDIENT"));
 						RefreshDiscoveryProgressStateProcedure.execute(world, owner);
 					}
 				}

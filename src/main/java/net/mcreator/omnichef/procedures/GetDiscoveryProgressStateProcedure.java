@@ -1,8 +1,8 @@
 package net.mcreator.omnichef.procedures;
 
 public class GetDiscoveryProgressStateProcedure {
-	public static String execute(com.google.gson.JsonArray pendingCards, com.google.gson.JsonObject databaseObject, double stageTier, String groupName) {
-		if (pendingCards == null || databaseObject == null || groupName == null)
+	public static String execute(com.google.gson.JsonArray discoveredItems, com.google.gson.JsonArray pendingCards, com.google.gson.JsonObject databaseObject, double stageTier, String groupName) {
+		if (discoveredItems == null || pendingCards == null || databaseObject == null || groupName == null)
 			return "";
 		com.google.gson.JsonObject databaseObj = new com.google.gson.JsonObject();
 		com.google.gson.JsonObject groupObject = new com.google.gson.JsonObject();
@@ -21,6 +21,7 @@ public class GetDiscoveryProgressStateProcedure {
 		String foodID = "";
 		databaseObj = databaseObject;
 		pendingCardsArr = pendingCards;
+		discoveredItemsArr = discoveredItems;
 		if (pendingCardsArr.size() > 0) {
 			return "Selection available";
 		}

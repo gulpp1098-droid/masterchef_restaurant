@@ -24,7 +24,7 @@ public class RefreshDiscoveryProgressStateProcedure {
 					OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path);
 			{
 				OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
-				_vars.IngredientDiscoveryState = GetDiscoveryProgressStateProcedure.execute(pendingCards, databaseObject, stageTier, "ingredients");
+				_vars.IngredientDiscoveryState = GetDiscoveryProgressStateProcedure.execute(discoveredItems, pendingCards, databaseObject, stageTier, "ingredients");
 				_vars.markSyncDirty();
 			}
 			stageTier = GetRestaurantNumberParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).RestaurantFood_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
@@ -33,7 +33,7 @@ public class RefreshDiscoveryProgressStateProcedure {
 					OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path);
 			{
 				OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
-				_vars.FoodDiscoveryState = GetDiscoveryProgressStateProcedure.execute(pendingCards, databaseObject, stageTier, "foods");
+				_vars.FoodDiscoveryState = GetDiscoveryProgressStateProcedure.execute(discoveredItems, pendingCards, databaseObject, stageTier, "foods");
 				_vars.markSyncDirty();
 			}
 		}

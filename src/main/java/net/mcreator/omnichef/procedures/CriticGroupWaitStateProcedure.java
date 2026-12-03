@@ -44,7 +44,7 @@ public class CriticGroupWaitStateProcedure {
 						restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "level");
 				AdvanceRecipeDiscoveryStageProcedure.execute(world, client.getPersistentData().getDouble("RestaurantID"));
 				if (owner != null) {
-					GeneratePendingCardsProcedure.execute(world, restaurantIndex);
+					GeneratePendingCardsProcedure.execute(world, client.getPersistentData().getDouble("RestaurantID"));
 					RefreshDiscoveryProgressStateProcedure.execute(world, owner);
 					CreateOverlayDataTransferProcedure.execute(world, owner);
 				}
