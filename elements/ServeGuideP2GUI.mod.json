@@ -21,40 +21,6 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_overview_wip",
-          "text": {
-            "fixedValue": "Preparing the Order"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "label",
-        "data": {
-          "name": "label_more_space_to_claim_for",
-          "text": {
-            "fixedValue": "The Customer’s Verdict"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
         "type": "imagebutton",
         "data": {
           "name": "imagebutton_last_page_icon",
@@ -67,19 +33,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_customers_lose_patiance_while_wa",
+          "name": "label_once_everything_they_ask",
           "text": "Once everything they asked for is ready, I arrange it at the Preparation Station.\nIt gathers the food into a single Prepared Dish that I can carry to the table. I should check it once more before leaving the kitchen.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 137,
           "x": 69,
@@ -88,19 +61,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_some_customers_may_order_more_th",
-          "text": "Each customer accepts only one serving. Exact orders earn 100% satisfaction; 50–99% means satisfied, and below 50% means unhappy.\nMissing, wrong or extra food lowers the result.",
+          "name": "label_each_guest_accepts_only",
+          "text": "Each guest accepts only one serving, so I should make sure every dish and side matches their order.\nMissing portions, incorrect items or unnecessary extras reduce their satisfaction.\nThe happier my guests are, the better my restaurant's reputation and the greater my chances of discovering new dishes.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 103,
           "x": 218,
@@ -306,6 +286,62 @@
           "height": 18,
           "x": 363,
           "y": 139,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_preparing_the_order",
+          "text": "Preparing the Order",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_the_customer_s_verdict",
+          "text": "The Customer’s Verdict",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }

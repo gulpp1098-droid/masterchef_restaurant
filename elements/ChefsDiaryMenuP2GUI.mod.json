@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_food_wip",
-          "text": {
-            "fixedValue": "Discovering Dishes"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
           "name": "multiline_label_food_is_categoried_into_multiple",
-          "text": "I cannot serve every dish I have merely heard about. Recipe Cards permanently add new recipes to my repertoire, and only discovered dishes can appear on my menus.\nApparently, culinary genius still requires paperwork.",
+          "text": "I earn Ingredient EXP while running my restaurant.\nHarvesting crops, fishing and hunting help me discover new ingredients alongside running my restaurant.\nDiscovering more ingredients opens up new culinary possibilities.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 110,
           "x": 69,
@@ -83,40 +73,30 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_contains_the_dishes_your_custome",
-          "text": "Every recipe I discover joins my restaurant’s collection and may appear when a future menu is planned. A dish discovered today will not replace anything already written on my Next Menu.\nAs my reputation grows, more of my collection can appear each day. More choice for my guests—and considerably more shopping for me.",
+          "name": "label_serving_my_guests_well_h",
+          "text": "Serving my guests well helps me discover new dishes.\nThe happier my guests leave, the faster I discover new dishes.\nBefore discovering a dish, I must unlock its required ingredients. Higher restaurant levels also grant access to new tiers.\nI can claim my discoveries using the Golden Spatula while my restaurant is closed.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 40,
           "x": 218,
           "y": 33,
-          "locked": false
-        }
-      },
-      {
-        "type": "label",
-        "data": {
-          "name": "label_food_wip_copy",
-          "text": {
-            "fixedValue": "A Growing Menu"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 22,
           "locked": false
         }
       },
@@ -318,6 +298,62 @@
           "height": 18,
           "x": 366,
           "y": 144,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_ingredient_discovery",
+          "text": "Ingredient Discovery",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 10,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_food_discovery",
+          "text": "Food Discovery",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 10,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }

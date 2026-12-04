@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_food_wip",
-          "text": {
-            "fixedValue": "Today’s Timeline"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_food_is_categoried_into_multiple",
+          "name": "label_the_timeline_shows_which",
           "text": "The Timeline shows which groups should arrive and when. Critics have their own marker — apparently they enjoy making an entrance.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 43,
           "x": 69,
@@ -59,36 +49,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_food_wip_copy",
-          "text": {
-            "fixedValue": "Closing Early"
-          },
+          "name": "label_closing_early_stops_new",
+          "text": "Closing early stops new arrivals. Waiting guests will leave, while those already seated can finish their meals.\nMissing scheduled guests can harm my reputation.\nClosing before all groups arrive also means keeping my current menu for the next opening.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
-          "x": 218,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_food_is_categoried_into_multiple_copy",
-          "text": "Closing early stops new arrivals. Waiting guests will leave, while those already seated can finish. Once closed, the restaurant stays closed until tomorrow.",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 43,
           "x": 218,
@@ -318,6 +298,62 @@
           "height": 18,
           "x": 363,
           "y": 139,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_today_s_timeline",
+          "text": "Today's Timeline",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_closing_early",
+          "text": "Closing Early",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }

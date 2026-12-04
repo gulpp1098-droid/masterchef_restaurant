@@ -21,23 +21,6 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_overview_wip",
-          "text": {
-            "fixedValue": "My Golden Spatula"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
         "type": "image",
         "data": {
           "image": "spatula_icon.png",
@@ -68,19 +51,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_every_chef_needs_a_proper_tool",
-          "text": "I managed to craft this Golden Spatula with my own hands! With it, I can mark out land for my restaurant, expand it as the business grows and keep track of everything I have built.\nIt may be golden, but it still refuses to cook for me. I should keep it somewhere safe.",
+          "name": "label_my_golden_spatula_is_mor",
+          "text": "My Golden Spatula is more than a kitchen utensil. With it, I can claim land, manage my restaurant and keep track of its progress.\nI also use it to discover new ingredients and dishes while my restaurant is closed.\nIt may be golden, but it still refuses to cook for me. I should keep it somewhere safe.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 165,
           "x": 69,
@@ -370,6 +360,34 @@
           "scale": 150,
           "x": 269,
           "y": 119,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_my_golden_spatula",
+          "text": "My Golden Spatula",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
           "locked": false
         }
       }

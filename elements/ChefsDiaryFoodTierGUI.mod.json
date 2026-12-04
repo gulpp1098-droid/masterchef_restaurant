@@ -1179,22 +1179,29 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
           "name": "multiline_label_values_assume_one_perfectly_serv",
-          "text": "Values assume one perfectly served portion.",
+          "text": "Rewards are estimated. Actual earnings depend on guest satisfaction.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 75,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
-          "width": 94,
+          "multilineStateKey": true,
+          "width": 100,
           "height": 25,
-          "x": 101,
+          "x": 96,
           "y": 177,
           "locked": false
         }

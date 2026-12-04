@@ -2272,8 +2272,9 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				0);
 		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:t_118", "-\n-"), 102, 32, 26, 20, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:t_118", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0,
 				0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_values_assume_one_perfectly_serv", "Values assume one perfectly served portion."), -113, 57, 94, 25,
-				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_values_assume_one_perfectly_serv", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, 0, 0);
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:multiline_label_values_assume_one_perfectly_serv", "Rewards are estimated. Actual earnings depend on guest satisfaction."), -118, 57,
+					this.leftPos, this.topPos, 100, 25, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_values_assume_one_perfectly_serv", 3947580.0).intValue() & 0xFFFFFF)), false, 0.75F, true, 0, 0, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:food_filter", "Filter: All"), 7, 55, this.leftPos, this.topPos, 120, 11,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:food_filter", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");

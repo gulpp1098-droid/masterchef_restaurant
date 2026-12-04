@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_appliences_wip_copy",
-          "text": {
-            "fixedValue": "Preparation Station"
-          },
+          "name": "label_my_preparation_station_i",
+          "text": "My Preparation Station is where dishes and sides come together into a complete meal.\nI gather everything one guest ordered, check the amounts and prepare their serving.\nEven friends sharing a table deserve their own meal. Once it is ready, I take it with me before preparing the next one.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_my_preparation_station_is_where",
-          "text": "My Preparation Station is where cooked food becomes a meal ready for the table. \nI gather what one guest ordered, check the amounts, and put their meal together. Even friends sharing a table deserve their own serving.\nOnce the meal is ready, I take it with me before preparing the next one.",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 162,
           "x": 69,
@@ -59,19 +49,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_my_preparation_station_is_where_copy",
+          "name": "label_everything_i_put_on_the",
           "text": "Everything I put on the counter goes into the same serving. Leaving tomorrow's supplies here would make today's meal rather generous. I should set aside only what I intend to serve and keep the rest in storage. The station can put a meal together, but it cannot decide what my guest wanted. Checking the order is still my job.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 151,
           "x": 218,
@@ -281,23 +278,58 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_before_it_leaves_kitchen",
-          "text": "Before It Leaves Kitchen",
+          "name": "label_preparation_station",
+          "text": "Preparation Station",
           "color": {
-            "value": -12829636,
+            "value": -1,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
           "fontScale": 100,
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
+          "wordWrap": true,
           "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
           "width": 130,
-          "height": 13,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_before_it_leaves_kitchen",
+          "text": "Before It Leaves Kitchen",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
           "x": 218,
-          "y": 23,
+          "y": 22,
           "locked": false
         }
       }

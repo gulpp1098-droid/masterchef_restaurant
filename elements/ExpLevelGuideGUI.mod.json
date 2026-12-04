@@ -21,23 +21,6 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_as_well_as_claim_area",
-          "text": {
-            "fixedValue": "Note to Myself"
-          },
-          "color": {
-            "value": -65485,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 132,
-          "locked": false
-        }
-      },
-      {
         "type": "image",
         "data": {
           "image": "coin_icon.png",
@@ -48,19 +31,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_after_customers_finish_eating_t",
+          "name": "label_after_a_meal_customers_l",
           "text": "After a meal, customers leave coins on their Service Table. What they ordered and how satisfied they were both affect the payment.\nI can collect the money from the table once they leave.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 84,
           "x": 69,
@@ -69,19 +59,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_a_table_with_waiting_payment_wil",
+          "name": "label_a_table_holding_uncollec",
           "text": "A table holding uncollected payment cannot welcome another group.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 48,
           "x": 69,
@@ -90,19 +87,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_experience_is_added_to_your_rest",
-          "text": "Good service builds my restaurant’s reputation. Perfect orders bring the full reward, while mistakes reduce it.\nLeaving too many parts of an order missing may even cost me reputation. With enough of it, my restaurant will reach new levels and opportunities.",
+          "name": "label_my_restaurant_s_reputati",
+          "text": "My restaurant's reputation depends on how well I serve my guests throughout the day.\nHappy guests help my reputation grow, while poor service and missed guests can damage it.\nMy reputation is settled once the day's service is over and all remaining guests have left.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 126,
           "x": 218,
@@ -324,23 +328,58 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_reputation_and_earnings",
-          "text": "Reputation and Earnings",
+          "name": "label_reputation_and_earnings",
+          "text": "Reputation and \nEarnings",
           "color": {
-            "value": -12829636,
+            "value": -1,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
           "fontScale": 100,
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
+          "wordWrap": true,
           "alignment": "LEFT",
-          "width": 120,
-          "height": 40,
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 82,
+          "height": 20,
           "x": 69,
           "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_reputation_and_earnings_2",
+          "text": "Note to Myself",
+          "color": {
+            "value": -65536,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 132,
           "locked": false
         }
       }

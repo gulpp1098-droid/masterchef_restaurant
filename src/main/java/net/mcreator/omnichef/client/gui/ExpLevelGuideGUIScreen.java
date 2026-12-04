@@ -170,18 +170,24 @@ public class ExpLevelGuideGUIScreen extends AbstractContainerScreen<ExpLevelGuid
 
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
-		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.exp_level_guide_gui.label_as_well_as_claim_area"), -145, 12, -65485, false);
-		this.guiTools$renderMultilineLabel(guiGraphics,
-				menu.getMenuState(0, "gui_tools:multiline:multiline_label_after_customers_finish_eating_t",
-						"After a meal, customers leave coins on their Service Table. What they ordered and how satisfied they were both affect the payment.\nI can collect the money from the table once they leave."),
-				-145, -78, 130, 84, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_after_customers_finish_eating_t", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_a_table_with_waiting_payment_wil", "A table holding uncollected payment cannot welcome another group."), -145, 23, 130, 48,
-				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_a_table_with_waiting_payment_wil", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_experience_is_added_to_your_rest",
-				"Good service builds my restaurant\u2019s reputation. Perfect orders bring the full reward, while mistakes reduce it.\nLeaving too many parts of an order missing may even cost me reputation. With enough of it, my restaurant will reach new levels and opportunities."),
-				4, -78, 130, 126, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_experience_is_added_to_your_rest", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
-		this.guiTools$renderMultilineLabel(guiGraphics, menu.getMenuState(0, "gui_tools:multiline:multiline_label_reputation_and_earnings", "Reputation and Earnings"), -145, -98, 120, 40,
-				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_reputation_and_earnings", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font,
+					menu.getMenuState(0, "gui_tools:multiline:label_after_a_meal_customers_l",
+							"After a meal, customers leave coins on their Service Table. What they ordered and how satisfied they were both affect the payment.\nI can collect the money from the table once they leave."),
+					-145, -78, this.leftPos, this.topPos, 130, 84, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_after_a_meal_customers_l", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_a_table_holding_uncollec", "A table holding uncollected payment cannot welcome another group."), -145, 23, this.leftPos, this.topPos, 130,
+					48, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_a_table_holding_uncollec", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_my_restaurant_s_reputati",
+					"My restaurant's reputation depends on how well I serve my guests throughout the day.\nHappy guests help my reputation grow, while poor service and missed guests can damage it.\nMy reputation is settled once the day's service is over and all remaining guests have left."),
+					4, -78, this.leftPos, this.topPos, 130, 126, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_my_restaurant_s_reputati", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:label_reputation_and_earnings", "Reputation and \nEarnings"), -145, -98, this.leftPos, this.topPos, 82, 20,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_reputation_and_earnings", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "§l§n");
+		if (true)
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:label_reputation_and_earnings_2", "Note to Myself"), -145, 12, this.leftPos, this.topPos, 130, 11,
+					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_reputation_and_earnings_2", 16711680.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "§l§n");
 	}
 
 	@Override
@@ -279,74 +285,96 @@ public class ExpLevelGuideGUIScreen extends AbstractContainerScreen<ExpLevelGuid
 		this.addRenderableWidget(blue_bookmark);
 	}
 
-	private final java.util.Map<String, java.util.List<java.util.List<String>>> guiTools$multilineCache = new java.util.HashMap<>();
-
-	private void guiTools$renderMultilineLabel(GuiGraphics guiGraphics, String text, int x, int y, int boxWidth, int boxHeight, int color, boolean shadow, float scale, int overflowMode, int alignment) {
-		if (text == null || scale <= 0.0F || boxWidth <= 0 || boxHeight <= 0)
-			return;
-		int wrapWidth = Math.max(1, (int) Math.floor(boxWidth / scale));
-		int lineStep = this.font.lineHeight + 1;
-		String cacheKey = text + "\u0000" + wrapWidth;
-		java.util.List<java.util.List<String>> paragraphs = this.guiTools$multilineCache.computeIfAbsent(cacheKey,
-				key -> java.util.Arrays.stream(text.replace("\r", "").split("\n", -1)).map(paragraph -> this.guiTools$wrapMultilineText(paragraph, wrapWidth)).toList());
-		if (this.guiTools$multilineCache.size() > 64)
-			this.guiTools$multilineCache.clear();
-		boolean clip = overflowMode != 0;
-		if (clip)
-			guiGraphics.enableScissor(this.leftPos + x, this.topPos + y, this.leftPos + x + boxWidth, this.topPos + y + boxHeight);
-		guiGraphics.pose().pushPose();
-		try {
-			guiGraphics.pose().translate(x, y, 0.0F);
-			guiGraphics.pose().scale(scale, scale, 1.0F);
-			int currentY = 0;
-			for (java.util.List<String> lines : paragraphs) {
-				for (int index = 0; index < lines.size(); index++) {
-					String line = lines.get(index);
-					int remaining = wrapWidth - this.font.width(line);
-					if (alignment == 3 && index < lines.size() - 1 && remaining > 0 && line.contains(" ")) {
-						String[] words = line.split(" ");
-						int advance = 0;
-						for (int word = 0; word < words.length; word++) {
-							int currentX = advance + (int) Math.round((double) remaining * word / (words.length - 1));
-							guiGraphics.drawString(this.font, words[word], currentX, currentY, color, shadow);
-							advance += this.font.width(words[word] + " ");
-						}
-					} else {
-						int currentX = alignment == 1 ? remaining : alignment == 2 ? remaining / 2 : 0;
-						guiGraphics.drawString(this.font, line, currentX, currentY, color, shadow);
-					}
-					currentY += lineStep;
-				}
-			}
-		} finally {
-			guiGraphics.pose().popPose();
-			if (clip)
-				guiGraphics.disableScissor();
-		}
+	private record GuiToolsAdvancedTextLine(String text, boolean justify) {
 	}
 
-	private java.util.List<String> guiTools$wrapMultilineText(String text, int wrapWidth) {
-		java.util.List<String> lines = new java.util.ArrayList<>();
-		for (String paragraph : text.replace("\r", "").split("\n", -1)) {
-			if (paragraph.isEmpty()) {
-				lines.add("");
-				continue;
-			}
-			StringBuilder line = new StringBuilder();
-			for (String word : paragraph.split("\s+")) {
-				String candidate = line.isEmpty() ? word : line + " " + word;
-				if (!line.isEmpty() && this.font.width(candidate) > wrapWidth) {
-					lines.add(line.toString());
-					line.setLength(0);
-					line.append(word);
-				} else {
-					line.setLength(0);
-					line.append(candidate);
-				}
-			}
-			lines.add(line.toString());
+	private static java.util.List<GuiToolsAdvancedTextLine> guiTools$advancedTextLines(net.minecraft.client.gui.Font font, String text, int width, boolean wrap, String style) {
+		java.util.List<GuiToolsAdvancedTextLine> lines = new java.util.ArrayList<>();
+		String value = text == null ? "" : text.replace("\r", "");
+		if (!wrap) {
+			lines.add(new GuiToolsAdvancedTextLine(value.replace('\n', ' '), false));
+			return lines;
 		}
-		return java.util.List.copyOf(lines);
+		for (String paragraph : value.split("\n", -1)) {
+			String line = "";
+			for (String word : paragraph.split("\\s+")) {
+				String candidate = line.isEmpty() ? word : line + " " + word;
+				if (!line.isEmpty() && font.width(style + candidate) > width) {
+					lines.add(new GuiToolsAdvancedTextLine(line, true));
+					line = word;
+				} else
+					line = candidate;
+			}
+			lines.add(new GuiToolsAdvancedTextLine(line, false));
+		}
+		return lines;
+	}
+
+	private static boolean guiTools$advancedTextTruncated(net.minecraft.client.gui.Font font, String text, int width, int height, float scale, boolean wrap, String style) {
+		int w = Math.max(1, (int) (width / scale)), h = Math.max(1, (int) (height / scale));
+		java.util.List<GuiToolsAdvancedTextLine> lines = guiTools$advancedTextLines(font, text, w, wrap, style);
+		return (lines.size() - 1) * (font.lineHeight + 1) + font.lineHeight > h || lines.stream().anyMatch(line -> font.width(style + line.text()) > w);
+	}
+
+	private static String guiTools$advancedTextEllipsis(net.minecraft.client.gui.Font font, String line, int width, String style) {
+		if (font.width(style + line) <= width)
+			return line;
+		if (font.width(style + "…") > width)
+			return "";
+		if (line.endsWith("…"))
+			line = line.substring(0, line.length() - 1);
+		while (!line.isEmpty() && font.width(style + line + "…") > width)
+			line = line.substring(0, line.offsetByCodePoints(line.length(), -1));
+		return line.stripTrailing() + "…";
+	}
+
+	private static void guiTools$renderAdvancedText(net.minecraft.client.gui.GuiGraphics graphics, net.minecraft.client.gui.Font font, String text, int x, int y, int left, int top, int boxWidth, int boxHeight, int color, boolean shadow, float scale,
+			boolean wrap, int overflow, int alignment, int vertical, String style) {
+		if (boxWidth <= 0 || boxHeight <= 0 || scale <= 0)
+			return;
+		int width = Math.max(1, (int) (boxWidth / scale)), height = Math.max(1, (int) (boxHeight / scale));
+		int step = font.lineHeight + 1;
+		java.util.List<GuiToolsAdvancedTextLine> lines = guiTools$advancedTextLines(font, text, width, wrap, style);
+		int limit = Math.max(1, (height + 1) / step);
+		boolean hidden = lines.size() > limit;
+		if (overflow == 2) {
+			if (hidden)
+				lines = new java.util.ArrayList<>(lines.subList(0, limit));
+			for (int i = 0; i < lines.size(); i++) {
+				String line = lines.get(i).text();
+				if (hidden && i == lines.size() - 1)
+					line += "…";
+				String fitted = guiTools$advancedTextEllipsis(font, line, width, style);
+				lines.set(i, new GuiToolsAdvancedTextLine(fitted, lines.get(i).justify() && fitted.equals(line) && !(hidden && i == lines.size() - 1)));
+			}
+		}
+		int free = Math.max(0, height - ((lines.size() - 1) * step + font.lineHeight));
+		int currentY = vertical == 1 ? free / 2 : vertical == 2 ? free : 0;
+		if (overflow != 0)
+			graphics.enableScissor(left + x, top + y, left + x + boxWidth, top + y + boxHeight);
+		graphics.pose().pushPose();
+		try {
+			graphics.pose().translate(x, y, 0F);
+			graphics.pose().scale(scale, scale, 1F);
+			for (GuiToolsAdvancedTextLine entry : lines) {
+				String line = entry.text();
+				int remaining = width - font.width(style + line);
+				int currentX = alignment == 1 ? remaining : alignment == 2 ? remaining / 2 : 0;
+				boolean justify = alignment == 3 && entry.justify() && remaining > 0 && line.contains(" ");
+				String[] words = justify ? line.split(" ") : new String[]{line};
+				int advance = 0;
+				for (int i = 0; i < words.length; i++) {
+					int px = currentX + advance + (justify ? (int) Math.round((double) remaining * i / (words.length - 1)) : 0);
+					graphics.drawString(font, style + words[i], px, currentY, color, shadow);
+					advance += font.width(style + words[i] + " ");
+				}
+				currentY += step;
+			}
+		} finally {
+			graphics.pose().popPose();
+			if (overflow != 0)
+				graphics.disableScissor();
+		}
 	}
 
 	private static final boolean guiTools$enhancedImageButton = true;

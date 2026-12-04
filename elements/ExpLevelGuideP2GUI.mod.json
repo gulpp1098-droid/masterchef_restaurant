@@ -21,23 +21,6 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_overview_wip",
-          "text": {
-            "fixedValue": "Stars and Critics"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
         "type": "image",
         "data": {
           "image": "star_icon.png",
@@ -48,19 +31,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_after_customers_finish_eating_t",
+          "name": "label_most_levels_are_earned_w",
           "text": "Most levels are earned when my reputation reaches the next goal.\nEvery tenth level is different. Reputation only makes my restaurant eligible — a Critic must award the next star.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 84,
           "x": 69,
@@ -69,19 +59,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_experience_is_added_to_your_rest",
-          "text": "Critics are not predictable. Once I am eligible, each opening has a 30% chance of bringing one to my restaurant. Only a perfectly served order earns the next level and restaurant star. If I fail, another Critic may visit on a later day. My reputation cannot fall below a star milestone I have already earned. At least one bad meal cannot erase my entire career.",
+          "name": "label_once_my_restaurant_is_re",
+          "text": "Once my restaurant is ready for its next star, a critic may visit.\nCritics tend to place larger orders and favour more advanced dishes from my current menu.\nOnly a perfectly served order will earn me the next star. If I fail, another critic may visit on a later day.\nMy reputation can never fall below a star I have already earned.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 168,
           "x": 218,
@@ -299,6 +296,34 @@
           "height": 18,
           "x": 363,
           "y": 139,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_stars_and_critics",
+          "text": "Stars and Critics",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
           "locked": false
         }
       }

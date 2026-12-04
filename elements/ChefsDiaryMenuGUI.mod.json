@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_food_wip",
-          "text": {
-            "fixedValue": "My Menus"
-          },
+          "name": "label_each_menu_offers_a_selec",
+          "text": "Each menu offers a selection of dishes and sides from my discoveries. As my restaurant grows, so does the variety I can offer.\nI can check both menus using the menu button in my inventory.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_food_is_categoried_into_multiple",
-          "text": "I can check my menus using the menu button in my inventory.\nOne tells me what to prepare for service; the other lets me plan further ahead. A little preparation should save me a few frantic trips to the pantry.",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 52,
           "x": 69,
@@ -59,36 +49,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_current_menu",
-          "text": {
-            "fixedValue": "Current Menu"
-          },
-          "color": {
-            "value": -3407821,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_contains_the_dishes_your_custome",
-          "text": "These are the dishes for my current or upcoming service. While the restaurant is open, my guests choose their orders from this menu.",
+          "name": "label_the_selection_my_guests",
+          "text": "The selection my guests will order from during my current or upcoming service. I should make sure my pantry is ready.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 125,
           "height": 40,
           "x": 218,
@@ -97,36 +77,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_current_menu_copy",
-          "text": {
-            "fixedValue": "Next Menu"
-          },
-          "color": {
-            "value": -3407821,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 93,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_contains_the_dishes_your_custome_copy",
-          "text": "A preview of the menu that follows my current service. I can gather its ingredients in advance, but my guests will not order from it during the current opening.",
+          "name": "label_a_glimpse_of_the_followi",
+          "text": "A glimpse of the following service. Discovering something new will not change a menu that has already been planned.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 125,
           "height": 74,
           "x": 218,
@@ -356,6 +326,90 @@
           "height": 18,
           "x": 366,
           "y": 144,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_my_menus",
+          "text": "My Menus",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_current_menu",
+          "text": "Current Menu",
+          "color": {
+            "value": -65536,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 218,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_next_menu",
+          "text": "Next Menu",
+          "color": {
+            "value": -65536,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 218,
+          "y": 93,
           "locked": false
         }
       }

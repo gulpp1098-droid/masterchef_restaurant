@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
-        "data": {
-          "name": "label_food_wip",
-          "text": {
-            "fixedValue": "My Recipes"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
           "name": "multiline_label_food_is_categoried_into_multiple",
-          "text": "I have started sorting every dish I know by how demanding it is to prepare. Simple ingredients and quick meals belong in the lower tiers, while recipes with more ingredients and preparation steps sit higher. ",
+          "text": "I have divided my culinary collection into two categories: Ingredients and Food. Ingredients are the base for my recipes. Some can also be served directly to my guests, while others are only used in cooking. Food includes prepared dishes, drinks, and desserts. Both categories have their own tiers, based on how difficult their products are to obtain or prepare.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 155,
           "x": 69,
@@ -62,7 +52,7 @@
         "type": "multiline_label",
         "data": {
           "name": "multiline_label_highertier_food_also_provides_m",
-          "text": "Every recipe I have discovered, filed neatly for once.",
+          "text": "I can browse both collections using the bookmarks on the left. The catalogue also shows undiscovered items, their recipes, and what I need to unlock them.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -76,23 +66,6 @@
           "height": 40,
           "x": 218,
           "y": 33,
-          "locked": false
-        }
-      },
-      {
-        "type": "label",
-        "data": {
-          "name": "label_food_wip_copy",
-          "text": {
-            "fixedValue": "Browse by Tier"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 22,
           "locked": false
         }
       },
@@ -348,10 +321,10 @@
       {
         "type": "item_display",
         "data": {
-          "name": "display_wheat_0",
+          "name": "display_flour_0",
           "displayId": 0,
           "placeholderItem": {
-            "value": "Items.WHEAT"
+            "value": "CUSTOM:Flour"
           },
           "maskEnabled": false,
           "showTooltip": false,
@@ -372,10 +345,10 @@
       {
         "type": "item_display",
         "data": {
-          "name": "display_rabbit_stew_0",
+          "name": "display_burgerdeluxe_0",
           "displayId": 0,
           "placeholderItem": {
-            "value": "Items.RABBIT_STEW"
+            "value": "CUSTOM:Burgerdeluxe"
           },
           "maskEnabled": false,
           "showTooltip": false,
@@ -390,6 +363,62 @@
           "scale": 100,
           "x": 36,
           "y": 53,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_my_culinary_collection",
+          "text": "My Culinary Collection",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_exploring_my_collection",
+          "text": "Exploring My Collection",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 10,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }

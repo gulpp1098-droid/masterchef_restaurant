@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_food_wip",
-          "text": {
-            "fixedValue": "Today’s Guests"
-          },
+          "name": "label_perfectly_served_guests",
+          "text": "Perfectly Served — guests who received exactly what they ordered.\nSatisfied — guests who enjoyed their meal despite some mistakes.\nUnsatisfied — disappointed guests or those who left hungry.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_food_is_categoried_into_multiple",
-          "text": "Perfectly Served — 100% satisfaction\nSatisfied — 50–99% satisfaction\nUnsatisfied — below 50% or left hungry without food",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 71,
           "x": 69,
@@ -59,19 +49,26 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_food_is_categoried_into_multiple_copy",
-          "text": "Coins Earned — today’s income\nReputation — gained or lost today  \nNumbers are honest, even when I wish they were not.",
+          "name": "label_coins_earned_my_earnings",
+          "text": "Coins Earned — my earnings from today's service.\nReputation — how today's service affected my restaurant's reputation.\nEvery day is a chance to learn from my mistakes.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 70,
           "x": 218,
@@ -100,23 +97,6 @@
           "height": 16,
           "x": 73,
           "y": 177,
-          "locked": false
-        }
-      },
-      {
-        "type": "label",
-        "data": {
-          "name": "label_food_wip_copy",
-          "text": {
-            "fixedValue": "Today's Results"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 218,
-          "y": 22,
           "locked": false
         }
       },
@@ -318,6 +298,62 @@
           "height": 18,
           "x": 363,
           "y": 139,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_today_s_guests",
+          "text": "Today’s Guests",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_today_s_results",
+          "text": "Today’s Results",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }

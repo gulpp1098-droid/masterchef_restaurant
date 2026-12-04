@@ -21,36 +21,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_clients_wip",
-          "text": {
-            "fixedValue": "My Guests"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 69,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_customers_visit_your_restaurant",
+          "name": "label_my_guests_arrive_in_grou",
           "text": "My guests arrive in groups, so I need room for everyone at the same table. Nobody wants to eat alone while their friends sit across the restaurant.\nMore active tables mean more groups during my shift. More chairs allow larger groups.\nA group needs a free table with enough chairs for every member. Until then, they wait in my queue.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 40,
           "x": 69,
@@ -59,36 +49,26 @@
         }
       },
       {
-        "type": "label",
+        "type": "advanced_text",
         "data": {
-          "name": "label_clients_wip_copy",
-          "text": {
-            "fixedValue": "Keeping Them Happy"
-          },
+          "name": "label_when_an_icon_appears_abo",
+          "text": "When an icon appears above a guest, they are ready to order. Speaking with them reveals everything they would like to eat.\nOrders can include both dishes and sides, sometimes with multiple portions of the same item.\nAs my restaurant grows, I should be prepared for larger and more demanding orders.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
-          "x": 218,
-          "y": 22,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_customers_visit_your_restaurant_copy",
-          "text": "An empty stomach does not make anyone more patient. My guests can only wait so long for a table or their food.\nEach guest has their own patience. Serving one does not buy more time for the others.\nI should keep an eye on everyone at the table. A guest already enjoying their meal can finish it even when someone else runs out of patience.",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "LEFT",
+          "multilineStateKey": true,
           "width": 130,
           "height": 155,
           "x": 218,
@@ -294,6 +274,62 @@
           "height": 18,
           "x": 363,
           "y": 139,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_serving_my_guests",
+          "text": "Serving My Guests",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 69,
+          "y": 22,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_keeping_them_happy",
+          "text": "Keeping Them Happy",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 130,
+          "height": 11,
+          "x": 218,
+          "y": 22,
           "locked": false
         }
       }
