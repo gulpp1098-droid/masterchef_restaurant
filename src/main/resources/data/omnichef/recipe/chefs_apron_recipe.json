@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:white_wool"
+    },
+    "b": {
+      "item": "omnichef:chefs_diary"
+    }
+  },
+  "result": {
+    "id": "omnichef:chefs_set_chestplate",
+    "count": 1
+  }
+}

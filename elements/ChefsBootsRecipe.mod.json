@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.WOOL#15"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Blocks.WOOL#15",
+      "",
+      "Blocks.WOOL#15",
+      "Blocks.WOOL#15",
+      "CUSTOM:ChefsDiary",
+      "Blocks.WOOL#15"
+    ],
+    "recipeReturnStack": "CUSTOM:ChefsSet.boots",
+    "name": "chefs_boots_recipe",
+    "namespace": "mod"
+  }
+}
