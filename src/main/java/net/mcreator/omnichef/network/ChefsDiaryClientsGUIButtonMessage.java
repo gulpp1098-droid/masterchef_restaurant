@@ -54,14 +54,16 @@ public record ChefsDiaryClientsGUIButtonMessage(int buttonID, int x, int y, int 
 			if (buttonID == 1) {
 				net.mcreator.omnichef.procedures.ChefsDiaryFoodProcedure.execute(world, x, y, z, entity);
 			}
-			if (buttonID == 2) {
-				net.mcreator.omnichef.procedures.ChefsDiaryClientsProcedure.execute(world, x, y, z, entity);
-			}
 			if (buttonID == 3) {
 				net.mcreator.omnichef.procedures.ChefsDiaryApplienceProcedure.execute(world, x, y, z, entity);
 			}
 			if (buttonID == 4) {
 				net.mcreator.omnichef.procedures.ChefsDiaryStatsProcedure.execute(world, x, y, z, entity);
+			}
+		}
+		guiTools$advancedButtons : {
+			if (buttonID == 2) {
+				net.mcreator.omnichef.procedures.ChefsDiaryClientsProcedure.execute(world, x, y, z, entity);
 			}
 		}
 	}

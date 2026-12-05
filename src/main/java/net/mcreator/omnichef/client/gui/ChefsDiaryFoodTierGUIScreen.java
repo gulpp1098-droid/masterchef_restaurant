@@ -1118,15 +1118,27 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
 				guiTools$alphaBlit(guiGraphics, buttonTexture, red_bookmark.getX(), red_bookmark.getY(), 0, 0, 35, 26, 35, 26);
 			}
-			if (yellow_bookmark.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_yellow.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= yellow_bookmark.getX() && mouseY >= yellow_bookmark.getY() && mouseX < yellow_bookmark.getX() + 35 && mouseY < yellow_bookmark.getY() + 26;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, yellow_bookmark.getX(), yellow_bookmark.getY(), 0, 0, 35, 26, 35, 26);
+			guiTools$advancedImage0 : {
+				if (yellow_bookmark.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 47;
+					int guiTools$visibleHeight = 26;
+					yellow_bookmark.setX(this.leftPos + 140 + guiTools$xOffset);
+					yellow_bookmark.setY(this.topPos + -72 + guiTools$yOffset);
+					yellow_bookmark.setWidth(guiTools$visibleWidth);
+					yellow_bookmark.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_yellow.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= yellow_bookmark.getX() && mouseY >= yellow_bookmark.getY() && mouseX < yellow_bookmark.getX() + yellow_bookmark.getWidth() && mouseY < yellow_bookmark.getY() + yellow_bookmark.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + 140 + guiTools$xOffset, this.topPos + -72 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26, 7, 28, 8, 17);
+					}
+				}
 			}
 			if (green_bookmark.visible) {
 				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_green.png");
@@ -1174,7 +1186,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				int guiTools$visibleHeight = 18;
 				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/food_icon.png"));
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
-					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 149 + guiTools$xOffset, this.topPos + -68 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 18, 18);
+					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 159 + guiTools$xOffset, this.topPos + -68 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 18, 18);
 			}
 			if (true) {
 				int guiTools$xOffset = 0;
@@ -1239,7 +1251,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			guiTools$alphaBlit(guiGraphics, IMAGE_34, this.leftPos + 48, this.topPos + 30, 0, 0, 10, 10, 10, 10);
 			guiTools$alphaBlit(guiGraphics, IMAGE_35, this.leftPos + 89, this.topPos + 41, 0, 0, 10, 10, 10, 10);
 			guiTools$alphaBlit(guiGraphics, IMAGE_36, this.leftPos + 89, this.topPos + 30, 0, 0, 10, 10, 10, 10);
-			guiTools$advancedImage0 : {
+			guiTools$advancedImage1 : {
 				if (button_itemslot_icon1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1262,7 +1274,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage1 : {
+			guiTools$advancedImage2 : {
 				if (button_itemslot_icon2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1285,7 +1297,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage2 : {
+			guiTools$advancedImage3 : {
 				if (button_itemslot_icon3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1308,7 +1320,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage3 : {
+			guiTools$advancedImage4 : {
 				if (button_itemslot_icon4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1331,7 +1343,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage4 : {
+			guiTools$advancedImage5 : {
 				if (button_itemslot_icon5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1354,7 +1366,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage5 : {
+			guiTools$advancedImage6 : {
 				if (button_itemslot_icon6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1377,7 +1389,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage6 : {
+			guiTools$advancedImage7 : {
 				if (button_itemslot_icon7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1400,7 +1412,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage7 : {
+			guiTools$advancedImage8 : {
 				if (button_itemslot_icon8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1423,7 +1435,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage8 : {
+			guiTools$advancedImage9 : {
 				if (button_itemslot_icon9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1446,7 +1458,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage9 : {
+			guiTools$advancedImage10 : {
 				if (button_itemslot_icon10.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1469,7 +1481,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage10 : {
+			guiTools$advancedImage11 : {
 				if (button_itemslot_icon11.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1492,7 +1504,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage11 : {
+			guiTools$advancedImage12 : {
 				if (button_itemslot_icon12.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1515,7 +1527,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage12 : {
+			guiTools$advancedImage13 : {
 				if (button_itemslot_icon13.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1538,7 +1550,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage13 : {
+			guiTools$advancedImage14 : {
 				if (button_itemslot_icon14.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1561,7 +1573,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage14 : {
+			guiTools$advancedImage15 : {
 				if (button_itemslot_icon15.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1584,7 +1596,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage15 : {
+			guiTools$advancedImage16 : {
 				if (button_itemslot_icon16.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1607,7 +1619,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage16 : {
+			guiTools$advancedImage17 : {
 				if (button_itemslot_icon17.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1630,7 +1642,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage17 : {
+			guiTools$advancedImage18 : {
 				if (button_itemslot_icon18.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1653,7 +1665,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage18 : {
+			guiTools$advancedImage19 : {
 				if (button_bookmark_magenta_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1677,7 +1689,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage19 : {
+			guiTools$advancedImage20 : {
 				if (button_bookmark_orange_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1701,7 +1713,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage20 : {
+			guiTools$advancedImage21 : {
 				if (button_bookmark_blood_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1725,7 +1737,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage21 : {
+			guiTools$advancedImage22 : {
 				if (button_bookmark_white_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1749,7 +1761,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage22 : {
+			guiTools$advancedImage23 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 0.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1762,7 +1774,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage23 : {
+			guiTools$advancedImage24 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 1.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1775,7 +1787,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage24 : {
+			guiTools$advancedImage25 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 2.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1788,7 +1800,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage25 : {
+			guiTools$advancedImage26 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 3.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1801,7 +1813,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage26 : {
+			guiTools$advancedImage27 : {
 				if (image_bookmark_tier_0.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1836,7 +1848,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage27 : {
+			guiTools$advancedImage28 : {
 				if (image_bookmark_tier_1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1871,7 +1883,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage28 : {
+			guiTools$advancedImage29 : {
 				if (image_bookmark_tier_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1906,7 +1918,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage29 : {
+			guiTools$advancedImage30 : {
 				if (image_bookmark_tier_3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1941,7 +1953,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage30 : {
+			guiTools$advancedImage31 : {
 				if (image_bookmark_tier_4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1976,7 +1988,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage31 : {
+			guiTools$advancedImage32 : {
 				if (image_bookmark_tier_5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2011,7 +2023,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage32 : {
+			guiTools$advancedImage33 : {
 				if (image_bookmark_tier_6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2046,7 +2058,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage33 : {
+			guiTools$advancedImage34 : {
 				if (image_bookmark_tier_7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2081,7 +2093,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage34 : {
+			guiTools$advancedImage35 : {
 				if (image_bookmark_tier_8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2116,7 +2128,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage35 : {
+			guiTools$advancedImage36 : {
 				if (image_bookmark_tier_9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2151,7 +2163,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage36 : {
+			guiTools$advancedImage37 : {
 				if (button_bookmark_cyan_chefsdiaryswitchfoodgrou.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2175,7 +2187,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage37 : {
+			guiTools$advancedImage38 : {
 				if (button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2199,7 +2211,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage38 : {
+			guiTools$advancedImage39 : {
 				if (button_bookmark_purple_chefsdiaryswitchfoodgrou.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2223,7 +2235,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage39 : {
+			guiTools$advancedImage40 : {
 				if (button_bookmark_purple_chefsdiaryswitchfoodgrou_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2247,7 +2259,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage40 : {
+			guiTools$advancedImage41 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2260,7 +2272,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage41 : {
+			guiTools$advancedImage42 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2273,7 +2285,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage42 : {
+			guiTools$advancedImage43 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2286,7 +2298,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage43 : {
+			guiTools$advancedImage44 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2299,7 +2311,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage44 : {
+			guiTools$advancedImage45 : {
 				if (image_bookmark_tier_0_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2334,7 +2346,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage45 : {
+			guiTools$advancedImage46 : {
 				if (image_bookmark_tier_1_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2369,7 +2381,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage46 : {
+			guiTools$advancedImage47 : {
 				if (image_bookmark_tier_2_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2404,7 +2416,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage47 : {
+			guiTools$advancedImage48 : {
 				if (image_bookmark_tier_3_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2439,7 +2451,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage48 : {
+			guiTools$advancedImage49 : {
 				if (image_bookmark_tier_4_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2474,7 +2486,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage49 : {
+			guiTools$advancedImage50 : {
 				if (image_bookmark_tier_5_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2509,7 +2521,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage50 : {
+			guiTools$advancedImage51 : {
 				if (image_bookmark_tier_6_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2544,7 +2556,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage51 : {
+			guiTools$advancedImage52 : {
 				if (image_bookmark_tier_7_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2579,7 +2591,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage52 : {
+			guiTools$advancedImage53 : {
 				if (image_bookmark_tier_8_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2614,7 +2626,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage53 : {
+			guiTools$advancedImage54 : {
 				if (image_bookmark_tier_9_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2649,7 +2661,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage54 : {
+			guiTools$advancedImage55 : {
 				if (button_bookmark_magenta_chefsdiarychangefoodfilt.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2673,7 +2685,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage55 : {
+			guiTools$advancedImage56 : {
 				if (button_bookmark_orange_chefsdiarychangefoodfilt.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2697,7 +2709,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage56 : {
+			guiTools$advancedImage57 : {
 				if (button_bookmark_blood_chefsdiarychangefoodfilt.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2721,7 +2733,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage57 : {
+			guiTools$advancedImage58 : {
 				if (button_bookmark_white_chefsdiarychangefoodfilt.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2745,7 +2757,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage58 : {
+			guiTools$advancedImage59 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 0.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2758,7 +2770,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage59 : {
+			guiTools$advancedImage60 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 1.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2771,7 +2783,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage60 : {
+			guiTools$advancedImage61 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 2.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2784,7 +2796,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage61 : {
+			guiTools$advancedImage62 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 3.0)) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2917,21 +2929,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(red_bookmark);
-		yellow_bookmark = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 140, this.topPos + -72, 35, 26, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_yellow.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_yellow.png")), e -> {
-					int x = ChefsDiaryFoodTierGUIScreen.this.x;
-					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(3, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 3, x, y, z);
-					}
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
-			}
-		};
-		this.addRenderableWidget(yellow_bookmark);
 		green_bookmark = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 140, this.topPos + -43, 35, 26, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_green.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_green.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
@@ -2977,6 +2974,20 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(blue_bookmark);
+		yellow_bookmark = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 140, this.topPos + -72, 47, 26, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_yellow.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_yellow.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (true) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(3, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 3, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(yellow_bookmark);
 		button_itemslot_icon1 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -130, this.topPos + -81, 18, 18, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
@@ -3926,7 +3937,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 
 	private static final boolean guiTools$enhancedImageButton = true;
 	private net.minecraft.client.gui.components.ImageButton red_bookmark;
-	private net.minecraft.client.gui.components.ImageButton yellow_bookmark;
 	private net.minecraft.client.gui.components.ImageButton green_bookmark;
 	private net.minecraft.client.gui.components.ImageButton gray_bookmark;
 	private net.minecraft.client.gui.components.ImageButton blue_bookmark;
@@ -3970,6 +3980,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	}
 
 	private static final boolean guiTools$advancedButtons = true;
+	private net.minecraft.client.gui.components.ImageButton yellow_bookmark;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon1;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon2;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon3;

@@ -60,6 +60,8 @@ public record ChefsDiaryStatsGUIButtonMessage(int buttonID, int x, int y, int z)
 			if (buttonID == 3) {
 				net.mcreator.omnichef.procedures.ChefsDiaryApplienceProcedure.execute(world, x, y, z, entity);
 			}
+		}
+		guiTools$advancedButtons : {
 			if (buttonID == 4) {
 				net.mcreator.omnichef.procedures.ChefsDiaryStatsProcedure.execute(world, x, y, z, entity);
 			}

@@ -334,23 +334,32 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_blue.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 7,
+          "rightSlice": 28,
+          "topSlice": 8,
+          "bottomSlice": 17,
+          "clickParameters": [],
           "name": "blue_bookmark",
           "text": "",
           "isUndecorated": true,
           "onClick": "ChefsDiaryStats",
-          "width": 35,
+          "width": 47,
           "height": 26,
           "x": 354,
           "y": 135,
@@ -412,7 +421,7 @@
           "image": "stats_icon.png",
           "width": 18,
           "height": 18,
-          "x": 363,
+          "x": 373,
           "y": 139,
           "locked": false
         }

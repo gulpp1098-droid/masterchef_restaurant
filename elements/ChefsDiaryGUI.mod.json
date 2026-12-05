@@ -345,23 +345,32 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "bookmark_red.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": true,
           "fontScale": 100,
-          "togglePressedTexture": false,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 7,
+          "rightSlice": 28,
+          "topSlice": 8,
+          "bottomSlice": 17,
+          "clickParameters": [],
           "name": "red_bookmark",
           "text": "",
           "isUndecorated": true,
           "onClick": "ChefsDiaryGUIOpen",
-          "width": 35,
+          "width": 47,
           "height": 26,
           "x": 354,
           "y": 19,
@@ -471,7 +480,7 @@
           "image": "base_icon.png",
           "width": 18,
           "height": 18,
-          "x": 362,
+          "x": 373,
           "y": 23,
           "locked": false
         }
