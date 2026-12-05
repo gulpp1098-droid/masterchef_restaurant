@@ -55,6 +55,48 @@ public class OmnichefMod {
 	}
 
 	// Start of user code block mod methods
+	private static com.google.gson.JsonObject cachedFoodDatabase;
+	private static java.nio.file.Path cachedFoodDatabasePath;
+	private static java.nio.file.attribute.FileTime cachedFoodDatabaseModified;
+	private static long cachedFoodDatabaseSize = -1;
+
+	public static synchronized com.google.gson.JsonObject readFoodDatabaseCached(java.io.File file) {
+		java.nio.file.Path path = file.toPath().toAbsolutePath().normalize();
+		try {
+			var attributes = java.nio.file.Files.readAttributes(path, java.nio.file.attribute.BasicFileAttributes.class);
+			// Return the cached database when the file is unchanged.
+			if (cachedFoodDatabase != null && path.equals(cachedFoodDatabasePath) && attributes.lastModifiedTime().equals(cachedFoodDatabaseModified) && attributes.size() == cachedFoodDatabaseSize) {
+				return cachedFoodDatabase;
+			}
+			// Load and parse the database only when necessary.
+			try (var reader = java.nio.file.Files.newBufferedReader(path, java.nio.charset.StandardCharsets.UTF_8)) {
+				var database = com.google.gson.JsonParser.parseReader(reader).getAsJsonObject();
+				cachedFoodDatabase = database;
+				cachedFoodDatabasePath = path;
+				cachedFoodDatabaseModified = attributes.lastModifiedTime();
+				cachedFoodDatabaseSize = attributes.size();
+				LOGGER.info("FoodDatabase cache loaded: {}", path);
+				return cachedFoodDatabase;
+			}
+		} catch (java.io.IOException e) {
+			clearFoodDatabaseCache();
+			LOGGER.error("Failed to load FoodDatabase", e);
+			return new com.google.gson.JsonObject();
+		}
+	}
+
+	public static synchronized void clearFoodDatabaseCache() {
+		cachedFoodDatabase = null;
+		cachedFoodDatabasePath = null;
+		cachedFoodDatabaseModified = null;
+		cachedFoodDatabaseSize = -1;
+	}
+
+	@SubscribeEvent
+	public void onFoodDatabaseServerStopped(net.neoforged.neoforge.event.server.ServerStoppedEvent event) {
+		clearFoodDatabaseCache();
+	}
+
 	// End of user code block mod methods
 	private static boolean networkingRegistered = false;
 	private static final Map<CustomPacketPayload.Type<?>, NetworkMessage<?>> MESSAGES = new HashMap<>();
