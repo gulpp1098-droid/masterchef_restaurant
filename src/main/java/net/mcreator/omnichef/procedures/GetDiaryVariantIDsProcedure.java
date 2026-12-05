@@ -21,7 +21,7 @@ public class GetDiaryVariantIDsProcedure {
 				for (int _i1 = 0; _i1 < (int) variants.size(); _i1++) {
 					variantData = variants.get((int) index).getAsJsonObject();
 					result.add(variantData.get("id").getAsString());
-					index = index + 0;
+					index = index + 1;
 				}
 			}
 		}
