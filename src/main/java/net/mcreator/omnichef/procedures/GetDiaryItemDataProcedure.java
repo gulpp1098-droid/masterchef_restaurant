@@ -14,7 +14,7 @@ public class GetDiaryItemDataProcedure {
 		foodObject = GetFoodDataFromIDProcedure.execute(databaseObj, foodID);
 		if (foodObject.has("id")) {
 			if (!(foodObject.get("id").getAsString()).equals(foodID)) {
-				foodObject = foodObject;
+				foodObject = foodObject.deepCopy();
 				technical = databaseObj.get("technical").getAsJsonObject();
 				recipeNodes = technical.get("recipe_nodes").getAsJsonObject();
 				node = recipeNodes.get(foodID).getAsJsonObject();
@@ -29,7 +29,7 @@ public class GetDiaryItemDataProcedure {
 		if (recipeNodes.has(foodID)) {
 			node = recipeNodes.get(foodID).getAsJsonObject();
 			if ((node.get("kind").getAsString()).equals("INTERMEDIATE")) {
-				foodObject = node;
+				foodObject = node.deepCopy();
 				foodObject.addProperty("id", foodID);
 				foodObject.addProperty("role", "INTERMEDIATE");
 				foodObject.addProperty("can_serve", false);
