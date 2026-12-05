@@ -29,6 +29,10 @@ public class FillGuideItemDisplaysProcedure {
 			_menu.sendMenuStateUpdate(_player, 3, Integer.toString(106), _displayStack6, true);
 			ItemStack _displayStack7 = new ItemStack(OmnichefModItems.CHEFS_DIARY.get()).copy();
 			_menu.sendMenuStateUpdate(_player, 3, Integer.toString(107), _displayStack7, true);
+			ItemStack _displayStack8 = new ItemStack(OmnichefModItems.FLOUR.get()).copy();
+			_menu.sendMenuStateUpdate(_player, 3, Integer.toString(108), _displayStack8, true);
+			ItemStack _displayStack9 = new ItemStack(OmnichefModItems.BURGER_DELUXE.get()).copy();
+			_menu.sendMenuStateUpdate(_player, 3, Integer.toString(109), _displayStack9, true);
 		}
 	}
 }

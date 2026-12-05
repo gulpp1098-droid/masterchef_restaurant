@@ -1869,11 +1869,8 @@
       {
         "type": "item_display",
         "data": {
-          "name": "item_display_36",
-          "displayId": 0,
-          "placeholderItem": {
-            "value": "Items.WHEAT"
-          },
+          "name": "display_108",
+          "displayId": 108,
           "maskEnabled": false,
           "showTooltip": false,
           "showTooltipWhenMasked": false,
@@ -1893,11 +1890,8 @@
       {
         "type": "item_display",
         "data": {
-          "name": "item_display_37",
-          "displayId": 0,
-          "placeholderItem": {
-            "value": "Items.RABBIT_STEW"
-          },
+          "name": "display_109",
+          "displayId": 109,
           "maskEnabled": false,
           "showTooltip": false,
           "showTooltipWhenMasked": false,

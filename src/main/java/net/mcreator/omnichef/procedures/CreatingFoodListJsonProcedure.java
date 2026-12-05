@@ -126,6 +126,7 @@ public class CreatingFoodListJsonProcedure {
 					double chanceWeight = 0.5;
 					double stepsPerTier = 2.0;
 					final java.util.Map<String, String> overrides = new java.util.HashMap<>();
+					final java.util.Set<String> additionalAuxiliaryItems = new java.util.HashSet<>();
 					final java.util.Set<String> culinaryIds = new java.util.HashSet<>();
 					final java.util.List<net.minecraft.tags.TagKey<net.minecraft.world.item.Item>> ingredientTags = new java.util.ArrayList<>();
 					final java.util.List<net.minecraft.tags.TagKey<net.minecraft.world.item.Item>> preparedTags = new java.util.ArrayList<>();
@@ -170,6 +171,7 @@ public class CreatingFoodListJsonProcedure {
 						acquisition.add("tag_minimum_tiers", tagMinimums);
 						config.add("acquisition", acquisition);
 						config.add("role_overrides", new com.google.gson.JsonObject());
+						config.add("auxiliary_recipe_items", strings());
 						config.add("pantry_items", strings("herbsandharvest:cream_cheese", "farmersdelight:tomato_sauce", "merrymaking:cookie_dough", "merrymaking:gingerbread_dough", "aquaculture:fish_fillet_raw", "pamhc2foodcore:flouritem",
 								"pamhc2foodcore:doughitem", "pamhc2foodcore:butteritem", "pamhc2foodcore:mayonaiseitem", "pamhc2foodcore:vinegaritem", "pamhc2foodcore:creamitem", "pamhc2foodcore:cheeseitem"));
 						config.add("prepared_items", strings("farmersdelight:melon_popsicle", "farmersdelight:cake_slice", "pneumaticcraft:salmon_tempura", "pamhc2foodextended:honeyglazedhamitem", "pamhc2foodextended:meringuebrownieitem",
@@ -261,7 +263,7 @@ public class CreatingFoodListJsonProcedure {
 
 					void validate(com.google.gson.JsonObject config) {
 						for (String key : new String[]{"ingredient_tags", "prepared_tags", "culinary_tags", "culinary_items", "excluded_items", "zero_nutrition_allow_items", "pantry_items", "prepared_items", "compatibility_exclusions",
-								"harmless_effects"}) {
+								"harmless_effects", "auxiliary_recipe_items"}) {
 							for (String id : stringList(config, key))
 								net.minecraft.resources.ResourceLocation.parse(id);
 						}
@@ -341,6 +343,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						for (var entry : config.getAsJsonObject("role_overrides").entrySet())
 							overrides.put(entry.getKey(), entry.getValue().getAsString());
+						additionalAuxiliaryItems.addAll(stringList(config, "auxiliary_recipe_items"));
 						addTags(ingredientTags, config, "ingredient_tags");
 						addTags(preparedTags, config, "prepared_tags");
 						addTags(culinaryTags, config, "culinary_tags");
@@ -3980,6 +3983,8 @@ public class CreatingFoodListJsonProcedure {
 					final java.util.Map<com.google.gson.JsonObject, FoodScoreResolver.IndexedRecipe> displayRecipeByRow = new java.util.IdentityHashMap<>();
 					final java.util.Set<String> preparedSources = new java.util.HashSet<>();
 					final java.util.Set<String> referencedKitchenInputs = new java.util.TreeSet<>();
+					// KAN-292: collect only inputs of the original culinary roots, never their industrial supply chains.
+					final java.util.Set<String> directRecipeDiscoveries = new java.util.TreeSet<>();
 					final java.util.Map<String, String> reversibleStorage = new java.util.TreeMap<>();
 					final java.util.Set<String> recipeOnlyRawProfiles = java.util.Set.of("culturaldelights:cinnamon", "culturaldelights:mint", "minecraft:ink_sac", "minecraft:seagrass", "minecraft:sunflower", "minecraft:poppy",
 							"minecraft:warped_fungus", "minecraft:crimson_fungus", "minecraft:blaze_powder", "minecraft:nether_star", "minecraft:dragon_egg");
@@ -4014,7 +4019,7 @@ public class CreatingFoodListJsonProcedure {
 
 					boolean auxiliary(String id) {
 						String path = id.substring(id.indexOf(':') + 1);
-						return auxiliaryItems.contains(id) || classificationRules.servingContainer(id) || completeRecipeInputs.automaticContainers.contains(id)
+						return auxiliaryItems.contains(id) || classificationRules.additionalAuxiliaryItems.contains(id) || classificationRules.servingContainer(id) || completeRecipeInputs.automaticContainers.contains(id)
 								|| classificationRules.matchesTags(id,
 										java.util.List.of(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM, net.minecraft.resources.ResourceLocation.parse("c:water_bottles")),
 												net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM, net.minecraft.resources.ResourceLocation.parse("c:water_buckets"))))
@@ -4037,7 +4042,40 @@ public class CreatingFoodListJsonProcedure {
 					boolean technicalMaterial(String id) {
 						// An audited animal product used as food is not a technical material
 						// merely because another mod also tags it for industrial processing.
-						return !independentlyHarvestedAnimalProducts.contains(id) && classificationRules.externalMaterial(id);
+						return !directRecipeDiscoveries.contains(id) && !independentlyHarvestedAnimalProducts.contains(id) && classificationRules.externalMaterial(id);
+					}
+
+					boolean directDiscoveryCandidate(String id, int alternatives) {
+						if (!itemsById.containsKey(id) || policyBlocked.contains(id) || excludedFoods.contains(id) || classificationRules.excludedItems.contains(id) || classificationRules.isEdible(id) || classificationRules.technicalIntermediate(id)
+								|| auxiliary(id) || preparedSources.contains(id) || preparedName(id) && !pantryName(id))
+							return false;
+						if (classificationRules.overrides.containsKey(id))
+							return "INGREDIENT".equals(classificationRules.overrides.get(id));
+						if (plantingSeedName(id) && alternatives != 1)
+							return false;
+						return true;
+					}
+
+					boolean directSupplyBoundary(String id) {
+						// Existing culinary preparations retain their normal processing routes.
+						// Newly recognized materials are discovery leaves; acquisition remains audited.
+						return directRecipeDiscoveries.contains(id) && !pantryName(id) && !classificationRules.pantryItems.contains(id) && (classificationRules.externalMaterial(id) || !classificationRules.isCulinary(id));
+					}
+
+					boolean physicalMaterialCost(SplitTierPlanner.Node node) {
+						// Discoverability does not make eight ingots equivalent to eight nuggets.
+						return node != null && ("EXTERNAL".equals(node.kind) || directRecipeDiscoveries.contains(node.id) && classificationRules.externalMaterial(node.id)
+								&& !classificationRules.matchesTags(node.id, java.util.List.of(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM, net.minecraft.resources.ResourceLocation.parse("minecraft:leaves")))));
+					}
+
+					boolean portionConversion(String output, FoodScoreResolver.IndexedRecipe recipe) {
+						// A whole pie or cake is a production intermediate, not a discovery
+						// prerequisite merely because a single craft splits it into portions.
+						return recipe.slots.size() == 1 && recipe.outputCount > 1 && (classificationRules.preparedPortions.contains(output) || path(output).endsWith("_slice") || path(output).endsWith("_slices"));
+					}
+
+					boolean culinaryStorageBase(String id) {
+						return classificationRules.isEdible(id) || vanillaIngredients.contains(id) || classificationRules.pantryItems.contains(id) || pantryName(id) || rawTagged(id);
 					}
 
 					String inputKind(String id) {
@@ -4092,6 +4130,8 @@ public class CreatingFoodListJsonProcedure {
 						// Discovery roles take precedence over the recovery of missing processing nodes.
 						if (classificationRules.overrides.containsKey(id))
 							return "INGREDIENT".equals(classificationRules.overrides.get(id));
+						if (directRecipeDiscoveries.contains(id))
+							return true;
 						if (reversibleStorage.containsKey(id))
 							return false;
 						if (inferredRecipeOnlyPantryPreparation(id) || verifiedRawKitchenInput(id) || botanicalKitchenInput(id) || referencedKitchenInputs.contains(id) && (recipeOnlyRawProfiles.contains(id) || culinarySeeds.contains(id)))
@@ -4108,6 +4148,20 @@ public class CreatingFoodListJsonProcedure {
 							if ("FOOD".equals(entry.getValue().get("role").getAsString()) || pantryName(entry.getKey()) || classificationRules.inferredPantryPreparation(entry.getKey()))
 								pending.addLast(entry.getKey());
 						pending.addAll(preparedSources);
+						// Snapshot culinary roots before traversing upstream recipes.
+						for (String root : pending) {
+							if (policyBlocked.contains(root) || auxiliary(root))
+								continue;
+							for (var recipe : allowedRecipes(root)) {
+								if (portionConversion(root, recipe) || scoreResolver.repackagingRecipe(recipe, root) || !scoreResolver.culinaryRecipe(recipe, root))
+									continue;
+								for (var slot : recipe.slots)
+									for (String input : slot) {
+										if (!root.equals(input) && directDiscoveryCandidate(input, slot.size()))
+											directRecipeDiscoveries.add(input);
+									}
+							}
+						}
 						java.util.Set<String> visited = new java.util.HashSet<>();
 						while (!pending.isEmpty()) {
 							String id = pending.removeFirst();
@@ -4125,8 +4179,8 @@ public class CreatingFoodListJsonProcedure {
 										culinarySeeds.add(slot.get(0));
 									for (String input : slot) {
 										referencedKitchenInputs.add(input);
-										if (!catalog.containsKey(input) && (itemsById.containsKey(input) || completeRecipeInputs.fluidNode(input)) && !auxiliary(input) && !technicalMaterial(input) && !classificationRules.isEdible(input)
-												&& (!rawTagged(input) || pantryName(input)) && !plantingSeedName(input))
+										if (!catalog.containsKey(input) && (itemsById.containsKey(input) || completeRecipeInputs.fluidNode(input)) && !auxiliary(input) && !technicalMaterial(input) && !directSupplyBoundary(input)
+												&& !classificationRules.isEdible(input) && (!rawTagged(input) || pantryName(input)) && !plantingSeedName(input))
 											pending.addLast(input);
 									}
 								}
@@ -4149,10 +4203,15 @@ public class CreatingFoodListJsonProcedure {
 								}
 								if (!single || base == null || output.equals(base) || !(ingredientDiscoveryProfile(base) || catalog.containsKey(base) && "INGREDIENT".equals(catalog.get(base).get("role").getAsString())))
 									continue;
+								// Preserve genuine culinary uses of materials such as gold ingots;
+								// only collapse a direct-use packed item into an established culinary base.
+								if (directRecipeDiscoveries.contains(output) && !culinaryStorageBase(base))
+									continue;
 								for (var unpacking : allowedRecipes(base)) {
 									if (!"minecraft:crafting".equals(unpacking.method) || unpacking.outputCount != packing.slots.size() || unpacking.slots.size() != 1 || !unpacking.slots.get(0).equals(java.util.List.of(output)))
 										continue;
 									reversibleStorage.put(output, base);
+									directRecipeDiscoveries.remove(output);
 									recoveredIntermediateInputs.add(output);
 									evidenceRoutes.put(output, allowedRecipes(output));
 								}
@@ -4894,7 +4953,7 @@ public class CreatingFoodListJsonProcedure {
 					boolean culinaryIngredient(String id) {
 						if (classificationRules.technicalIntermediate(id) || auxiliary(id) || technicalMaterial(id) || excludedFoods.contains(id) || classificationRules.excludedItems.contains(id))
 							return false;
-						if (verifiedRawKitchenInput(id))
+						if (directRecipeDiscoveries.contains(id) || verifiedRawKitchenInput(id))
 							return true;
 						if ("FOOD".equals(classificationRules.hint(id)) && !pantryName(id) && !rawTagged(id))
 							return false;
@@ -4905,8 +4964,8 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					boolean culinaryInput(String id) {
-						return !auxiliary(id) && !technicalMaterial(id) && (catalog.containsKey(id) || verifiedRawKitchenInput(id) || vanillaIngredients.contains(id) || botanicalKitchenInput(id) || classificationRules.isCulinary(id)
-								|| classificationRules.pantryItems.contains(id) || pantryName(id) || preparedSources.contains(id) || preparedName(id) || rawTagged(id) || recoveredIntermediateInputs.contains(id));
+						return !auxiliary(id) && !technicalMaterial(id) && (directRecipeDiscoveries.contains(id) || catalog.containsKey(id) || verifiedRawKitchenInput(id) || vanillaIngredients.contains(id) || botanicalKitchenInput(id)
+								|| classificationRules.isCulinary(id) || classificationRules.pantryItems.contains(id) || pantryName(id) || preparedSources.contains(id) || preparedName(id) || rawTagged(id) || recoveredIntermediateInputs.contains(id));
 					}
 
 					com.google.gson.JsonObject ingredient(String id) {
@@ -4914,7 +4973,9 @@ public class CreatingFoodListJsonProcedure {
 						entry.addProperty("id", id);
 						entry.addProperty("role", "INGREDIENT");
 						entry.addProperty("role_reason", "non_edible_culinary_ingredient");
-						if (inferredRecipeOnlyPantryPreparation(id))
+						if (directRecipeDiscoveries.contains(id))
+							entry.addProperty("role_reason", "direct_culinary_recipe_input");
+						else if (inferredRecipeOnlyPantryPreparation(id))
 							entry.addProperty("role_reason", "recovered_recipe_only_pantry_preparation");
 						entry.addProperty("edible", false);
 						entry.addProperty("can_serve", false);
@@ -5020,7 +5081,7 @@ public class CreatingFoodListJsonProcedure {
 							return java.util.Collections.emptyList();
 						if (completeRecipeInputs.fluidNode(id))
 							return allowedRecipes(id);
-						if (auxiliary(id) || technicalMaterial(id))
+						if (auxiliary(id) || technicalMaterial(id) || directSupplyBoundary(id))
 							return java.util.Collections.emptyList();
 						boolean dish = catalog.containsKey(id) && "FOOD".equals(catalog.get(id).get("role").getAsString());
 						if (classificationRules.technicalIntermediate(id) || dish || recoveredIntermediateInputs.contains(id) || preparedSources.contains(id) || preparedName(id) || classificationRules.preparedPortions.contains(id)
@@ -5190,7 +5251,7 @@ public class CreatingFoodListJsonProcedure {
 							if (!Double.isFinite(source))
 								source = node.minimum * classificationRules.stepsPerTier;
 							double cost = "AUXILIARY".equals(node.kind) ? 0.0 : 1.0 + Math.min(12, Math.max(0, source));
-							if ("EXTERNAL".equals(node.kind)) {
+							if (physicalMaterialCost(node)) {
 								double legacy = scoreResolver.resolve(node.id);
 								if (Double.isFinite(legacy))
 									cost += Math.min(12, Math.log1p(Math.max(0, legacy)));
@@ -5270,7 +5331,7 @@ public class CreatingFoodListJsonProcedure {
 					void normalizeExternalUnitCosts() {
 						externalUnitCosts.clear();
 						for (var node : planner.nodes.values())
-							if ("EXTERNAL".equals(node.kind))
+							if (physicalMaterialCost(node))
 								externalUnitCosts.put(node.id, kitchenCosts.getOrDefault(node.id, 1.0));
 						// Only mathematically reversible, exact single-material conversions are
 						// equivalent units. No generic metal or item-name assumption.
@@ -5326,7 +5387,7 @@ public class CreatingFoodListJsonProcedure {
 							unlockDifficulty.put(node.id,
 									"AUXILIARY".equals(node.kind)
 											? 0.0
-											: "EXTERNAL".equals(node.kind) ? externalUnitCosts.getOrDefault(node.id, kitchenCosts.getOrDefault(node.id, 1.0 + Math.min(12.0, Math.max(0.0, source)))) : 1.0 + Math.min(12.0, Math.max(0.0, source)));
+											: physicalMaterialCost(node) ? externalUnitCosts.getOrDefault(node.id, kitchenCosts.getOrDefault(node.id, 1.0 + Math.min(12.0, Math.max(0.0, source)))) : 1.0 + Math.min(12.0, Math.max(0.0, source)));
 							unlockDepth.put(node.id, 0);
 						}
 						for (int pass = 0; pass <= planner.nodes.size(); pass++) {
@@ -5372,9 +5433,9 @@ public class CreatingFoodListJsonProcedure {
 											possible = false;
 											break;
 										}
-										// External materials have no discovery card: preserve their physical acquisition cost and quantity.
+										// Preserve physical acquisition cost and quantity even after a material becomes discoverable.
 										var inputNode = planner.nodes.get(selected);
-										if (inputNode != null && "EXTERNAL".equals(inputNode.kind))
+										if (physicalMaterialCost(inputNode))
 											total += unlockDifficulty.get(selected);
 										else if (counted.add(selected))
 											total += unlockDifficulty.get(selected);
@@ -5925,6 +5986,7 @@ public class CreatingFoodListJsonProcedure {
 						for (String id : new java.util.ArrayList<>(unsafeIngredients))
 							if (portionIntermediate(id))
 								unsafeIngredients.remove(id);
+						additions.removeAll(unsafeIngredients);
 						int ingredientCount = additions.size() + unsafeIngredients.size(), foodCount = 0;
 						for (var entry : catalog.values())
 							if ("INGREDIENT".equals(entry.get("role").getAsString()))
@@ -5939,7 +6001,7 @@ public class CreatingFoodListJsonProcedure {
 						for (String id : unsafeIngredients) {
 							var entry = ingredient(id);
 							entry.addProperty("edible", classificationRules.isEdible(id));
-							entry.addProperty("role_reason", "culinary_input_not_safe_to_serve");
+							entry.addProperty("role_reason", directRecipeDiscoveries.contains(id) && !classificationRules.isEdible(id) ? "direct_culinary_recipe_input" : "culinary_input_not_safe_to_serve");
 							catalog.put(id, entry);
 						}
 						// A planting seed is a culinary discovery only when an actual kitchen recipe explicitly names it.
@@ -6407,11 +6469,11 @@ public class CreatingFoodListJsonProcedure {
 						result.addProperty("schema_version", 7);
 						result.addProperty("catalog_integration_version", 1);
 						result.addProperty("split_generator_version", 38);
-						result.addProperty("split_generator_revision", 6);
+						result.addProperty("split_generator_revision", 8);
 						result.addProperty("mode", "split_catalog");
 						result.addProperty("generated_at_epoch_ms", System.currentTimeMillis());
 						result.addProperty("source_commit", "414d8821558f7de0c22ef0763f16944c5657c59a");
-						result.addProperty("generator_patch", "v38.6");
+						result.addProperty("generator_patch", "v38.8");
 						result.addProperty("recipe_display_schema_version", 1);
 						result.addProperty("tier_count", splitTierCount);
 						result.addProperty("ingredient_tier_count", ingredientTierCount);
@@ -6518,8 +6580,13 @@ public class CreatingFoodListJsonProcedure {
 								"Food without a supported recipe requires an estimated source with explicit system and representable requirements. Assumed base, unrecognized, disabled and unsupported source routes never create free preparation paths.");
 						diagnostics.addProperty("source_floor_policy",
 								"Culinary processing propagates the easiest complete route's source minimum through every mandatory slot; alternatives do not all need to be late. Ad Astra cheese, cheese block and Moon cheese ore share an explicit late source profile. Original acquisition estimates remain separately exported.");
+						var directRecipeDiscoveryAudit = new com.google.gson.JsonArray();
+						for (String id : directRecipeDiscoveries)
+							if (catalog.containsKey(id) || aliases.containsKey(id))
+								directRecipeDiscoveryAudit.add(id);
+						diagnostics.add("direct_recipe_discoveries", directRecipeDiscoveryAudit);
 						diagnostics.addProperty("graph_boundary_policy",
-								"Explicit ingredient overrides, vanilla ingredient profiles, pantry profiles and ingredient tags retain discovery priority. Other supported non-edible processing routes used by culinary recipes are expanded from known culinary anchors, retaining every mandatory slot. Unknown inputs are BLOCKED. Verified non-culinary remainders from eating or crafting with culinary items are empty serving supplies. Recognized technical materials stop expansion before their crafting/recycling recipes. Referenced flower-tagged kitchen inputs retain ingredient discoveries; raw_materials/dyes never establishes an external material by itself. Other raw materials require no competing culinary declaration. Nutritional foods and explicit culinary profiles retain discovery priority over generic material tags. Only no-nutrition technical exclusions may become EXTERNAL; explicit exclusions remain blocked. Unknown removed discoveries never become free EXTERNAL inputs.");
+								"KAN-292: actual direct non-edible culinary inputs may become discoverable despite material tags; auxiliary recipe items remain excluded and upstream supply chains are not promoted. Explicit ingredient overrides, vanilla ingredient profiles, pantry profiles and ingredient tags retain discovery priority. Other supported non-edible processing routes used by culinary recipes are expanded from known culinary anchors, retaining every mandatory slot. Unknown inputs are BLOCKED. Verified non-culinary remainders from eating or crafting with culinary items are empty serving supplies. Recognized technical materials stop expansion before their crafting/recycling recipes. Referenced flower-tagged kitchen inputs retain ingredient discoveries; raw_materials/dyes never establishes an external material by itself. Other raw materials require no competing culinary declaration. Nutritional foods and explicit culinary profiles retain discovery priority over generic material tags. Only no-nutrition technical exclusions may become EXTERNAL; explicit exclusions remain blocked. Unknown removed discoveries never become free EXTERNAL inputs.");
 						diagnostics.addProperty("ranking_policy", strictPolicy
 								? "Verified first and recurring access, category floors, estimated loot rarity and habitat coverage, then preparation difficulty and depth. Starter priority requires eligibility. Food counts distinct culinary discoveries but every external material unit, with reciprocal crafting unit normalization and bounded positive effect bonus. Production cost per portion remains separate."
 								: "Baseline source effort and yield-independent preparation difficulty/depth; production cost per portion remains separate.");
@@ -6550,7 +6617,7 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					String summary(com.google.gson.JsonObject database) {
-						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.6\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
+						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.8\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
 						text.append("Ingredient discovery audit: ").append(database.getAsJsonObject("technical").getAsJsonObject("diagnostics").get("ingredient_discovery_audit")).append('\n');
 						text.append("Ingredients: ").append(database.get("ingredient_count")).append(" / tiery: ").append(database.get("ingredient_tier_count")).append('\n');
 						text.append("Food: ").append(database.get("food_count")).append(" / tiery: ").append(database.get("food_tier_count")).append("\n\n");
@@ -11844,7 +11911,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						var lines = new com.google.gson.JsonArray();
 						lines.add("");
-						lines.add("ODNAWIALNOSC ZRODEL v38.6 — filtrowanie zrodel przed koncowym tierowaniem");
+						lines.add("ODNAWIALNOSC ZRODEL v38.8 — filtrowanie zrodel przed koncowym tierowaniem");
 						lines.add("Status analizy: " + result.get("status").getAsString() + "; przebiegi: " + passes + "; wezlow z trasami: " + routedNodes.size());
 						lines.add("Trasy receptur z kompletnymi wejsciami: zbudowane=" + adapterCounts.getOrDefault("recipe_routes_built", 0) + ", niekompletne=" + adapterCounts.getOrDefault("recipe_routes_incomplete", 0)
 								+ ", trasy grafu zastapione=" + adapterCounts.getOrDefault("graph_recipe_routes_replaced", 0) + ", trasy grafu zachowane=" + adapterCounts.getOrDefault("graph_routes_kept", 0));

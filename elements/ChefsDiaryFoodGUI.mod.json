@@ -321,11 +321,8 @@
       {
         "type": "item_display",
         "data": {
-          "name": "display_flour_0",
-          "displayId": 0,
-          "placeholderItem": {
-            "value": "CUSTOM:Flour"
-          },
+          "name": "display_108",
+          "displayId": 108,
           "maskEnabled": false,
           "showTooltip": false,
           "showTooltipWhenMasked": false,
@@ -345,11 +342,8 @@
       {
         "type": "item_display",
         "data": {
-          "name": "display_burgerdeluxe_0",
-          "displayId": 0,
-          "placeholderItem": {
-            "value": "CUSTOM:Burgerdeluxe"
-          },
+          "name": "display_109",
+          "displayId": 109,
           "maskEnabled": false,
           "showTooltip": false,
           "showTooltipWhenMasked": false,
@@ -423,6 +417,7 @@
         }
       }
     ],
+    "onOpen": "FillGuideItemDisplays",
     "gridSettings": {
       "sx": 18,
       "sy": 18,

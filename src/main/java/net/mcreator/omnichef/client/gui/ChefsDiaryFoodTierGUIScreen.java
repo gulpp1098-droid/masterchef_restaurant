@@ -3,7 +3,6 @@ package net.mcreator.omnichef.client.gui;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 import net.minecraft.world.level.Level;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.resources.ResourceLocation;
@@ -1290,7 +1289,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			guiTools$itemDisplay36 : {
 				if (!(true))
 					break guiTools$itemDisplay36;
-				net.minecraft.world.item.ItemStack guiTools$displayStack36 = menu.getMenuState(3, "0", new net.minecraft.world.item.ItemStack(Items.WHEAT, 1));
+				net.minecraft.world.item.ItemStack guiTools$displayStack36 = menu.getMenuState(3, "108", net.minecraft.world.item.ItemStack.EMPTY);
 				if (guiTools$displayStack36 == null || guiTools$displayStack36.isEmpty())
 					break guiTools$itemDisplay36;
 				boolean guiTools$displayMasked36 = false;
@@ -1306,7 +1305,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			guiTools$itemDisplay37 : {
 				if (!(true))
 					break guiTools$itemDisplay37;
-				net.minecraft.world.item.ItemStack guiTools$displayStack37 = menu.getMenuState(3, "0", new net.minecraft.world.item.ItemStack(Items.RABBIT_STEW, 1));
+				net.minecraft.world.item.ItemStack guiTools$displayStack37 = menu.getMenuState(3, "109", net.minecraft.world.item.ItemStack.EMPTY);
 				if (guiTools$displayStack37 == null || guiTools$displayStack37.isEmpty())
 					break guiTools$itemDisplay37;
 				boolean guiTools$displayMasked37 = false;
