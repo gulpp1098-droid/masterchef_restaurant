@@ -35,6 +35,7 @@ public class ChefsDiaryOpenRelatedItemProcedure {
 						OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
 						_vars.DiarySelectedItem = selectedID;
 						_vars.DiaryRecipeIndex = 0;
+						_vars.DiaryDependentFilter = 0;
 						_vars.DiaryDependentPage = 0;
 						_vars.markSyncDirty();
 					}
