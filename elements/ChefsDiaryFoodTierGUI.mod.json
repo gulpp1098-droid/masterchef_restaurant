@@ -2789,7 +2789,7 @@
           "text": "0",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -2831,7 +2831,7 @@
           "text": "1",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -2873,7 +2873,7 @@
           "text": "2",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -2915,7 +2915,7 @@
           "text": "3",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -2957,7 +2957,7 @@
           "text": "4",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -2999,7 +2999,7 @@
           "text": "5",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -3041,7 +3041,7 @@
           "text": "6",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -3083,7 +3083,7 @@
           "text": "7",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -3125,7 +3125,7 @@
           "text": "8",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -3167,7 +3167,7 @@
           "text": "9",
           "isUndecorated": true,
           "onClick": "ChefsDiarySelectTier",
-          "displayCondition": "ShowDiaryTier",
+          "displayCondition": "ShowUnselectedDiaryTier",
           "width": 13,
           "height": 11,
           "x": 47,
@@ -3617,6 +3617,426 @@
           "height": 16,
           "x": 36,
           "y": 53,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 2,
+          "rightSlice": 10,
+          "topSlice": 1,
+          "bottomSlice": 10,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "0.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_0_2",
+          "text": "0",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 80,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_1_2",
+          "text": "1",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 91,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_2_2",
+          "text": "2",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 102,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_3_2",
+          "text": "3",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 113,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "4.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_4_2",
+          "text": "4",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 124,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "5.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_5_2",
+          "text": "5",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "6.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_6_2",
+          "text": "6",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 146,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "7.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_7_2",
+          "text": "7",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 157,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "8.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_8_2",
+          "text": "8",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 168,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_tier.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 11,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 3,
+          "bottomSlice": 7,
+          "clickParameters": [
+            {
+              "name": "tierID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "9.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_bookmark_tier_9_2",
+          "text": "9",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySelectTier",
+          "displayCondition": "ShowSelectedDiaryTier",
+          "width": 19,
+          "height": 11,
+          "x": 41,
+          "y": 179,
           "locked": false
         }
       }

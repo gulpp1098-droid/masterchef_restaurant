@@ -2282,6 +2282,356 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
+			guiTools$advancedImage40 : {
+				if (image_bookmark_tier_0_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_0_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_0_2.setY(this.topPos + -40 + guiTools$yOffset);
+					image_bookmark_tier_0_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_0_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_0_2.getX() && mouseY >= image_bookmark_tier_0_2.getY() && mouseX < image_bookmark_tier_0_2.getX() + image_bookmark_tier_0_2.getWidth()
+							&& mouseY < image_bookmark_tier_0_2.getY() + image_bookmark_tier_0_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + -40 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 2, 10, 1, 10);
+					}
+					String guiTools$buttonText = "0";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -40 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage41 : {
+				if (image_bookmark_tier_1_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_1_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_1_2.setY(this.topPos + -29 + guiTools$yOffset);
+					image_bookmark_tier_1_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_1_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_1_2.getX() && mouseY >= image_bookmark_tier_1_2.getY() && mouseX < image_bookmark_tier_1_2.getX() + image_bookmark_tier_1_2.getWidth()
+							&& mouseY < image_bookmark_tier_1_2.getY() + image_bookmark_tier_1_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + -29 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "1";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -29 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage42 : {
+				if (image_bookmark_tier_2_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_2_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_2_2.setY(this.topPos + -18 + guiTools$yOffset);
+					image_bookmark_tier_2_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_2_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_2_2.getX() && mouseY >= image_bookmark_tier_2_2.getY() && mouseX < image_bookmark_tier_2_2.getX() + image_bookmark_tier_2_2.getWidth()
+							&& mouseY < image_bookmark_tier_2_2.getY() + image_bookmark_tier_2_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + -18 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "2";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -18 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage43 : {
+				if (image_bookmark_tier_3_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_3_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_3_2.setY(this.topPos + -7 + guiTools$yOffset);
+					image_bookmark_tier_3_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_3_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_3_2.getX() && mouseY >= image_bookmark_tier_3_2.getY() && mouseX < image_bookmark_tier_3_2.getX() + image_bookmark_tier_3_2.getWidth()
+							&& mouseY < image_bookmark_tier_3_2.getY() + image_bookmark_tier_3_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + -7 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "3";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + -7 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage44 : {
+				if (image_bookmark_tier_4_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_4_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_4_2.setY(this.topPos + 4 + guiTools$yOffset);
+					image_bookmark_tier_4_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_4_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_4_2.getX() && mouseY >= image_bookmark_tier_4_2.getY() && mouseX < image_bookmark_tier_4_2.getX() + image_bookmark_tier_4_2.getWidth()
+							&& mouseY < image_bookmark_tier_4_2.getY() + image_bookmark_tier_4_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + 4 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "4";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 4 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage45 : {
+				if (image_bookmark_tier_5_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_5_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_5_2.setY(this.topPos + 15 + guiTools$yOffset);
+					image_bookmark_tier_5_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_5_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_5_2.getX() && mouseY >= image_bookmark_tier_5_2.getY() && mouseX < image_bookmark_tier_5_2.getX() + image_bookmark_tier_5_2.getWidth()
+							&& mouseY < image_bookmark_tier_5_2.getY() + image_bookmark_tier_5_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + 15 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "5";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 15 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage46 : {
+				if (image_bookmark_tier_6_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_6_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_6_2.setY(this.topPos + 26 + guiTools$yOffset);
+					image_bookmark_tier_6_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_6_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_6_2.getX() && mouseY >= image_bookmark_tier_6_2.getY() && mouseX < image_bookmark_tier_6_2.getX() + image_bookmark_tier_6_2.getWidth()
+							&& mouseY < image_bookmark_tier_6_2.getY() + image_bookmark_tier_6_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + 26 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "6";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 26 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage47 : {
+				if (image_bookmark_tier_7_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_7_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_7_2.setY(this.topPos + 37 + guiTools$yOffset);
+					image_bookmark_tier_7_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_7_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_7_2.getX() && mouseY >= image_bookmark_tier_7_2.getY() && mouseX < image_bookmark_tier_7_2.getX() + image_bookmark_tier_7_2.getWidth()
+							&& mouseY < image_bookmark_tier_7_2.getY() + image_bookmark_tier_7_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + 37 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "7";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 37 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage48 : {
+				if (image_bookmark_tier_8_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_8_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_8_2.setY(this.topPos + 48 + guiTools$yOffset);
+					image_bookmark_tier_8_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_8_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_8_2.getX() && mouseY >= image_bookmark_tier_8_2.getY() && mouseX < image_bookmark_tier_8_2.getX() + image_bookmark_tier_8_2.getWidth()
+							&& mouseY < image_bookmark_tier_8_2.getY() + image_bookmark_tier_8_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + 48 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "8";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 48 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
+			guiTools$advancedImage49 : {
+				if (image_bookmark_tier_9_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 19;
+					int guiTools$visibleHeight = 11;
+					image_bookmark_tier_9_2.setX(this.leftPos + -173 + guiTools$xOffset);
+					image_bookmark_tier_9_2.setY(this.topPos + 59 + guiTools$yOffset);
+					image_bookmark_tier_9_2.setWidth(guiTools$visibleWidth);
+					image_bookmark_tier_9_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= image_bookmark_tier_9_2.getX() && mouseY >= image_bookmark_tier_9_2.getY() && mouseX < image_bookmark_tier_9_2.getX() + image_bookmark_tier_9_2.getWidth()
+							&& mouseY < image_bookmark_tier_9_2.getY() + image_bookmark_tier_9_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -173 + guiTools$xOffset, this.topPos + 59 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 13, 11, 4, 8, 3, 7);
+					}
+					String guiTools$buttonText = "9";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -173 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 59 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
 		}
 		RenderSystem.disableBlend();
 		guiTools$advancedNineSlice(guiGraphics, net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/button_icon.png"), this.leftPos + -164, this.topPos + 95, 120, 20, 165, 31, 2, 163, 2, 29);
@@ -2774,7 +3124,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 0.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 0.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(29, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 29, x, y, z);
 					}
@@ -2788,7 +3138,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 1.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 1.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(30, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 30, x, y, z);
 					}
@@ -2802,7 +3152,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 2.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 2.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(31, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 31, x, y, z);
 					}
@@ -2816,7 +3166,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 3.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 3.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(32, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 32, x, y, z);
 					}
@@ -2830,7 +3180,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 4.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 4.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(33, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 33, x, y, z);
 					}
@@ -2844,7 +3194,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 5.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 5.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(34, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 34, x, y, z);
 					}
@@ -2858,7 +3208,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 6.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 6.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(35, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 35, x, y, z);
 					}
@@ -2872,7 +3222,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 7.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 7.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(36, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 36, x, y, z);
 					}
@@ -2886,7 +3236,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 8.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 8.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(37, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 37, x, y, z);
 					}
@@ -2900,7 +3250,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 9.0)) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 9.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(38, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 38, x, y, z);
 					}
@@ -2966,6 +3316,146 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(button_bookmark_purple_chefsdiaryswitchfoodgrou_2);
+		image_bookmark_tier_0_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + -40, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 0.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(43, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 43, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_0_2);
+		image_bookmark_tier_1_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + -29, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 1.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(44, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 44, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_1_2);
+		image_bookmark_tier_2_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + -18, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 2.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(45, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 45, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_2_2);
+		image_bookmark_tier_3_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + -7, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 3.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(46, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 46, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_3_2);
+		image_bookmark_tier_4_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + 4, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 4.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(47, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 47, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_4_2);
+		image_bookmark_tier_5_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + 15, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 5.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(48, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 48, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_5_2);
+		image_bookmark_tier_6_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + 26, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 6.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(49, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 49, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_6_2);
+		image_bookmark_tier_7_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + 37, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 7.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(50, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 50, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_7_2);
+		image_bookmark_tier_8_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + 48, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 8.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(51, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 51, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_8_2);
+		image_bookmark_tier_9_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -173, this.topPos + 59, 19, 11, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 9.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(52, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 52, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_9_2);
 		guiTools$input0 = new net.minecraft.client.gui.components.EditBox(this.font, this.leftPos + -164, this.topPos + 95, 120, 20, net.minecraft.network.chat.Component.literal("input_search")) {
 			@Override
 			public int getInnerWidth() {
@@ -3295,24 +3785,44 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton button_bookmark_cyan_chefsdiaryswitchfoodgrou_2;
 	private net.minecraft.client.gui.components.ImageButton button_bookmark_purple_chefsdiaryswitchfoodgrou;
 	private net.minecraft.client.gui.components.ImageButton button_bookmark_purple_chefsdiaryswitchfoodgrou_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_0_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_1_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_2_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_3_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_4_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_5_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_6_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_7_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_8_2;
+	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_9_2;
 
 	@Override
 	protected void containerTick() {
 		super.containerTick();
-		this.image_bookmark_tier_0.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 0.0);
-		this.image_bookmark_tier_1.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 1.0);
-		this.image_bookmark_tier_2.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 2.0);
-		this.image_bookmark_tier_3.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 3.0);
-		this.image_bookmark_tier_4.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 4.0);
-		this.image_bookmark_tier_5.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 5.0);
-		this.image_bookmark_tier_6.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 6.0);
-		this.image_bookmark_tier_7.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 7.0);
-		this.image_bookmark_tier_8.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 8.0);
-		this.image_bookmark_tier_9.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 9.0);
+		this.image_bookmark_tier_0.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 0.0);
+		this.image_bookmark_tier_1.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 1.0);
+		this.image_bookmark_tier_2.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 2.0);
+		this.image_bookmark_tier_3.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 3.0);
+		this.image_bookmark_tier_4.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 4.0);
+		this.image_bookmark_tier_5.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 5.0);
+		this.image_bookmark_tier_6.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 6.0);
+		this.image_bookmark_tier_7.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 7.0);
+		this.image_bookmark_tier_8.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 8.0);
+		this.image_bookmark_tier_9.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 9.0);
 		this.button_bookmark_cyan_chefsdiaryswitchfoodgrou.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "ingredients");
 		this.button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "ingredients");
 		this.button_bookmark_purple_chefsdiaryswitchfoodgrou.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "foods");
 		this.button_bookmark_purple_chefsdiaryswitchfoodgrou_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "foods");
+		this.image_bookmark_tier_0_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 0.0);
+		this.image_bookmark_tier_1_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 1.0);
+		this.image_bookmark_tier_2_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 2.0);
+		this.image_bookmark_tier_3_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 3.0);
+		this.image_bookmark_tier_4_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 4.0);
+		this.image_bookmark_tier_5_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 5.0);
+		this.image_bookmark_tier_6_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 6.0);
+		this.image_bookmark_tier_7_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 7.0);
+		this.image_bookmark_tier_8_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 8.0);
+		this.image_bookmark_tier_9_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 9.0);
 	}
 
 	private static net.minecraft.resources.ResourceLocation guiTools$advancedTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
