@@ -125,6 +125,7 @@ public class OmnichefModVariables {
 			clone.DiarySelectedItem = original.DiarySelectedItem;
 			clone.DiaryRecipeIndex = original.DiaryRecipeIndex;
 			clone.DiaryDependentPage = original.DiaryDependentPage;
+			clone.DiaryRelatedSourceID = original.DiaryRelatedSourceID;
 		}
 		event.getEntity().setData(PLAYER_VARIABLES, clone);
 	}
@@ -350,6 +351,7 @@ public class OmnichefModVariables {
 		public String DiaryFoodSearch = "\"\"";
 		public String IngredientDiscoveryState = "\"\"";
 		public String FoodDiscoveryState = "\"\"";
+		public String DiaryRelatedSourceID = "\"\"";
 
 		@Override
 		public CompoundTag serializeNBT(HolderLookup.Provider lookupProvider) {
@@ -389,6 +391,7 @@ public class OmnichefModVariables {
 			nbt.putString("DiaryFoodSearch", DiaryFoodSearch);
 			nbt.putString("IngredientDiscoveryState", IngredientDiscoveryState);
 			nbt.putString("FoodDiscoveryState", FoodDiscoveryState);
+			nbt.putString("DiaryRelatedSourceID", DiaryRelatedSourceID);
 			return nbt;
 		}
 
@@ -429,6 +432,7 @@ public class OmnichefModVariables {
 			DiaryFoodSearch = nbt.getString("DiaryFoodSearch");
 			IngredientDiscoveryState = nbt.getString("IngredientDiscoveryState");
 			FoodDiscoveryState = nbt.getString("FoodDiscoveryState");
+			DiaryRelatedSourceID = nbt.getString("DiaryRelatedSourceID");
 		}
 
 		public void markSyncDirty() {

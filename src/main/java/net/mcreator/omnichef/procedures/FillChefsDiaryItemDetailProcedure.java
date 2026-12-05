@@ -40,6 +40,8 @@ public class FillChefsDiaryItemDetailProcedure {
 		double ingredientStage = 0;
 		double foodStage = 0;
 		double itemState = 0;
+		double bestPriority = 0;
+		double candidatePriority = 0;
 		com.google.gson.JsonArray unlockedArray = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray recipes = new com.google.gson.JsonArray();
 		com.google.gson.JsonArray ingredientSlots = new com.google.gson.JsonArray();
@@ -51,6 +53,7 @@ public class FillChefsDiaryItemDetailProcedure {
 		boolean isUnlocked = false;
 		boolean slotAvailable = false;
 		boolean isWaterBottle = false;
+		boolean candidateAvailable = false;
 		if (!world.isClientSide()) {
 			foodID = entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem;
 			databaseObject = ReadFoodDatabaseProcedure.execute(world);
@@ -177,6 +180,7 @@ public class FillChefsDiaryItemDetailProcedure {
 							selectedDisplayData = alternatives.get((int) 0).getAsJsonObject();
 							slotAvailable = false;
 							alternativeIndex = 0;
+							bestPriority = -1;
 							for (int _i2 = 0; _i2 < (int) alternatives.size(); _i2++) {
 								alternativeData = alternatives.get((int) alternativeIndex).getAsJsonObject();
 								candidateID = alternativeData.get("id").getAsString();
@@ -194,11 +198,23 @@ public class FillChefsDiaryItemDetailProcedure {
 										}
 									}
 								}
-								if (!slotAvailable) {
-									if ((slotKind).equals("equipment") || (slotKind).equals("container") || isWaterBottle || IsRecipeInputAvailableProcedure.execute(availableInputs, databaseObject, candidateID)) {
-										slotAvailable = true;
-										selectedDisplayData = alternativeData;
+								candidateAvailable = (slotKind).equals("equipment") || (slotKind).equals("container") || isWaterBottle || IsRecipeInputAvailableProcedure.execute(availableInputs, databaseObject, candidateID);
+								candidatePriority = 0;
+								if (candidateAvailable) {
+									candidatePriority = candidatePriority + 1;
+								}
+								if (!(entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryRelatedSourceID).equals("")) {
+									if ((GetFoodDiscoveryIDProcedure.execute(databaseObject, candidateID)).equals(GetFoodDiscoveryIDProcedure.execute(databaseObject, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryRelatedSourceID))) {
+										candidatePriority = candidatePriority + 2;
 									}
+									if ((entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiaryRelatedSourceID).equals(candidateID)) {
+										candidatePriority = candidatePriority + 4;
+									}
+								}
+								if (candidatePriority > bestPriority) {
+									bestPriority = candidatePriority;
+									selectedDisplayData = alternativeData;
+									slotAvailable = candidateAvailable;
 								}
 								alternativeIndex = alternativeIndex + 1;
 							}
