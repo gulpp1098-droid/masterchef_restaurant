@@ -181,7 +181,7 @@ public class ChefsDiaryApplienceGUIScreen extends AbstractContainerScreen<ChefsD
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_everything_i_put_on_the",
 					"Everything I put on the counter goes into the same serving. Leaving tomorrow's supplies here would make today's meal rather generous. I should set aside only what I intend to serve and keep the rest in storage. The station can put a meal together, but it cannot decide what my guest wanted. Checking the order is still my job."),
-					4, -85, this.leftPos, this.topPos, 130, 151, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_everything_i_put_on_the", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
+					4, -75, this.leftPos, this.topPos, 130, 151, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_everything_i_put_on_the", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:label_preparation_station", "Preparation Station"), -145, -98, this.leftPos, this.topPos, 130, 11,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_preparation_station", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "§l§n");

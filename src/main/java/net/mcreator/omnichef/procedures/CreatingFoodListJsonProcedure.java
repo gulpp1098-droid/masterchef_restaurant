@@ -4254,6 +4254,7 @@ public class CreatingFoodListJsonProcedure {
 						final java.util.Set<String> ready = new java.util.HashSet<>();
 						final java.util.Set<String> reachable = new java.util.HashSet<>();
 						final java.util.Map<String, java.util.Set<String>> uses = new java.util.TreeMap<>();
+						final java.util.Set<String> acquisitionUses = new java.util.TreeSet<>();
 
 						boolean viable(com.google.gson.JsonObject recipe) {
 							if (!recipe.has("ingredientSlots"))
@@ -4346,7 +4347,11 @@ public class CreatingFoodListJsonProcedure {
 											if (ready.contains(input.getAsString()))
 												inputs.add(input.getAsString());
 									for (String input : inputs) {
-										uses.computeIfAbsent(input, ignored -> new java.util.TreeSet<>()).add(physicalContext(output, recipe, input));
+										if (acquisitionOnlyGroupingUse(output, recipe, input)) {
+											acquisitionUses.add(input + " -> " + output + " (" + recipe.get("method").getAsString() + ")");
+										} else {
+											uses.computeIfAbsent(input, ignored -> new java.util.TreeSet<>()).add(physicalContext(output, recipe, input));
+										}
 										pending.addLast(input);
 									}
 								}
@@ -4356,6 +4361,20 @@ public class CreatingFoodListJsonProcedure {
 
 					final java.util.Set<String> culinaryRelevantIds = new java.util.HashSet<>();
 					final com.google.gson.JsonObject culinaryGroupingAudit = new com.google.gson.JsonObject();
+
+					boolean acquisitionOnlyGroupingUse(String output, com.google.gson.JsonObject recipe, String input) {
+						// A verified, independently obtainable raw crop can also be extracted from a wild plant.
+						// This is a supply route, not a distinct culinary function of that plant.
+						// Only ignore it in discovery equivalence; do not remove the physical route or change unlock rules.
+						if (!strictPolicy || output.equals(input) || !independentIngredientSources.contains(output) || !recipe.has("method") || !classificationRules.matchesType(recipe.get("method").getAsString(), classificationRules.cuttingTypes)
+								|| recipe.getAsJsonArray("ingredientSlots").size() != 1)
+							return false;
+						var target = catalog.get(output);
+						var source = catalog.get(input);
+						return target != null && source != null && "INGREDIENT".equals(target.get("role").getAsString()) && target.get("edible").getAsBoolean() && target.get("can_serve").getAsBoolean() && !pantryName(output) && !preparedName(output)
+								&& !plantingSeedName(output) && !classificationRules.overrides.containsKey(output) && (rawTagged(output) || vanillaIngredients.contains(output)) && rawGroupCandidate(input) && !source.get("edible").getAsBoolean()
+								&& !source.get("can_serve").getAsBoolean() && classificationRules.botanical(input);
+					}
 
 					CulinaryDiscoveryUses indexCulinaryDiscoveryUses() {
 						catalogDiagnostics.phase("FoodCatalogBuilder.indexCulinaryDiscoveryUses");
@@ -4385,6 +4404,7 @@ public class CreatingFoodListJsonProcedure {
 							for (var recipe : recipes(id)) {
 								var data = new com.google.gson.JsonObject();
 								data.add("ingredientSlots", routeJson(recipe.slots));
+								data.addProperty("method", recipe.method);
 								exported.add(data);
 								for (var slot : recipe.slots)
 									pending.addAll(slot);
@@ -4397,6 +4417,12 @@ public class CreatingFoodListJsonProcedure {
 						culinaryGroupingAudit.addProperty("indexed_nodes", index.kinds.size());
 						culinaryGroupingAudit.addProperty("reachable_nodes", index.reachable.size());
 						culinaryGroupingAudit.addProperty("signature_inputs", index.uses.size());
+						var acquisitionUses = new com.google.gson.JsonArray();
+						for (String use : index.acquisitionUses)
+							acquisitionUses.add(use);
+						culinaryGroupingAudit.add("acquisition_uses_ignored_for_grouping", acquisitionUses);
+						culinaryGroupingAudit.addProperty("acquisition_use_policy",
+								"Only audited, independently renewable raw edible ingredient outputs from supported single-slot cutting routes using non-edible raw botanical discoveries are excluded from equivalence signatures. Physical recipes and graph traversal are unchanged.");
 						return index;
 					}
 
@@ -6487,7 +6513,7 @@ public class CreatingFoodListJsonProcedure {
 						result.addProperty("mode", "split_catalog");
 						result.addProperty("generated_at_epoch_ms", System.currentTimeMillis());
 						result.addProperty("source_commit", "414d8821558f7de0c22ef0763f16944c5657c59a");
-						result.addProperty("generator_patch", "v38.10");
+						result.addProperty("generator_patch", "v38.11");
 						result.addProperty("recipe_display_schema_version", 1);
 						result.addProperty("tier_count", splitTierCount);
 						result.addProperty("ingredient_tier_count", ingredientTierCount);
@@ -6631,7 +6657,7 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					String summary(com.google.gson.JsonObject database) {
-						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.10\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
+						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.11\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
 						text.append("Ingredient discovery audit: ").append(database.getAsJsonObject("technical").getAsJsonObject("diagnostics").get("ingredient_discovery_audit")).append('\n');
 						text.append("Ingredients: ").append(database.get("ingredient_count")).append(" / tiery: ").append(database.get("ingredient_tier_count")).append('\n');
 						text.append("Food: ").append(database.get("food_count")).append(" / tiery: ").append(database.get("food_tier_count")).append("\n\n");
@@ -11925,7 +11951,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						var lines = new com.google.gson.JsonArray();
 						lines.add("");
-						lines.add("ODNAWIALNOSC ZRODEL v38.10 — filtrowanie zrodel przed koncowym tierowaniem");
+						lines.add("ODNAWIALNOSC ZRODEL v38.11 — filtrowanie zrodel przed koncowym tierowaniem");
 						lines.add("Status analizy: " + result.get("status").getAsString() + "; przebiegi: " + passes + "; wezlow z trasami: " + routedNodes.size());
 						lines.add("Trasy receptur z kompletnymi wejsciami: zbudowane=" + adapterCounts.getOrDefault("recipe_routes_built", 0) + ", niekompletne=" + adapterCounts.getOrDefault("recipe_routes_incomplete", 0)
 								+ ", trasy grafu zastapione=" + adapterCounts.getOrDefault("graph_recipe_routes_replaced", 0) + ", trasy grafu zachowane=" + adapterCounts.getOrDefault("graph_routes_kept", 0));

@@ -76,7 +76,7 @@ public class GetDiaryDependentItemsProcedure {
 					if (!(candidateID).equals(rootID)) {
 						for (int _i4 = 0; _i4 < (int) dependencyIDs.size(); _i4++) {
 							if (!matched) {
-								if (DoesItemDependOnProcedure.execute(databaseObj, dependencyIDs.get((int) dependencyIndex).getAsString(), candidateID)) {
+								if (DoesItemHaveRelatedRecipeProcedure.execute(databaseObj, dependencyIDs.get((int) dependencyIndex).getAsString(), candidateID)) {
 									matched = true;
 								}
 							}
