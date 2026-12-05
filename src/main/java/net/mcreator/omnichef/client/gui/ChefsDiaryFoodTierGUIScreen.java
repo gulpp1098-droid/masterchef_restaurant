@@ -1240,85 +1240,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			guiTools$alphaBlit(guiGraphics, IMAGE_35, this.leftPos + 89, this.topPos + 41, 0, 0, 10, 10, 10, 10);
 			guiTools$alphaBlit(guiGraphics, IMAGE_36, this.leftPos + 89, this.topPos + 30, 0, 0, 10, 10, 10, 10);
 			guiTools$advancedImage0 : {
-				if (enhanced_image_button_bookmark_cyan.visible) {
-					int guiTools$xOffset = 0;
-					int guiTools$yOffset = 0;
-					int guiTools$visibleWidth = 35;
-					int guiTools$visibleHeight = 26;
-					enhanced_image_button_bookmark_cyan.setX(this.leftPos + -189 + guiTools$xOffset);
-					enhanced_image_button_bookmark_cyan.setY(this.topPos + -101 + guiTools$yOffset);
-					enhanced_image_button_bookmark_cyan.setWidth(guiTools$visibleWidth);
-					enhanced_image_button_bookmark_cyan.setHeight(guiTools$visibleHeight);
-					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png");
-					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
-					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_cyan.getX() && mouseY >= enhanced_image_button_bookmark_cyan.getY()
-							&& mouseX < enhanced_image_button_bookmark_cyan.getX() + enhanced_image_button_bookmark_cyan.getWidth() && mouseY < enhanced_image_button_bookmark_cyan.getY() + enhanced_image_button_bookmark_cyan.getHeight();
-					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
-					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
-						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -189 + guiTools$xOffset, this.topPos + -101 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26);
-					}
-				}
-			}
-			guiTools$advancedImage1 : {
-				if (enhanced_image_button_bookmark_cyan_copy.visible) {
-					int guiTools$xOffset = 0;
-					int guiTools$yOffset = 0;
-					int guiTools$visibleWidth = 35;
-					int guiTools$visibleHeight = 26;
-					enhanced_image_button_bookmark_cyan_copy.setX(this.leftPos + -189 + guiTools$xOffset);
-					enhanced_image_button_bookmark_cyan_copy.setY(this.topPos + -72 + guiTools$yOffset);
-					enhanced_image_button_bookmark_cyan_copy.setWidth(guiTools$visibleWidth);
-					enhanced_image_button_bookmark_cyan_copy.setHeight(guiTools$visibleHeight);
-					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png");
-					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
-					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_cyan_copy.getX() && mouseY >= enhanced_image_button_bookmark_cyan_copy.getY()
-							&& mouseX < enhanced_image_button_bookmark_cyan_copy.getX() + enhanced_image_button_bookmark_cyan_copy.getWidth()
-							&& mouseY < enhanced_image_button_bookmark_cyan_copy.getY() + enhanced_image_button_bookmark_cyan_copy.getHeight();
-					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
-					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
-						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -189 + guiTools$xOffset, this.topPos + -72 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26);
-					}
-				}
-			}
-			guiTools$itemDisplay36 : {
-				if (!(true))
-					break guiTools$itemDisplay36;
-				net.minecraft.world.item.ItemStack guiTools$displayStack36 = menu.getMenuState(3, "108", net.minecraft.world.item.ItemStack.EMPTY);
-				if (guiTools$displayStack36 == null || guiTools$displayStack36.isEmpty())
-					break guiTools$itemDisplay36;
-				boolean guiTools$displayMasked36 = false;
-				guiGraphics.pose().pushPose();
-				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -178), (1.0F - 1.0f) * (this.topPos + -96), 0.0F);
-					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack36, this.leftPos + -178, this.topPos + -96);
-				} finally {
-					guiGraphics.pose().popPose();
-				}
-			}
-			guiTools$itemDisplay37 : {
-				if (!(true))
-					break guiTools$itemDisplay37;
-				net.minecraft.world.item.ItemStack guiTools$displayStack37 = menu.getMenuState(3, "109", net.minecraft.world.item.ItemStack.EMPTY);
-				if (guiTools$displayStack37 == null || guiTools$displayStack37.isEmpty())
-					break guiTools$itemDisplay37;
-				boolean guiTools$displayMasked37 = false;
-				guiGraphics.pose().pushPose();
-				try {
-					guiGraphics.pose().translate((1.0F - 1.0f) * (this.leftPos + -178), (1.0F - 1.0f) * (this.topPos + -67), 0.0F);
-					guiGraphics.pose().scale(1.0f, 1.0f, 1.0F);
-					guiGraphics.renderFakeItem(guiTools$displayStack37, this.leftPos + -178, this.topPos + -67);
-				} finally {
-					guiGraphics.pose().popPose();
-				}
-			}
-			guiTools$advancedImage2 : {
 				if (button_itemslot_icon1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1341,7 +1262,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage3 : {
+			guiTools$advancedImage1 : {
 				if (button_itemslot_icon2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1364,7 +1285,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage4 : {
+			guiTools$advancedImage2 : {
 				if (button_itemslot_icon3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1387,7 +1308,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage5 : {
+			guiTools$advancedImage3 : {
 				if (button_itemslot_icon4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1410,7 +1331,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage6 : {
+			guiTools$advancedImage4 : {
 				if (button_itemslot_icon5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1433,7 +1354,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage7 : {
+			guiTools$advancedImage5 : {
 				if (button_itemslot_icon6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1456,7 +1377,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage8 : {
+			guiTools$advancedImage6 : {
 				if (button_itemslot_icon7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1479,7 +1400,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage9 : {
+			guiTools$advancedImage7 : {
 				if (button_itemslot_icon8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1502,7 +1423,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage10 : {
+			guiTools$advancedImage8 : {
 				if (button_itemslot_icon9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1525,7 +1446,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage11 : {
+			guiTools$advancedImage9 : {
 				if (button_itemslot_icon10.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1548,7 +1469,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage12 : {
+			guiTools$advancedImage10 : {
 				if (button_itemslot_icon11.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1571,7 +1492,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage13 : {
+			guiTools$advancedImage11 : {
 				if (button_itemslot_icon12.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1594,7 +1515,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage14 : {
+			guiTools$advancedImage12 : {
 				if (button_itemslot_icon13.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1617,7 +1538,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage15 : {
+			guiTools$advancedImage13 : {
 				if (button_itemslot_icon14.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1640,7 +1561,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage16 : {
+			guiTools$advancedImage14 : {
 				if (button_itemslot_icon15.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1663,7 +1584,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage17 : {
+			guiTools$advancedImage15 : {
 				if (button_itemslot_icon16.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1686,7 +1607,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage18 : {
+			guiTools$advancedImage16 : {
 				if (button_itemslot_icon17.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1709,7 +1630,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage19 : {
+			guiTools$advancedImage17 : {
 				if (button_itemslot_icon18.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1732,7 +1653,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage20 : {
+			guiTools$advancedImage18 : {
 				if (enhanced_image_button_bookmark_magenta.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1755,7 +1676,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage21 : {
+			guiTools$advancedImage19 : {
 				if (enhanced_image_button_bookmark_magenta_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1779,7 +1700,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage22 : {
+			guiTools$advancedImage20 : {
 				if (enhanced_image_button_bookmark_magenta_copy_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1803,7 +1724,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage23 : {
+			guiTools$advancedImage21 : {
 				if (enhanced_image_button_bookmark_magenta_copy_copy_copy.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1863,7 +1784,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
 					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 85 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
 			}
-			guiTools$advancedImage24 : {
+			guiTools$advancedImage22 : {
 				if (image_bookmark_tier_0.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1898,7 +1819,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage25 : {
+			guiTools$advancedImage23 : {
 				if (image_bookmark_tier_1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1933,7 +1854,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage26 : {
+			guiTools$advancedImage24 : {
 				if (image_bookmark_tier_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1968,7 +1889,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage27 : {
+			guiTools$advancedImage25 : {
 				if (image_bookmark_tier_3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2003,7 +1924,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage28 : {
+			guiTools$advancedImage26 : {
 				if (image_bookmark_tier_4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2038,7 +1959,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage29 : {
+			guiTools$advancedImage27 : {
 				if (image_bookmark_tier_5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2073,7 +1994,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage30 : {
+			guiTools$advancedImage28 : {
 				if (image_bookmark_tier_6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2108,7 +2029,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage31 : {
+			guiTools$advancedImage29 : {
 				if (image_bookmark_tier_7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2143,7 +2064,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage32 : {
+			guiTools$advancedImage30 : {
 				if (image_bookmark_tier_8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2178,7 +2099,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage33 : {
+			guiTools$advancedImage31 : {
 				if (image_bookmark_tier_9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2210,6 +2131,154 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 						} finally {
 							guiGraphics.pose().popPose();
 						}
+					}
+				}
+			}
+			guiTools$advancedImage32 : {
+				if (button_bookmark_cyan_chefsdiaryswitchfoodgrou.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 35;
+					int guiTools$visibleHeight = 26;
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou.setX(this.leftPos + -189 + guiTools$xOffset);
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou.setY(this.topPos + -101 + guiTools$yOffset);
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou.setWidth(guiTools$visibleWidth);
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_cyan_chefsdiaryswitchfoodgrou.getX() && mouseY >= button_bookmark_cyan_chefsdiaryswitchfoodgrou.getY()
+							&& mouseX < button_bookmark_cyan_chefsdiaryswitchfoodgrou.getX() + button_bookmark_cyan_chefsdiaryswitchfoodgrou.getWidth()
+							&& mouseY < button_bookmark_cyan_chefsdiaryswitchfoodgrou.getY() + button_bookmark_cyan_chefsdiaryswitchfoodgrou.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -189 + guiTools$xOffset, this.topPos + -101 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26);
+					}
+				}
+			}
+			guiTools$advancedImage33 : {
+				if (button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 47;
+					int guiTools$visibleHeight = 26;
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.setX(this.leftPos + -201 + guiTools$xOffset);
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.setY(this.topPos + -101 + guiTools$yOffset);
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.setWidth(guiTools$visibleWidth);
+					button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.getX() && mouseY >= button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.getY()
+							&& mouseX < button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.getX() + button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.getWidth()
+							&& mouseY < button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.getY() + button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -201 + guiTools$xOffset, this.topPos + -101 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26, 7, 28, 3, 23);
+					}
+				}
+			}
+			guiTools$advancedImage34 : {
+				if (button_bookmark_purple_chefsdiaryswitchfoodgrou.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 35;
+					int guiTools$visibleHeight = 26;
+					button_bookmark_purple_chefsdiaryswitchfoodgrou.setX(this.leftPos + -189 + guiTools$xOffset);
+					button_bookmark_purple_chefsdiaryswitchfoodgrou.setY(this.topPos + -72 + guiTools$yOffset);
+					button_bookmark_purple_chefsdiaryswitchfoodgrou.setWidth(guiTools$visibleWidth);
+					button_bookmark_purple_chefsdiaryswitchfoodgrou.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_purple_chefsdiaryswitchfoodgrou.getX() && mouseY >= button_bookmark_purple_chefsdiaryswitchfoodgrou.getY()
+							&& mouseX < button_bookmark_purple_chefsdiaryswitchfoodgrou.getX() + button_bookmark_purple_chefsdiaryswitchfoodgrou.getWidth()
+							&& mouseY < button_bookmark_purple_chefsdiaryswitchfoodgrou.getY() + button_bookmark_purple_chefsdiaryswitchfoodgrou.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -189 + guiTools$xOffset, this.topPos + -72 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26);
+					}
+				}
+			}
+			guiTools$advancedImage35 : {
+				if (button_bookmark_purple_chefsdiaryswitchfoodgrou_2.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 48;
+					int guiTools$visibleHeight = 26;
+					button_bookmark_purple_chefsdiaryswitchfoodgrou_2.setX(this.leftPos + -201 + guiTools$xOffset);
+					button_bookmark_purple_chefsdiaryswitchfoodgrou_2.setY(this.topPos + -72 + guiTools$yOffset);
+					button_bookmark_purple_chefsdiaryswitchfoodgrou_2.setWidth(guiTools$visibleWidth);
+					button_bookmark_purple_chefsdiaryswitchfoodgrou_2.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_purple_chefsdiaryswitchfoodgrou_2.getX() && mouseY >= button_bookmark_purple_chefsdiaryswitchfoodgrou_2.getY()
+							&& mouseX < button_bookmark_purple_chefsdiaryswitchfoodgrou_2.getX() + button_bookmark_purple_chefsdiaryswitchfoodgrou_2.getWidth()
+							&& mouseY < button_bookmark_purple_chefsdiaryswitchfoodgrou_2.getY() + button_bookmark_purple_chefsdiaryswitchfoodgrou_2.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + -201 + guiTools$xOffset, this.topPos + -72 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 35, 26, 7, 28, 3, 23);
+					}
+				}
+			}
+			guiTools$advancedImage36 : {
+				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 16;
+					int guiTools$visibleHeight = 16;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/flour.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -188 + guiTools$xOffset, this.topPos + -96 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 16, 16);
+					}
+				}
+			}
+			guiTools$advancedImage37 : {
+				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 16;
+					int guiTools$visibleHeight = 16;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/flour.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -178 + guiTools$xOffset, this.topPos + -96 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 16, 16);
+					}
+				}
+			}
+			guiTools$advancedImage38 : {
+				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 16;
+					int guiTools$visibleHeight = 16;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/burger_deluxe.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -188 + guiTools$xOffset, this.topPos + -67 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 16, 16);
+					}
+				}
+			}
+			guiTools$advancedImage39 : {
+				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 16;
+					int guiTools$visibleHeight = 16;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/burger_deluxe.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -178 + guiTools$xOffset, this.topPos + -67 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 16, 16);
 					}
 				}
 			}
@@ -2393,41 +2462,13 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(blue_bookmark);
-		enhanced_image_button_bookmark_cyan = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -189, this.topPos + -101, 35, 26, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png")), e -> {
-					int x = ChefsDiaryFoodTierGUIScreen.this.x;
-					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(7, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 7, x, y, z);
-					}
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_cyan);
-		enhanced_image_button_bookmark_cyan_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -189, this.topPos + -72, 35, 26, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png")), e -> {
-					int x = ChefsDiaryFoodTierGUIScreen.this.x;
-					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(8, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 8, x, y, z);
-					}
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_cyan_copy);
 		button_itemslot_icon1 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -130, this.topPos + -81, 18, 18, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(9, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 9, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(7, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 7, x, y, z);
 					}
 				}) {
 			@Override
@@ -2440,8 +2481,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(10, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 10, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(8, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 8, x, y, z);
 					}
 				}) {
 			@Override
@@ -2454,8 +2495,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(11, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 11, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(9, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 9, x, y, z);
 					}
 				}) {
 			@Override
@@ -2468,8 +2509,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(12, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 12, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(10, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 10, x, y, z);
 					}
 				}) {
 			@Override
@@ -2482,8 +2523,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(13, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 13, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(11, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 11, x, y, z);
 					}
 				}) {
 			@Override
@@ -2496,8 +2537,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(14, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 14, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(12, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 12, x, y, z);
 					}
 				}) {
 			@Override
@@ -2510,8 +2551,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(15, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 15, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(13, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 13, x, y, z);
 					}
 				}) {
 			@Override
@@ -2524,8 +2565,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(16, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 16, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(14, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 14, x, y, z);
 					}
 				}) {
 			@Override
@@ -2538,8 +2579,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(17, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 17, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(15, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 15, x, y, z);
 					}
 				}) {
 			@Override
@@ -2552,8 +2593,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(18, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 18, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(16, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 16, x, y, z);
 					}
 				}) {
 			@Override
@@ -2566,8 +2607,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(19, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 19, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(17, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 17, x, y, z);
 					}
 				}) {
 			@Override
@@ -2580,8 +2621,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(20, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 20, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(18, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 18, x, y, z);
 					}
 				}) {
 			@Override
@@ -2594,8 +2635,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(21, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 21, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(19, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 19, x, y, z);
 					}
 				}) {
 			@Override
@@ -2608,8 +2649,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(22, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 22, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(20, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 20, x, y, z);
 					}
 				}) {
 			@Override
@@ -2622,8 +2663,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(23, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 23, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(21, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 21, x, y, z);
 					}
 				}) {
 			@Override
@@ -2636,8 +2677,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(24, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 24, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(22, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 22, x, y, z);
 					}
 				}) {
 			@Override
@@ -2650,8 +2691,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(25, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 25, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(23, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 23, x, y, z);
 					}
 				}) {
 			@Override
@@ -2664,8 +2705,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(26, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 26, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(24, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 24, x, y, z);
 					}
 				}) {
 			@Override
@@ -2678,8 +2719,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(27, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 27, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(25, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 25, x, y, z);
 					}
 				}) {
 			@Override
@@ -2692,8 +2733,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(28, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 28, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(26, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 26, x, y, z);
 					}
 				}) {
 			@Override
@@ -2706,8 +2747,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(29, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 29, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(27, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 27, x, y, z);
 					}
 				}) {
 			@Override
@@ -2720,8 +2761,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(30, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 30, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(28, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 28, x, y, z);
 					}
 				}) {
 			@Override
@@ -2734,8 +2775,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 0.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(31, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 31, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(29, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 29, x, y, z);
 					}
 				}) {
 			@Override
@@ -2748,8 +2789,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 1.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(32, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 32, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(30, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 30, x, y, z);
 					}
 				}) {
 			@Override
@@ -2762,8 +2803,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 2.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(33, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 33, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(31, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 31, x, y, z);
 					}
 				}) {
 			@Override
@@ -2776,8 +2817,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 3.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(34, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 34, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(32, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 32, x, y, z);
 					}
 				}) {
 			@Override
@@ -2790,8 +2831,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 4.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(35, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 35, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(33, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 33, x, y, z);
 					}
 				}) {
 			@Override
@@ -2804,8 +2845,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 5.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(36, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 36, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(34, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 34, x, y, z);
 					}
 				}) {
 			@Override
@@ -2818,8 +2859,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 6.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(37, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 37, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(35, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 35, x, y, z);
 					}
 				}) {
 			@Override
@@ -2832,8 +2873,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 7.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(38, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 38, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(36, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 36, x, y, z);
 					}
 				}) {
 			@Override
@@ -2846,8 +2887,8 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 8.0)) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(39, x, y, z));
-						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 39, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(37, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 37, x, y, z);
 					}
 				}) {
 			@Override
@@ -2860,6 +2901,34 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
 					if (net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 9.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(38, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 38, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(image_bookmark_tier_9);
+		button_bookmark_cyan_chefsdiaryswitchfoodgrou = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -189, this.topPos + -101, 35, 26, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(39, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 39, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_cyan_chefsdiaryswitchfoodgrou);
+		button_bookmark_cyan_chefsdiaryswitchfoodgrou_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -201, this.topPos + -101, 47, 26, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_cyan.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(40, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 40, x, y, z);
 					}
@@ -2868,7 +2937,35 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
-		this.addRenderableWidget(image_bookmark_tier_9);
+		this.addRenderableWidget(button_bookmark_cyan_chefsdiaryswitchfoodgrou_2);
+		button_bookmark_purple_chefsdiaryswitchfoodgrou = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -189, this.topPos + -72, 35, 26, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(41, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 41, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_purple_chefsdiaryswitchfoodgrou);
+		button_bookmark_purple_chefsdiaryswitchfoodgrou_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -201, this.topPos + -72, 48, 26, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(42, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 42, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_purple_chefsdiaryswitchfoodgrou_2);
 		guiTools$input0 = new net.minecraft.client.gui.components.EditBox(this.font, this.leftPos + -164, this.topPos + 95, 120, 20, net.minecraft.network.chat.Component.literal("input_search")) {
 			@Override
 			public int getInnerWidth() {
@@ -3162,8 +3259,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	}
 
 	private static final boolean guiTools$advancedButtons = true;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_cyan_copy;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon1;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon2;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon3;
@@ -3196,6 +3291,10 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_7;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_8;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_9;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_cyan_chefsdiaryswitchfoodgrou;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_cyan_chefsdiaryswitchfoodgrou_2;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_purple_chefsdiaryswitchfoodgrou;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_purple_chefsdiaryswitchfoodgrou_2;
 
 	@Override
 	protected void containerTick() {
@@ -3210,6 +3309,10 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 		this.image_bookmark_tier_7.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 7.0);
 		this.image_bookmark_tier_8.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 8.0);
 		this.image_bookmark_tier_9.visible = net.mcreator.omnichef.procedures.ShowDiaryTierProcedure.execute(entity, 9.0);
+		this.button_bookmark_cyan_chefsdiaryswitchfoodgrou.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "ingredients");
+		this.button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "ingredients");
+		this.button_bookmark_purple_chefsdiaryswitchfoodgrou.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "foods");
+		this.button_bookmark_purple_chefsdiaryswitchfoodgrou_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "foods");
 	}
 
 	private static net.minecraft.resources.ResourceLocation guiTools$advancedTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
@@ -3228,18 +3331,6 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			return net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("omnichef", "textures/screens/" + texture);
 		} catch (RuntimeException ignored) {
 			return fallback;
-		}
-	}
-
-	private static void guiTools$alphaBlit(net.minecraft.client.gui.GuiGraphics graphics, net.minecraft.resources.ResourceLocation texture, int x, int y, float u, float v, int width, int height, int textureWidth, int textureHeight) {
-		boolean wasBlending = org.lwjgl.opengl.GL11.glIsEnabled(org.lwjgl.opengl.GL11.GL_BLEND);
-		com.mojang.blaze3d.systems.RenderSystem.enableBlend();
-		com.mojang.blaze3d.systems.RenderSystem.defaultBlendFunc();
-		try {
-			graphics.blit(texture, x, y, u, v, width, height, textureWidth, textureHeight);
-		} finally {
-			if (!wasBlending)
-				com.mojang.blaze3d.systems.RenderSystem.disableBlend();
 		}
 	}
 
@@ -3279,6 +3370,18 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				if (w > 0 && h > 0)
 					guiTools$advancedPatch(graphics, texture, x + dx[column], y + dy[row], w, h, sx[column], sy[row], sx[column + 1] - sx[column], sy[row + 1] - sy[row], sourceWidth, sourceHeight);
 			}
+	}
+
+	private static void guiTools$alphaBlit(net.minecraft.client.gui.GuiGraphics graphics, net.minecraft.resources.ResourceLocation texture, int x, int y, float u, float v, int width, int height, int textureWidth, int textureHeight) {
+		boolean wasBlending = org.lwjgl.opengl.GL11.glIsEnabled(org.lwjgl.opengl.GL11.GL_BLEND);
+		com.mojang.blaze3d.systems.RenderSystem.enableBlend();
+		com.mojang.blaze3d.systems.RenderSystem.defaultBlendFunc();
+		try {
+			graphics.blit(texture, x, y, u, v, width, height, textureWidth, textureHeight);
+		} finally {
+			if (!wasBlending)
+				com.mojang.blaze3d.systems.RenderSystem.disableBlend();
+		}
 	}
 
 	private net.minecraft.client.gui.components.EditBox guiTools$input0;

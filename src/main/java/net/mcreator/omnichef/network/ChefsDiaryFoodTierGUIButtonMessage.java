@@ -76,106 +76,112 @@ public record ChefsDiaryFoodTierGUIButtonMessage(int buttonID, int x, int y, int
 		}
 		guiTools$advancedButtons : {
 			if (buttonID == 7) {
-				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "ingredients");
-			}
-			if (buttonID == 8) {
-				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "foods");
-			}
-			if (buttonID == 9) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 0.0);
 			}
-			if (buttonID == 10) {
+			if (buttonID == 8) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 1.0);
 			}
-			if (buttonID == 11) {
+			if (buttonID == 9) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 2.0);
 			}
-			if (buttonID == 12) {
+			if (buttonID == 10) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 3.0);
 			}
-			if (buttonID == 13) {
+			if (buttonID == 11) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 4.0);
 			}
-			if (buttonID == 14) {
+			if (buttonID == 12) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 5.0);
 			}
-			if (buttonID == 15) {
+			if (buttonID == 13) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 6.0);
 			}
-			if (buttonID == 16) {
+			if (buttonID == 14) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 7.0);
 			}
-			if (buttonID == 17) {
+			if (buttonID == 15) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 8.0);
 			}
-			if (buttonID == 18) {
+			if (buttonID == 16) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 9.0);
 			}
-			if (buttonID == 19) {
+			if (buttonID == 17) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 10.0);
 			}
-			if (buttonID == 20) {
+			if (buttonID == 18) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 11.0);
 			}
-			if (buttonID == 21) {
+			if (buttonID == 19) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 12.0);
 			}
-			if (buttonID == 22) {
+			if (buttonID == 20) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 13.0);
 			}
-			if (buttonID == 23) {
+			if (buttonID == 21) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 14.0);
 			}
-			if (buttonID == 24) {
+			if (buttonID == 22) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 15.0);
 			}
-			if (buttonID == 25) {
+			if (buttonID == 23) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 16.0);
 			}
-			if (buttonID == 26) {
+			if (buttonID == 24) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectItemProcedure.execute(world, x, y, z, entity, 17.0);
 			}
-			if (buttonID == 27) {
+			if (buttonID == 25) {
 				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 0.0);
 			}
-			if (buttonID == 28) {
+			if (buttonID == 26) {
 				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 1.0);
 			}
-			if (buttonID == 29) {
+			if (buttonID == 27) {
 				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 2.0);
 			}
-			if (buttonID == 30) {
+			if (buttonID == 28) {
 				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 3.0);
 			}
-			if (buttonID == 31) {
+			if (buttonID == 29) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 0.0);
 			}
-			if (buttonID == 32) {
+			if (buttonID == 30) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 1.0);
 			}
-			if (buttonID == 33) {
+			if (buttonID == 31) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 2.0);
 			}
-			if (buttonID == 34) {
+			if (buttonID == 32) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 3.0);
 			}
-			if (buttonID == 35) {
+			if (buttonID == 33) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 4.0);
 			}
-			if (buttonID == 36) {
+			if (buttonID == 34) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 5.0);
 			}
-			if (buttonID == 37) {
+			if (buttonID == 35) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 6.0);
 			}
-			if (buttonID == 38) {
+			if (buttonID == 36) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 7.0);
 			}
-			if (buttonID == 39) {
+			if (buttonID == 37) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 8.0);
 			}
-			if (buttonID == 40) {
+			if (buttonID == 38) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 9.0);
+			}
+			if (buttonID == 39) {
+				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "ingredients");
+			}
+			if (buttonID == 40) {
+				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "ingredients");
+			}
+			if (buttonID == 41) {
+				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "foods");
+			}
+			if (buttonID == 42) {
+				net.mcreator.omnichef.procedures.ChefsDiarySwitchFoodGroupProcedure.execute(world, entity, "foods");
 			}
 		}
 	}

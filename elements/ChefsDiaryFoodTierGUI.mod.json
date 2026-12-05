@@ -1785,130 +1785,6 @@
         }
       },
       {
-        "type": "advanced_image",
-        "data": {
-          "image": "bookmark_cyan.png",
-          "hoveredImage": "",
-          "pressedImage": "",
-          "renderMode": "NORMAL",
-          "actsAsButton": true,
-          "togglePressedTexture": false,
-          "textColor": {
-            "value": -1,
-            "falpha": 0.0
-          },
-          "textShadow": true,
-          "fontScale": 100,
-          "textureWidth": 35,
-          "textureHeight": 26,
-          "leftSlice": 11,
-          "rightSlice": 23,
-          "topSlice": 8,
-          "bottomSlice": 17,
-          "clickParameters": [
-            {
-              "name": "groupName",
-              "type": "STRING",
-              "source": "CONSTANT",
-              "constantValue": "ingredients",
-              "variableName": ""
-            }
-          ],
-          "name": "enhanced_image_button_bookmark_cyan",
-          "text": "",
-          "isUndecorated": true,
-          "onClick": "ChefsDiarySwitchFoodGroup",
-          "width": 35,
-          "height": 26,
-          "x": 25,
-          "y": 19,
-          "locked": false
-        }
-      },
-      {
-        "type": "advanced_image",
-        "data": {
-          "image": "bookmark_purple.png",
-          "hoveredImage": "",
-          "pressedImage": "",
-          "renderMode": "NORMAL",
-          "actsAsButton": true,
-          "togglePressedTexture": false,
-          "textColor": {
-            "value": -1,
-            "falpha": 0.0
-          },
-          "textShadow": true,
-          "fontScale": 100,
-          "textureWidth": 35,
-          "textureHeight": 26,
-          "leftSlice": 11,
-          "rightSlice": 23,
-          "topSlice": 8,
-          "bottomSlice": 17,
-          "clickParameters": [
-            {
-              "name": "groupName",
-              "type": "STRING",
-              "source": "CONSTANT",
-              "constantValue": "foods",
-              "variableName": ""
-            }
-          ],
-          "name": "enhanced_image_button_bookmark_cyan_copy",
-          "text": "",
-          "isUndecorated": true,
-          "onClick": "ChefsDiarySwitchFoodGroup",
-          "width": 35,
-          "height": 26,
-          "x": 25,
-          "y": 48,
-          "locked": false
-        }
-      },
-      {
-        "type": "item_display",
-        "data": {
-          "name": "display_108",
-          "displayId": 108,
-          "maskEnabled": false,
-          "showTooltip": false,
-          "showTooltipWhenMasked": false,
-          "showCount": false,
-          "showCountWhenMasked": false,
-          "maskColor": {
-            "value": -16777216,
-            "falpha": 0.0
-          },
-          "maskOpacity": 100,
-          "scale": 100,
-          "x": 36,
-          "y": 24,
-          "locked": false
-        }
-      },
-      {
-        "type": "item_display",
-        "data": {
-          "name": "display_109",
-          "displayId": 109,
-          "maskEnabled": false,
-          "showTooltip": false,
-          "showTooltipWhenMasked": false,
-          "showCount": false,
-          "showCountWhenMasked": false,
-          "maskColor": {
-            "value": -16777216,
-            "falpha": 0.0
-          },
-          "maskOpacity": 100,
-          "scale": 100,
-          "x": 36,
-          "y": 53,
-          "locked": false
-        }
-      },
-      {
         "type": "sized_text_label",
         "data": {
           "name": "sized_text_label_text_label",
@@ -3409,6 +3285,338 @@
           "height": 20,
           "x": 50,
           "y": 215,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_cyan.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 11,
+          "rightSlice": 23,
+          "topSlice": 8,
+          "bottomSlice": 17,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "ingredients",
+              "variableName": ""
+            }
+          ],
+          "name": "button_bookmark_cyan_chefsdiaryswitchfoodgrou",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySwitchFoodGroup",
+          "displayCondition": "ShowUnselectedDiaryFoodGroup",
+          "width": 35,
+          "height": 26,
+          "x": 25,
+          "y": 19,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_cyan.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 7,
+          "rightSlice": 28,
+          "topSlice": 3,
+          "bottomSlice": 23,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "ingredients",
+              "variableName": ""
+            }
+          ],
+          "name": "button_bookmark_cyan_chefsdiaryswitchfoodgrou_2",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySwitchFoodGroup",
+          "displayCondition": "ShowSelectedDiaryFoodGroup",
+          "width": 47,
+          "height": 26,
+          "x": 13,
+          "y": 19,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_purple.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 11,
+          "rightSlice": 23,
+          "topSlice": 8,
+          "bottomSlice": 17,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "foods",
+              "variableName": ""
+            }
+          ],
+          "name": "button_bookmark_purple_chefsdiaryswitchfoodgrou",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySwitchFoodGroup",
+          "displayCondition": "ShowUnselectedDiaryFoodGroup",
+          "width": 35,
+          "height": 26,
+          "x": 25,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_purple.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 35,
+          "textureHeight": 26,
+          "leftSlice": 7,
+          "rightSlice": 28,
+          "topSlice": 3,
+          "bottomSlice": 23,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "foods",
+              "variableName": ""
+            }
+          ],
+          "name": "button_bookmark_purple_chefsdiaryswitchfoodgrou_2",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiarySwitchFoodGroup",
+          "displayCondition": "ShowSelectedDiaryFoodGroup",
+          "width": 48,
+          "height": 26,
+          "x": 13,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "flour.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 16,
+          "textureHeight": 16,
+          "leftSlice": 5,
+          "rightSlice": 10,
+          "topSlice": 5,
+          "bottomSlice": 10,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "ingredients",
+              "variableName": "Restaurant_Info_Path"
+            }
+          ],
+          "name": "image_flour",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowSelectedDiaryFoodGroup",
+          "width": 16,
+          "height": 16,
+          "x": 26,
+          "y": 24,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "flour.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 16,
+          "textureHeight": 16,
+          "leftSlice": 5,
+          "rightSlice": 10,
+          "topSlice": 5,
+          "bottomSlice": 10,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "ingredients",
+              "variableName": "Restaurant_Info_Path"
+            }
+          ],
+          "name": "image_flour_2",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowUnselectedDiaryFoodGroup",
+          "width": 16,
+          "height": 16,
+          "x": 36,
+          "y": 24,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "burger_deluxe.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 16,
+          "textureHeight": 16,
+          "leftSlice": 5,
+          "rightSlice": 10,
+          "topSlice": 5,
+          "bottomSlice": 10,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "foods",
+              "variableName": "Restaurant_Info_Path"
+            }
+          ],
+          "name": "image_burger_deluxe",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowSelectedDiaryFoodGroup",
+          "width": 16,
+          "height": 16,
+          "x": 26,
+          "y": 53,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "burger_deluxe.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 16,
+          "textureHeight": 16,
+          "leftSlice": 5,
+          "rightSlice": 10,
+          "topSlice": 5,
+          "bottomSlice": 10,
+          "clickParameters": [
+            {
+              "name": "groupName",
+              "type": "STRING",
+              "source": "CONSTANT",
+              "constantValue": "foods",
+              "variableName": "Restaurant_Info_Path"
+            }
+          ],
+          "name": "image_burger_deluxe_2",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowUnselectedDiaryFoodGroup",
+          "width": 16,
+          "height": 16,
+          "x": 36,
+          "y": 53,
           "locked": false
         }
       }
