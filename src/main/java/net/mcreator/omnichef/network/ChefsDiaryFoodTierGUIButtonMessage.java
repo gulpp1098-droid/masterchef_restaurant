@@ -213,6 +213,18 @@ public record ChefsDiaryFoodTierGUIButtonMessage(int buttonID, int x, int y, int
 			if (buttonID == 52) {
 				net.mcreator.omnichef.procedures.ChefsDiarySelectTierProcedure.execute(world, entity, 9.0);
 			}
+			if (buttonID == 53) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 0.0);
+			}
+			if (buttonID == 54) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 1.0);
+			}
+			if (buttonID == 55) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 2.0);
+			}
+			if (buttonID == 56) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeFoodFilterProcedure.execute(world, entity, 3.0);
+			}
 		}
 	}
 

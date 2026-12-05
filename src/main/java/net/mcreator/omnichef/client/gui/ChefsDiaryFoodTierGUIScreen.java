@@ -1654,21 +1654,22 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				}
 			}
 			guiTools$advancedImage18 : {
-				if (enhanced_image_button_bookmark_magenta.visible) {
+				if (button_bookmark_magenta_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
 					int guiTools$visibleWidth = 21;
 					int guiTools$visibleHeight = 21;
-					enhanced_image_button_bookmark_magenta.setX(this.leftPos + 12 + guiTools$xOffset);
-					enhanced_image_button_bookmark_magenta.setY(this.topPos + 86 + guiTools$yOffset);
-					enhanced_image_button_bookmark_magenta.setWidth(guiTools$visibleWidth);
-					enhanced_image_button_bookmark_magenta.setHeight(guiTools$visibleHeight);
+					button_bookmark_magenta_chefsdiarychangefoodfilt_2.setX(this.leftPos + 12 + guiTools$xOffset);
+					button_bookmark_magenta_chefsdiarychangefoodfilt_2.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_magenta_chefsdiarychangefoodfilt_2.setWidth(guiTools$visibleWidth);
+					button_bookmark_magenta_chefsdiarychangefoodfilt_2.setHeight(guiTools$visibleHeight);
 					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png");
 					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta.getX() && mouseY >= enhanced_image_button_bookmark_magenta.getY()
-							&& mouseX < enhanced_image_button_bookmark_magenta.getX() + enhanced_image_button_bookmark_magenta.getWidth() && mouseY < enhanced_image_button_bookmark_magenta.getY() + enhanced_image_button_bookmark_magenta.getHeight();
+					boolean guiTools$over = mouseX >= button_bookmark_magenta_chefsdiarychangefoodfilt_2.getX() && mouseY >= button_bookmark_magenta_chefsdiarychangefoodfilt_2.getY()
+							&& mouseX < button_bookmark_magenta_chefsdiarychangefoodfilt_2.getX() + button_bookmark_magenta_chefsdiarychangefoodfilt_2.getWidth()
+							&& mouseY < button_bookmark_magenta_chefsdiarychangefoodfilt_2.getY() + button_bookmark_magenta_chefsdiarychangefoodfilt_2.getHeight();
 					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
 					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
@@ -1677,22 +1678,22 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				}
 			}
 			guiTools$advancedImage19 : {
-				if (enhanced_image_button_bookmark_magenta_copy.visible) {
+				if (button_bookmark_orange_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
 					int guiTools$visibleWidth = 21;
 					int guiTools$visibleHeight = 21;
-					enhanced_image_button_bookmark_magenta_copy.setX(this.leftPos + 35 + guiTools$xOffset);
-					enhanced_image_button_bookmark_magenta_copy.setY(this.topPos + 86 + guiTools$yOffset);
-					enhanced_image_button_bookmark_magenta_copy.setWidth(guiTools$visibleWidth);
-					enhanced_image_button_bookmark_magenta_copy.setHeight(guiTools$visibleHeight);
+					button_bookmark_orange_chefsdiarychangefoodfilt_2.setX(this.leftPos + 35 + guiTools$xOffset);
+					button_bookmark_orange_chefsdiarychangefoodfilt_2.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_orange_chefsdiarychangefoodfilt_2.setWidth(guiTools$visibleWidth);
+					button_bookmark_orange_chefsdiarychangefoodfilt_2.setHeight(guiTools$visibleHeight);
 					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png");
 					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy.getY()
-							&& mouseX < enhanced_image_button_bookmark_magenta_copy.getX() + enhanced_image_button_bookmark_magenta_copy.getWidth()
-							&& mouseY < enhanced_image_button_bookmark_magenta_copy.getY() + enhanced_image_button_bookmark_magenta_copy.getHeight();
+					boolean guiTools$over = mouseX >= button_bookmark_orange_chefsdiarychangefoodfilt_2.getX() && mouseY >= button_bookmark_orange_chefsdiarychangefoodfilt_2.getY()
+							&& mouseX < button_bookmark_orange_chefsdiarychangefoodfilt_2.getX() + button_bookmark_orange_chefsdiarychangefoodfilt_2.getWidth()
+							&& mouseY < button_bookmark_orange_chefsdiarychangefoodfilt_2.getY() + button_bookmark_orange_chefsdiarychangefoodfilt_2.getHeight();
 					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
 					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
@@ -1701,22 +1702,22 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				}
 			}
 			guiTools$advancedImage20 : {
-				if (enhanced_image_button_bookmark_magenta_copy_copy.visible) {
+				if (button_bookmark_blood_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
 					int guiTools$visibleWidth = 21;
 					int guiTools$visibleHeight = 21;
-					enhanced_image_button_bookmark_magenta_copy_copy.setX(this.leftPos + 58 + guiTools$xOffset);
-					enhanced_image_button_bookmark_magenta_copy_copy.setY(this.topPos + 86 + guiTools$yOffset);
-					enhanced_image_button_bookmark_magenta_copy_copy.setWidth(guiTools$visibleWidth);
-					enhanced_image_button_bookmark_magenta_copy_copy.setHeight(guiTools$visibleHeight);
+					button_bookmark_blood_chefsdiarychangefoodfilt_2.setX(this.leftPos + 58 + guiTools$xOffset);
+					button_bookmark_blood_chefsdiarychangefoodfilt_2.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_blood_chefsdiarychangefoodfilt_2.setWidth(guiTools$visibleWidth);
+					button_bookmark_blood_chefsdiarychangefoodfilt_2.setHeight(guiTools$visibleHeight);
 					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png");
 					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy.getY()
-							&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy.getX() + enhanced_image_button_bookmark_magenta_copy_copy.getWidth()
-							&& mouseY < enhanced_image_button_bookmark_magenta_copy_copy.getY() + enhanced_image_button_bookmark_magenta_copy_copy.getHeight();
+					boolean guiTools$over = mouseX >= button_bookmark_blood_chefsdiarychangefoodfilt_2.getX() && mouseY >= button_bookmark_blood_chefsdiarychangefoodfilt_2.getY()
+							&& mouseX < button_bookmark_blood_chefsdiarychangefoodfilt_2.getX() + button_bookmark_blood_chefsdiarychangefoodfilt_2.getWidth()
+							&& mouseY < button_bookmark_blood_chefsdiarychangefoodfilt_2.getY() + button_bookmark_blood_chefsdiarychangefoodfilt_2.getHeight();
 					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
 					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
@@ -1725,22 +1726,22 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				}
 			}
 			guiTools$advancedImage21 : {
-				if (enhanced_image_button_bookmark_magenta_copy_copy_copy.visible) {
+				if (button_bookmark_white_chefsdiarychangefoodfilt_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
 					int guiTools$visibleWidth = 21;
 					int guiTools$visibleHeight = 21;
-					enhanced_image_button_bookmark_magenta_copy_copy_copy.setX(this.leftPos + 81 + guiTools$xOffset);
-					enhanced_image_button_bookmark_magenta_copy_copy_copy.setY(this.topPos + 86 + guiTools$yOffset);
-					enhanced_image_button_bookmark_magenta_copy_copy_copy.setWidth(guiTools$visibleWidth);
-					enhanced_image_button_bookmark_magenta_copy_copy_copy.setHeight(guiTools$visibleHeight);
+					button_bookmark_white_chefsdiarychangefoodfilt_2.setX(this.leftPos + 81 + guiTools$xOffset);
+					button_bookmark_white_chefsdiarychangefoodfilt_2.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_white_chefsdiarychangefoodfilt_2.setWidth(guiTools$visibleWidth);
+					button_bookmark_white_chefsdiarychangefoodfilt_2.setHeight(guiTools$visibleHeight);
 					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png");
 					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
 					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-					boolean guiTools$over = mouseX >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() && mouseY >= enhanced_image_button_bookmark_magenta_copy_copy_copy.getY()
-							&& mouseX < enhanced_image_button_bookmark_magenta_copy_copy_copy.getX() + enhanced_image_button_bookmark_magenta_copy_copy_copy.getWidth()
-							&& mouseY < enhanced_image_button_bookmark_magenta_copy_copy_copy.getY() + enhanced_image_button_bookmark_magenta_copy_copy_copy.getHeight();
+					boolean guiTools$over = mouseX >= button_bookmark_white_chefsdiarychangefoodfilt_2.getX() && mouseY >= button_bookmark_white_chefsdiarychangefoodfilt_2.getY()
+							&& mouseX < button_bookmark_white_chefsdiarychangefoodfilt_2.getX() + button_bookmark_white_chefsdiarychangefoodfilt_2.getWidth()
+							&& mouseY < button_bookmark_white_chefsdiarychangefoodfilt_2.getY() + button_bookmark_white_chefsdiarychangefoodfilt_2.getHeight();
 					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
 					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
 					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
@@ -1748,43 +1749,59 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			if (true) {
-				int guiTools$xOffset = 0;
-				int guiTools$yOffset = 0;
-				int guiTools$visibleWidth = 13;
-				int guiTools$visibleHeight = 13;
-				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_all.png"));
-				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
-					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 16 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
-			}
-			if (true) {
-				int guiTools$xOffset = 0;
-				int guiTools$yOffset = 0;
-				int guiTools$visibleWidth = 13;
-				int guiTools$visibleHeight = 13;
-				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlockable.png"));
-				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
-					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 39 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
-			}
-			if (true) {
-				int guiTools$xOffset = 0;
-				int guiTools$yOffset = 0;
-				int guiTools$visibleWidth = 13;
-				int guiTools$visibleHeight = 13;
-				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_locked.png"));
-				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
-					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 62 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
-			}
-			if (true) {
-				int guiTools$xOffset = 0;
-				int guiTools$yOffset = 0;
-				int guiTools$visibleWidth = 13;
-				int guiTools$visibleHeight = 13;
-				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlocked.png"));
-				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
-					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 85 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
-			}
 			guiTools$advancedImage22 : {
+				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 0.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_all.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 16 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage23 : {
+				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 1.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlockable.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 39 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage24 : {
+				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 2.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_locked.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 62 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage25 : {
+				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 3.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlocked.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 85 + guiTools$xOffset, this.topPos + 88 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage26 : {
 				if (image_bookmark_tier_0.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1819,7 +1836,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage23 : {
+			guiTools$advancedImage27 : {
 				if (image_bookmark_tier_1.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1854,7 +1871,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage24 : {
+			guiTools$advancedImage28 : {
 				if (image_bookmark_tier_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1889,7 +1906,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage25 : {
+			guiTools$advancedImage29 : {
 				if (image_bookmark_tier_3.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1924,7 +1941,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage26 : {
+			guiTools$advancedImage30 : {
 				if (image_bookmark_tier_4.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1959,7 +1976,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage27 : {
+			guiTools$advancedImage31 : {
 				if (image_bookmark_tier_5.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -1994,7 +2011,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage28 : {
+			guiTools$advancedImage32 : {
 				if (image_bookmark_tier_6.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2029,7 +2046,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage29 : {
+			guiTools$advancedImage33 : {
 				if (image_bookmark_tier_7.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2064,7 +2081,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage30 : {
+			guiTools$advancedImage34 : {
 				if (image_bookmark_tier_8.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2099,7 +2116,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage31 : {
+			guiTools$advancedImage35 : {
 				if (image_bookmark_tier_9.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2134,7 +2151,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage32 : {
+			guiTools$advancedImage36 : {
 				if (button_bookmark_cyan_chefsdiaryswitchfoodgrou.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2158,7 +2175,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage33 : {
+			guiTools$advancedImage37 : {
 				if (button_bookmark_cyan_chefsdiaryswitchfoodgrou_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2182,7 +2199,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage34 : {
+			guiTools$advancedImage38 : {
 				if (button_bookmark_purple_chefsdiaryswitchfoodgrou.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2206,7 +2223,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage35 : {
+			guiTools$advancedImage39 : {
 				if (button_bookmark_purple_chefsdiaryswitchfoodgrou_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2230,7 +2247,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage36 : {
+			guiTools$advancedImage40 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2243,7 +2260,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage37 : {
+			guiTools$advancedImage41 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "ingredients")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2256,7 +2273,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage38 : {
+			guiTools$advancedImage42 : {
 				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2269,7 +2286,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage39 : {
+			guiTools$advancedImage43 : {
 				if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodGroupProcedure.execute(entity, "foods")) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2282,7 +2299,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage40 : {
+			guiTools$advancedImage44 : {
 				if (image_bookmark_tier_0_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2317,7 +2334,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage41 : {
+			guiTools$advancedImage45 : {
 				if (image_bookmark_tier_1_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2352,7 +2369,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage42 : {
+			guiTools$advancedImage46 : {
 				if (image_bookmark_tier_2_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2387,7 +2404,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage43 : {
+			guiTools$advancedImage47 : {
 				if (image_bookmark_tier_3_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2422,7 +2439,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage44 : {
+			guiTools$advancedImage48 : {
 				if (image_bookmark_tier_4_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2457,7 +2474,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage45 : {
+			guiTools$advancedImage49 : {
 				if (image_bookmark_tier_5_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2492,7 +2509,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage46 : {
+			guiTools$advancedImage50 : {
 				if (image_bookmark_tier_6_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2527,7 +2544,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage47 : {
+			guiTools$advancedImage51 : {
 				if (image_bookmark_tier_7_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2562,7 +2579,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage48 : {
+			guiTools$advancedImage52 : {
 				if (image_bookmark_tier_8_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2597,7 +2614,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 					}
 				}
 			}
-			guiTools$advancedImage49 : {
+			guiTools$advancedImage53 : {
 				if (image_bookmark_tier_9_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
@@ -2629,6 +2646,154 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 						} finally {
 							guiGraphics.pose().popPose();
 						}
+					}
+				}
+			}
+			guiTools$advancedImage54 : {
+				if (button_bookmark_magenta_chefsdiarychangefoodfilt.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 29;
+					button_bookmark_magenta_chefsdiarychangefoodfilt.setX(this.leftPos + 12 + guiTools$xOffset);
+					button_bookmark_magenta_chefsdiarychangefoodfilt.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_magenta_chefsdiarychangefoodfilt.setWidth(guiTools$visibleWidth);
+					button_bookmark_magenta_chefsdiarychangefoodfilt.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_magenta_chefsdiarychangefoodfilt.getX() && mouseY >= button_bookmark_magenta_chefsdiarychangefoodfilt.getY()
+							&& mouseX < button_bookmark_magenta_chefsdiarychangefoodfilt.getX() + button_bookmark_magenta_chefsdiarychangefoodfilt.getWidth()
+							&& mouseY < button_bookmark_magenta_chefsdiarychangefoodfilt.getY() + button_bookmark_magenta_chefsdiarychangefoodfilt.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + 12 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21, 3, 19, 3, 15);
+					}
+				}
+			}
+			guiTools$advancedImage55 : {
+				if (button_bookmark_orange_chefsdiarychangefoodfilt.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 29;
+					button_bookmark_orange_chefsdiarychangefoodfilt.setX(this.leftPos + 35 + guiTools$xOffset);
+					button_bookmark_orange_chefsdiarychangefoodfilt.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_orange_chefsdiarychangefoodfilt.setWidth(guiTools$visibleWidth);
+					button_bookmark_orange_chefsdiarychangefoodfilt.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_orange_chefsdiarychangefoodfilt.getX() && mouseY >= button_bookmark_orange_chefsdiarychangefoodfilt.getY()
+							&& mouseX < button_bookmark_orange_chefsdiarychangefoodfilt.getX() + button_bookmark_orange_chefsdiarychangefoodfilt.getWidth()
+							&& mouseY < button_bookmark_orange_chefsdiarychangefoodfilt.getY() + button_bookmark_orange_chefsdiarychangefoodfilt.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + 35 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21, 3, 19, 3, 15);
+					}
+				}
+			}
+			guiTools$advancedImage56 : {
+				if (button_bookmark_blood_chefsdiarychangefoodfilt.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 29;
+					button_bookmark_blood_chefsdiarychangefoodfilt.setX(this.leftPos + 58 + guiTools$xOffset);
+					button_bookmark_blood_chefsdiarychangefoodfilt.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_blood_chefsdiarychangefoodfilt.setWidth(guiTools$visibleWidth);
+					button_bookmark_blood_chefsdiarychangefoodfilt.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_blood_chefsdiarychangefoodfilt.getX() && mouseY >= button_bookmark_blood_chefsdiarychangefoodfilt.getY()
+							&& mouseX < button_bookmark_blood_chefsdiarychangefoodfilt.getX() + button_bookmark_blood_chefsdiarychangefoodfilt.getWidth()
+							&& mouseY < button_bookmark_blood_chefsdiarychangefoodfilt.getY() + button_bookmark_blood_chefsdiarychangefoodfilt.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + 58 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21, 7, 14, 3, 15);
+					}
+				}
+			}
+			guiTools$advancedImage57 : {
+				if (button_bookmark_white_chefsdiarychangefoodfilt.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 21;
+					int guiTools$visibleHeight = 29;
+					button_bookmark_white_chefsdiarychangefoodfilt.setX(this.leftPos + 81 + guiTools$xOffset);
+					button_bookmark_white_chefsdiarychangefoodfilt.setY(this.topPos + 86 + guiTools$yOffset);
+					button_bookmark_white_chefsdiarychangefoodfilt.setWidth(guiTools$visibleWidth);
+					button_bookmark_white_chefsdiarychangefoodfilt.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_bookmark_white_chefsdiarychangefoodfilt.getX() && mouseY >= button_bookmark_white_chefsdiarychangefoodfilt.getY()
+							&& mouseX < button_bookmark_white_chefsdiarychangefoodfilt.getX() + button_bookmark_white_chefsdiarychangefoodfilt.getWidth()
+							&& mouseY < button_bookmark_white_chefsdiarychangefoodfilt.getY() + button_bookmark_white_chefsdiarychangefoodfilt.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$advancedNineSlice(guiGraphics, guiTools$drawTexture, this.leftPos + 81 + guiTools$xOffset, this.topPos + 86 + guiTools$yOffset, guiTools$visibleWidth, guiTools$visibleHeight, 21, 21, 7, 14, 3, 15);
+					}
+				}
+			}
+			guiTools$advancedImage58 : {
+				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 0.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_all.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 16 + guiTools$xOffset, this.topPos + 94 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage59 : {
+				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 1.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlockable.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 39 + guiTools$xOffset, this.topPos + 94 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage60 : {
+				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 2.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_locked.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 62 + guiTools$xOffset, this.topPos + 94 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
+					}
+				}
+			}
+			guiTools$advancedImage61 : {
+				if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 3.0)) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 13;
+					int guiTools$visibleHeight = 13;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/filter_unlocked.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 85 + guiTools$xOffset, this.topPos + 94 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 13, 13);
 					}
 				}
 			}
@@ -3064,11 +3229,11 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(button_itemslot_icon18);
-		enhanced_image_button_bookmark_magenta = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 12, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+		button_bookmark_magenta_chefsdiarychangefoodfilt_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 12, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 0.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(25, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 25, x, y, z);
 					}
@@ -3077,12 +3242,12 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta);
-		enhanced_image_button_bookmark_magenta_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 35, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+		this.addRenderableWidget(button_bookmark_magenta_chefsdiarychangefoodfilt_2);
+		button_bookmark_orange_chefsdiarychangefoodfilt_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 35, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 1.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(26, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 26, x, y, z);
 					}
@@ -3091,12 +3256,12 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy);
-		enhanced_image_button_bookmark_magenta_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 58, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+		this.addRenderableWidget(button_bookmark_orange_chefsdiarychangefoodfilt_2);
+		button_bookmark_blood_chefsdiarychangefoodfilt_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 58, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 2.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(27, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 27, x, y, z);
 					}
@@ -3105,12 +3270,12 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy);
-		enhanced_image_button_bookmark_magenta_copy_copy_copy = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 81, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
+		this.addRenderableWidget(button_bookmark_blood_chefsdiarychangefoodfilt_2);
+		button_bookmark_white_chefsdiarychangefoodfilt_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 81, this.topPos + 86, 21, 21, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;
-					if (true) {
+					if (net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 3.0)) {
 						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(28, x, y, z));
 						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 28, x, y, z);
 					}
@@ -3119,7 +3284,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
 			}
 		};
-		this.addRenderableWidget(enhanced_image_button_bookmark_magenta_copy_copy_copy);
+		this.addRenderableWidget(button_bookmark_white_chefsdiarychangefoodfilt_2);
 		image_bookmark_tier_0 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -167, this.topPos + -40, 13, 11, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_tier.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
@@ -3456,6 +3621,62 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(image_bookmark_tier_9_2);
+		button_bookmark_magenta_chefsdiarychangefoodfilt = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 12, this.topPos + 86, 21, 29, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_magenta.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 0.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(53, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 53, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_magenta_chefsdiarychangefoodfilt);
+		button_bookmark_orange_chefsdiarychangefoodfilt = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 35, this.topPos + 86, 21, 29, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_orange.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 1.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(54, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 54, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_orange_chefsdiarychangefoodfilt);
+		button_bookmark_blood_chefsdiarychangefoodfilt = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 58, this.topPos + 86, 21, 29, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_blood.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 2.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(55, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 55, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_blood_chefsdiarychangefoodfilt);
+		button_bookmark_white_chefsdiarychangefoodfilt = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 81, this.topPos + 86, 21, 29, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_white.png")), e -> {
+					int x = ChefsDiaryFoodTierGUIScreen.this.x;
+					int y = ChefsDiaryFoodTierGUIScreen.this.y;
+					if (net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 3.0)) {
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage(56, x, y, z));
+						net.mcreator.omnichef.network.ChefsDiaryFoodTierGUIButtonMessage.handleButtonAction(entity, 56, x, y, z);
+					}
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_bookmark_white_chefsdiarychangefoodfilt);
 		guiTools$input0 = new net.minecraft.client.gui.components.EditBox(this.font, this.leftPos + -164, this.topPos + 95, 120, 20, net.minecraft.network.chat.Component.literal("input_search")) {
 			@Override
 			public int getInnerWidth() {
@@ -3767,10 +3988,10 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon16;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon17;
 	private net.minecraft.client.gui.components.ImageButton button_itemslot_icon18;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_bookmark_magenta_copy_copy_copy;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_magenta_chefsdiarychangefoodfilt_2;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_orange_chefsdiarychangefoodfilt_2;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_blood_chefsdiarychangefoodfilt_2;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_white_chefsdiarychangefoodfilt_2;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_0;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_1;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_2;
@@ -3795,10 +4016,18 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_7_2;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_8_2;
 	private net.minecraft.client.gui.components.ImageButton image_bookmark_tier_9_2;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_magenta_chefsdiarychangefoodfilt;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_orange_chefsdiarychangefoodfilt;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_blood_chefsdiarychangefoodfilt;
+	private net.minecraft.client.gui.components.ImageButton button_bookmark_white_chefsdiarychangefoodfilt;
 
 	@Override
 	protected void containerTick() {
 		super.containerTick();
+		this.button_bookmark_magenta_chefsdiarychangefoodfilt_2.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 0.0);
+		this.button_bookmark_orange_chefsdiarychangefoodfilt_2.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 1.0);
+		this.button_bookmark_blood_chefsdiarychangefoodfilt_2.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 2.0);
+		this.button_bookmark_white_chefsdiarychangefoodfilt_2.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryFoodFilterProcedure.execute(entity, 3.0);
 		this.image_bookmark_tier_0.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 0.0);
 		this.image_bookmark_tier_1.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 1.0);
 		this.image_bookmark_tier_2.visible = net.mcreator.omnichef.procedures.ShowUnselectedDiaryTierProcedure.execute(entity, 2.0);
@@ -3823,6 +4052,10 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 		this.image_bookmark_tier_7_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 7.0);
 		this.image_bookmark_tier_8_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 8.0);
 		this.image_bookmark_tier_9_2.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryTierProcedure.execute(entity, 9.0);
+		this.button_bookmark_magenta_chefsdiarychangefoodfilt.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 0.0);
+		this.button_bookmark_orange_chefsdiarychangefoodfilt.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 1.0);
+		this.button_bookmark_blood_chefsdiarychangefoodfilt.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 2.0);
+		this.button_bookmark_white_chefsdiarychangefoodfilt.visible = net.mcreator.omnichef.procedures.ShowSelectedDiaryFoodFilterProcedure.execute(entity, 3.0);
 	}
 
 	private static net.minecraft.resources.ResourceLocation guiTools$advancedTexture(String value, net.minecraft.resources.ResourceLocation fallback) {

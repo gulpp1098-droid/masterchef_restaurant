@@ -2573,10 +2573,11 @@
               "variableName": "RestaurantID"
             }
           ],
-          "name": "enhanced_image_button_bookmark_magenta",
+          "name": "button_bookmark_magenta_chefsdiarychangefoodfilt_2",
           "text": "",
           "isUndecorated": true,
           "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 21,
           "height": 21,
           "x": 226,
@@ -2614,10 +2615,11 @@
               "variableName": "RestaurantID"
             }
           ],
-          "name": "enhanced_image_button_bookmark_magenta_copy",
+          "name": "button_bookmark_orange_chefsdiarychangefoodfilt_2",
           "text": "",
           "isUndecorated": true,
           "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 21,
           "height": 21,
           "x": 249,
@@ -2655,10 +2657,11 @@
               "variableName": "RestaurantID"
             }
           ],
-          "name": "enhanced_image_button_bookmark_magenta_copy_copy",
+          "name": "button_bookmark_blood_chefsdiarychangefoodfilt_2",
           "text": "",
           "isUndecorated": true,
           "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 21,
           "height": 21,
           "x": 272,
@@ -2696,10 +2699,11 @@
               "variableName": "RestaurantID"
             }
           ],
-          "name": "enhanced_image_button_bookmark_magenta_copy_copy_copy",
+          "name": "button_bookmark_white_chefsdiarychangefoodfilt_2",
           "text": "",
           "isUndecorated": true,
           "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 21,
           "height": 21,
           "x": 295,
@@ -2708,10 +2712,39 @@
         }
       },
       {
-        "type": "dynamic_image",
+        "type": "advanced_image",
         "data": {
-          "name": "dynamic_image_8",
           "image": "filter_all.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "0.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_all",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 13,
           "height": 13,
           "x": 230,
@@ -2720,10 +2753,39 @@
         }
       },
       {
-        "type": "dynamic_image",
+        "type": "advanced_image",
         "data": {
-          "name": "dynamic_image_8_copy",
           "image": "filter_unlockable.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_unlockable",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 13,
           "height": 13,
           "x": 253,
@@ -2732,10 +2794,39 @@
         }
       },
       {
-        "type": "dynamic_image",
+        "type": "advanced_image",
         "data": {
-          "name": "dynamic_image_8_copy_copy",
           "image": "filter_locked.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_locked",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 13,
           "height": 13,
           "x": 276,
@@ -2744,10 +2835,39 @@
         }
       },
       {
-        "type": "dynamic_image",
+        "type": "advanced_image",
         "data": {
-          "name": "dynamic_image_8_copy_copy_copy",
           "image": "filter_unlocked.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_unlocked",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowUnselectedDiaryFoodFilter",
           "width": 13,
           "height": 13,
           "x": 299,
@@ -4037,6 +4157,338 @@
           "height": 11,
           "x": 41,
           "y": 179,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_magenta.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 3,
+          "rightSlice": 19,
+          "topSlice": 3,
+          "bottomSlice": 15,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "0.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_bookmark_magenta_chefsdiarychangefoodfilt",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 21,
+          "height": 29,
+          "x": 226,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_orange.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 3,
+          "rightSlice": 19,
+          "topSlice": 3,
+          "bottomSlice": 15,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_bookmark_orange_chefsdiarychangefoodfilt",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 21,
+          "height": 29,
+          "x": 249,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_blood.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 3,
+          "bottomSlice": 15,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_bookmark_blood_chefsdiarychangefoodfilt",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 21,
+          "height": 29,
+          "x": 272,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "bookmark_white.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NINE_SLICE",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 21,
+          "textureHeight": 21,
+          "leftSlice": 7,
+          "rightSlice": 14,
+          "topSlice": 3,
+          "bottomSlice": 15,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_bookmark_white_chefsdiarychangefoodfilt",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeFoodFilter",
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 21,
+          "height": 29,
+          "x": 295,
+          "y": 206,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "filter_all.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "0.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_all_2",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 13,
+          "height": 13,
+          "x": 230,
+          "y": 214,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "filter_unlockable.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_unlockable_2",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 13,
+          "height": 13,
+          "x": 253,
+          "y": 214,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "filter_locked.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "2.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_locked_2",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 13,
+          "height": 13,
+          "x": 276,
+          "y": 214,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "filter_unlocked.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 13,
+          "textureHeight": 13,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "filterID",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "3.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "image_filter_unlocked_2",
+          "text": "",
+          "isUndecorated": true,
+          "displayCondition": "ShowSelectedDiaryFoodFilter",
+          "width": 13,
+          "height": 13,
+          "x": 299,
+          "y": 214,
           "locked": false
         }
       }

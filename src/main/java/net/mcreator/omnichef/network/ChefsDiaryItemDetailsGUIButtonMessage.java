@@ -134,6 +134,18 @@ public record ChefsDiaryItemDetailsGUIButtonMessage(int buttonID, int x, int y, 
 			if (buttonID == 27) {
 				net.mcreator.omnichef.procedures.ChefsDiaryOpenRelatedItemProcedure.execute(world, entity, 28.0, 14.0);
 			}
+			if (buttonID == 28) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeDependentFilterProcedure.execute(world, entity, 0.0);
+			}
+			if (buttonID == 29) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeDependentFilterProcedure.execute(world, entity, 1.0);
+			}
+			if (buttonID == 30) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeDependentFilterProcedure.execute(world, entity, 2.0);
+			}
+			if (buttonID == 31) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeDependentFilterProcedure.execute(world, entity, 3.0);
+			}
 		}
 	}
 
