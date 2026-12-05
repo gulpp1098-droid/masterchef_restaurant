@@ -52,7 +52,7 @@
         "type": "advanced_text",
         "data": {
           "name": "label_when_an_icon_appears_abo",
-          "text": "When an icon appears above a guest, they are ready to order. Speaking with them reveals everything they would like to eat.\nOrders can include both dishes and sides, sometimes with multiple portions of the same item.\nAs my restaurant grows, I should be prepared for larger and more demanding orders.",
+          "text": "When an icon appears above a guest, they are ready to order. Speaking with them reveals everything they would like to eat.\nOrders can include dishes, sides and multiple portions of the same item.\nEach guest has their own patience, so serving one does not give the others more time.",
           "color": {
             "value": -12829636,
             "falpha": 0.0
@@ -309,7 +309,7 @@
         "type": "advanced_text",
         "data": {
           "name": "label_keeping_them_happy",
-          "text": "Keeping Them Happy",
+          "text": "Taking Orders",
           "color": {
             "value": -1,
             "falpha": 0.0

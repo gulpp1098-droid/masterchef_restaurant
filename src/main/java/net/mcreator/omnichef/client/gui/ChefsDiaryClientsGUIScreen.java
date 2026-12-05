@@ -168,13 +168,13 @@ public class ChefsDiaryClientsGUIScreen extends AbstractContainerScreen<ChefsDia
 					-145, -87, this.leftPos, this.topPos, 130, 40, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_my_guests_arrive_in_grou", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_when_an_icon_appears_abo",
-					"When an icon appears above a guest, they are ready to order. Speaking with them reveals everything they would like to eat.\nOrders can include both dishes and sides, sometimes with multiple portions of the same item.\nAs my restaurant grows, I should be prepared for larger and more demanding orders."),
+					"When an icon appears above a guest, they are ready to order. Speaking with them reveals everything they would like to eat.\nOrders can include dishes, sides and multiple portions of the same item.\nEach guest has their own patience, so serving one does not give the others more time."),
 					4, -87, this.leftPos, this.topPos, 130, 155, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_when_an_icon_appears_abo", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:label_serving_my_guests", "Serving My Guests"), -145, -98, this.leftPos, this.topPos, 130, 11,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_serving_my_guests", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "§l§n");
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:label_keeping_them_happy", "Keeping Them Happy"), 4, -98, this.leftPos, this.topPos, 130, 11,
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:sized:label_keeping_them_happy", "Taking Orders"), 4, -98, this.leftPos, this.topPos, 130, 11,
 					(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_keeping_them_happy", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "§l§n");
 	}
 

@@ -24,7 +24,7 @@
         "type": "advanced_text",
         "data": {
           "name": "multiline_label_food_is_categoried_into_multiple",
-          "text": "I earn Ingredient EXP while running my restaurant.\nHarvesting crops, fishing and hunting help me discover new ingredients alongside running my restaurant.\nDiscovering more ingredients opens up new culinary possibilities.",
+          "text": "I earn Ingredient EXP by running my restaurant, harvesting crops, fishing and hunting.\nDiscovering new ingredients opens up new culinary possibilities and gives me access to more dishes.",
           "color": {
             "value": -12829636,
             "falpha": 0.0

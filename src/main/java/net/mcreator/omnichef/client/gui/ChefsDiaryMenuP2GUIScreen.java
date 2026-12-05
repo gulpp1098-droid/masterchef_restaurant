@@ -174,8 +174,9 @@ public class ChefsDiaryMenuP2GUIScreen extends AbstractContainerScreen<ChefsDiar
 	@Override
 	protected void renderLabels(GuiGraphics guiGraphics, int mouseX, int mouseY) {
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple",
-					"I earn Ingredient EXP while running my restaurant.\nHarvesting crops, fishing and hunting help me discover new ingredients alongside running my restaurant.\nDiscovering more ingredients opens up new culinary possibilities."),
+			guiTools$renderAdvancedText(guiGraphics, this.font,
+					menu.getMenuState(0, "gui_tools:multiline:multiline_label_food_is_categoried_into_multiple",
+							"I earn Ingredient EXP by running my restaurant, harvesting crops, fishing and hunting.\nDiscovering new ingredients opens up new culinary possibilities and gives me access to more dishes."),
 					-145, -87, this.leftPos, this.topPos, 130, 110, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_food_is_categoried_into_multiple", 3947580.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 0, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_serving_my_guests_well_h",
