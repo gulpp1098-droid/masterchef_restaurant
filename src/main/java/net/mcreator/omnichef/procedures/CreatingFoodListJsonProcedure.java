@@ -3990,8 +3990,9 @@ public class CreatingFoodListJsonProcedure {
 							"minecraft:warped_fungus", "minecraft:crimson_fungus", "minecraft:blaze_powder", "minecraft:nether_star", "minecraft:dragon_egg");
 					final java.util.Set<String> recoveredIntermediateInputs = new java.util.TreeSet<>();
 					final java.util.Map<String, java.util.List<FoodScoreResolver.IndexedRecipe>> evidenceRoutes = new java.util.TreeMap<>();
-					final java.util.Set<String> basicSupplies = java.util.Set.of("minecraft:apple", "minecraft:carrot", "minecraft:potato", "minecraft:wheat", "minecraft:cocoa_beans", "minecraft:brown_mushroom", "minecraft:red_mushroom",
-							"minecraft:chicken", "minecraft:mutton", "minecraft:egg", "minecraft:milk_bucket", "minecraft:sugar_cane");
+					final java.util.Set<String> basicSupplies = java.util.Set.of("minecraft:apple", "minecraft:carrot", "minecraft:potato", "minecraft:wheat", "minecraft:cocoa_beans", "minecraft:chicken", "minecraft:mutton", "minecraft:egg",
+							"minecraft:milk_bucket", "minecraft:sugar_cane");
+					final java.util.Set<String> earliestTierPreferredIngredients = java.util.Set.of("minecraft:dandelion", "minecraft:cocoa_beans", "minecraft:melon_slice");
 					final java.util.Set<String> basicFoods = java.util.Set.of("minecraft:bread", "minecraft:baked_potato", "minecraft:cooked_chicken", "minecraft:cookie");
 					final java.util.Map<String, String> correctedRoles = new java.util.TreeMap<>();
 					final java.util.Set<String> blocked = new java.util.HashSet<>();
@@ -4013,7 +4014,7 @@ public class CreatingFoodListJsonProcedure {
 					final java.util.Set<String> foundationalPromotions = new java.util.HashSet<>();
 					final com.google.gson.JsonObject starterFoodPaths = new com.google.gson.JsonObject();
 					final java.util.Set<String> pantryCompat = java.util.Set.of("herbsandharvest:cinnamon", "herbsandharvest:corn_kernels", "herbsandharvest:pinto_beans", "minecolonies:cornmeal", "minecolonies:creamcheese", "minecolonies:soysauce",
-							"minecolonies:large_milk_bottle", "minecolonies:large_soy_milk_bottle", "productivebees:milk_bottle", "pneumaticcraft:sourdough");
+							"minecolonies:large_milk_bottle", "minecolonies:large_soy_milk_bottle", "productivebees:milk_bottle", "pneumaticcraft:sourdough", "omnichef:oil_sunflower");
 					double foodRankReference = 1.0;
 					SplitTierPlanner planner;
 
@@ -4946,8 +4947,21 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					int ingredientAccessMinimum(String id, int sourceMinimum) {
-						// Vanilla startup profiles: rabbit meat and honey are not initial supply choices.
-						return "minecraft:rabbit".equals(id) || "minecraft:honey_bottle".equals(id) ? Math.max(1, sourceMinimum) : sourceMinimum;
+						// These supplies are intentionally excluded from the initial discovery tier.
+						return java.util.Set.of("minecraft:rabbit", "minecraft:honey_bottle", "minecraft:honeycomb", "minecraft:brown_mushroom", "minecraft:red_mushroom", "minecraft:gold_nugget", "minecraft:gold_ingot").contains(id)
+								? Math.max(1, sourceMinimum)
+								: sourceMinimum;
+					}
+
+					boolean preferEarliestIngredientTier(String id) {
+						// A progression preference, not an acquisition override. Actual access
+						// floors and parent requirements still constrain tier assignment.
+						if (earliestTierPreferredIngredients.contains(id))
+							return true;
+						for (String preferred : earliestTierPreferredIngredients)
+							if (id.equals(aliases.get(preferred)))
+								return true;
+						return false;
 					}
 
 					boolean culinaryIngredient(String id) {
@@ -6248,7 +6262,7 @@ public class CreatingFoodListJsonProcedure {
 							node.priority = old.priority;
 							node.aliasOf = old.aliasOf;
 							node.starterEligible = old.starterEligible;
-							if ("INGREDIENT".equals(kind) && node.priority == 0 && foundationalPromotions.contains(node.id))
+							if ("INGREDIENT".equals(kind) && node.priority == 0 && (foundationalPromotions.contains(node.id) || preferEarliestIngredientTier(node.id)))
 								node.priority = -1;
 							if ("FOOD".equals(kind) && basicFoods.contains(node.id))
 								node.priority = -1;
@@ -6469,11 +6483,11 @@ public class CreatingFoodListJsonProcedure {
 						result.addProperty("schema_version", 7);
 						result.addProperty("catalog_integration_version", 1);
 						result.addProperty("split_generator_version", 38);
-						result.addProperty("split_generator_revision", 8);
+						result.addProperty("split_generator_revision", 10);
 						result.addProperty("mode", "split_catalog");
 						result.addProperty("generated_at_epoch_ms", System.currentTimeMillis());
 						result.addProperty("source_commit", "414d8821558f7de0c22ef0763f16944c5657c59a");
-						result.addProperty("generator_patch", "v38.8");
+						result.addProperty("generator_patch", "v38.10");
 						result.addProperty("recipe_display_schema_version", 1);
 						result.addProperty("tier_count", splitTierCount);
 						result.addProperty("ingredient_tier_count", ingredientTierCount);
@@ -6617,7 +6631,7 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					String summary(com.google.gson.JsonObject database) {
-						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.8\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
+						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.10\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
 						text.append("Ingredient discovery audit: ").append(database.getAsJsonObject("technical").getAsJsonObject("diagnostics").get("ingredient_discovery_audit")).append('\n');
 						text.append("Ingredients: ").append(database.get("ingredient_count")).append(" / tiery: ").append(database.get("ingredient_tier_count")).append('\n');
 						text.append("Food: ").append(database.get("food_count")).append(" / tiery: ").append(database.get("food_tier_count")).append("\n\n");
@@ -11911,7 +11925,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						var lines = new com.google.gson.JsonArray();
 						lines.add("");
-						lines.add("ODNAWIALNOSC ZRODEL v38.8 — filtrowanie zrodel przed koncowym tierowaniem");
+						lines.add("ODNAWIALNOSC ZRODEL v38.10 — filtrowanie zrodel przed koncowym tierowaniem");
 						lines.add("Status analizy: " + result.get("status").getAsString() + "; przebiegi: " + passes + "; wezlow z trasami: " + routedNodes.size());
 						lines.add("Trasy receptur z kompletnymi wejsciami: zbudowane=" + adapterCounts.getOrDefault("recipe_routes_built", 0) + ", niekompletne=" + adapterCounts.getOrDefault("recipe_routes_incomplete", 0)
 								+ ", trasy grafu zastapione=" + adapterCounts.getOrDefault("graph_recipe_routes_replaced", 0) + ", trasy grafu zachowane=" + adapterCounts.getOrDefault("graph_routes_kept", 0));

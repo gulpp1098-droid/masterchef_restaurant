@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.WOOL#0"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.WOOL#0",
+      "Blocks.WOOL#0",
+      "Blocks.WOOL#0",
+      "Blocks.WOOL#0",
+      "CUSTOM:ChefsDiary",
+      "Blocks.WOOL#0",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:ChefsSet.helmet",
+    "name": "chefs_hat_recipe",
+    "namespace": "mod"
+  }
+}

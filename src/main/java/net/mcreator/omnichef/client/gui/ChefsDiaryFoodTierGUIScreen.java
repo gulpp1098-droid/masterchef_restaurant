@@ -2239,7 +2239,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 				if (button_bookmark_purple_chefsdiaryswitchfoodgrou_2.visible) {
 					int guiTools$xOffset = 0;
 					int guiTools$yOffset = 0;
-					int guiTools$visibleWidth = 48;
+					int guiTools$visibleWidth = 47;
 					int guiTools$visibleHeight = 26;
 					button_bookmark_purple_chefsdiaryswitchfoodgrou_2.setX(this.leftPos + -201 + guiTools$xOffset);
 					button_bookmark_purple_chefsdiaryswitchfoodgrou_2.setY(this.topPos + -72 + guiTools$yOffset);
@@ -3478,7 +3478,7 @@ public class ChefsDiaryFoodTierGUIScreen extends AbstractContainerScreen<ChefsDi
 			}
 		};
 		this.addRenderableWidget(button_bookmark_purple_chefsdiaryswitchfoodgrou);
-		button_bookmark_purple_chefsdiaryswitchfoodgrou_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -201, this.topPos + -72, 48, 26, new net.minecraft.client.gui.components.WidgetSprites(
+		button_bookmark_purple_chefsdiaryswitchfoodgrou_2 = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -201, this.topPos + -72, 47, 26, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/bookmark_purple.png")), e -> {
 					int x = ChefsDiaryFoodTierGUIScreen.this.x;
 					int y = ChefsDiaryFoodTierGUIScreen.this.y;

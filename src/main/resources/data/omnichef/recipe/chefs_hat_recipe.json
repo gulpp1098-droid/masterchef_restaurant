@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:white_wool"
+    },
+    "b": {
+      "item": "omnichef:chefs_diary"
+    }
+  },
+  "result": {
+    "id": "omnichef:chefs_set_helmet",
+    "count": 1
+  }
+}

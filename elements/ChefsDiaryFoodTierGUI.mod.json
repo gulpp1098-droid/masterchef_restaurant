@@ -3578,7 +3578,7 @@
           "isUndecorated": true,
           "onClick": "ChefsDiarySwitchFoodGroup",
           "displayCondition": "ShowSelectedDiaryFoodGroup",
-          "width": 48,
+          "width": 47,
           "height": 26,
           "x": 13,
           "y": 48,
