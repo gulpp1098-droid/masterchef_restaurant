@@ -72,6 +72,7 @@ public class OmnichefMod {
 			try (var reader = java.nio.file.Files.newBufferedReader(path, java.nio.charset.StandardCharsets.UTF_8)) {
 				var database = com.google.gson.JsonParser.parseReader(reader).getAsJsonObject();
 				cachedFoodDatabase = database;
+				cachedFoodIndex = null;
 				cachedFoodDatabasePath = path;
 				cachedFoodDatabaseModified = attributes.lastModifiedTime();
 				cachedFoodDatabaseSize = attributes.size();
@@ -87,6 +88,7 @@ public class OmnichefMod {
 
 	public static synchronized void clearFoodDatabaseCache() {
 		cachedFoodDatabase = null;
+		cachedFoodIndex = null;
 		cachedFoodDatabasePath = null;
 		cachedFoodDatabaseModified = null;
 		cachedFoodDatabaseSize = -1;
@@ -95,6 +97,50 @@ public class OmnichefMod {
 	@SubscribeEvent
 	public void onFoodDatabaseServerStopped(net.neoforged.neoforge.event.server.ServerStoppedEvent event) {
 		clearFoodDatabaseCache();
+	}
+
+	private static java.util.Map<String, com.google.gson.JsonObject> cachedFoodIndex;
+
+	public static synchronized com.google.gson.JsonObject getIndexedFoodData(com.google.gson.JsonObject database, String discoveryID) {
+		if (database == null || discoveryID == null) {
+			return new com.google.gson.JsonObject();
+		}
+		boolean useCache = database == cachedFoodDatabase;
+		if (useCache && cachedFoodIndex != null) {
+			var result = cachedFoodIndex.get(discoveryID);
+			return result != null ? result : new com.google.gson.JsonObject();
+		}
+		var index = useCache ? new java.util.HashMap<String, com.google.gson.JsonObject>() : null;
+		for (String groupName : java.util.List.of("ingredients", "foods")) {
+			var group = database.getAsJsonObject(groupName);
+			if (group == null)
+				continue;
+			var tiers = group.getAsJsonObject("tiers");
+			if (tiers == null)
+				continue;
+			int tierCount = group.get("tier_count").getAsInt();
+			for (int i = 0; i < tierCount; i++) {
+				var items = tiers.getAsJsonArray(Integer.toString(i));
+				if (items == null)
+					continue;
+				for (var element : items) {
+					var food = element.getAsJsonObject();
+					String id = food.get("id").getAsString();
+					if (useCache) {
+						index.putIfAbsent(id, food);
+					} else if (id.equals(discoveryID)) {
+						return food;
+					}
+				}
+			}
+		}
+		if (useCache) {
+			cachedFoodIndex = index;
+			LOGGER.info("FoodDatabase index created: {} entries", index.size());
+			var result = index.get(discoveryID);
+			return result != null ? result : new com.google.gson.JsonObject();
+		}
+		return new com.google.gson.JsonObject();
 	}
 
 	// End of user code block mod methods
