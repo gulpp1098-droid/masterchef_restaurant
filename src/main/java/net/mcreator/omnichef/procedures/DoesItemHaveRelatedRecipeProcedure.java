@@ -26,7 +26,7 @@ public class DoesItemHaveRelatedRecipeProcedure {
 		}
 		targetNode = recipeNodes.get(targetID).getAsJsonObject();
 		kind = targetNode.get("kind").getAsString();
-		selectedID = GetFoodDiscoveryIDProcedure.execute(databaseObj, dependencyID);
+		selectedID = dependencyID;
 		if ((targetID).equals(selectedID)) {
 			return false;
 		}
@@ -54,7 +54,7 @@ public class DoesItemHaveRelatedRecipeProcedure {
 				alternatives = GetIngredientsAlternativesFromSlotProcedure.execute(ingredientSlots, slotIndex);
 				alternativeIndex = 0;
 				for (int _i3 = 0; _i3 < (int) alternatives.size(); _i3++) {
-					if ((selectedID).equals(GetFoodDiscoveryIDProcedure.execute(databaseObj, alternatives.get((int) alternativeIndex).getAsString()))) {
+					if ((selectedID).equals(alternatives.get((int) alternativeIndex).getAsString())) {
 						return true;
 					}
 					alternativeIndex = alternativeIndex + 1;

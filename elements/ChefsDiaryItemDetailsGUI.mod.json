@@ -420,42 +420,30 @@
         }
       },
       {
-        "type": "sized_text_label",
+        "type": "advanced_text",
         "data": {
-          "name": "sized_text_label_text_label_copy_copy_copy",
-          "text": "Requirements",
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "fontScale": 100,
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
-          "width": 120,
-          "height": 10,
-          "x": 73,
-          "y": 50,
-          "locked": false
-        }
-      },
-      {
-        "type": "sized_text_label",
-        "data": {
-          "name": "sized_text_label_text_label",
+          "name": "label_item_name",
           "text": "Item name",
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
-          "overflowMode": "VISIBLE",
+          "wordWrap": false,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "ELLIPSIS",
           "tooltipWhenTruncated": false,
-          "width": 120,
+          "multilineStateKey": false,
+          "width": 98,
           "height": 10,
           "x": 101,
-          "y": 22,
+          "y": 30,
           "locked": false
         }
       },
@@ -472,10 +460,10 @@
           "fontScale": 100,
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "width": 120,
+          "width": 98,
           "height": 10,
           "x": 101,
-          "y": 31,
+          "y": 39,
           "locked": false
         }
       },
@@ -542,8 +530,8 @@
           "tooltipWhenTruncated": false,
           "width": 120,
           "height": 10,
-          "x": 101,
-          "y": 40,
+          "x": 72,
+          "y": 50,
           "locked": false
         }
       },
@@ -2772,6 +2760,116 @@
           "height": 13,
           "x": 299,
           "y": 214,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "small_arrow_right.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 12,
+          "textureHeight": 12,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "direction",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_small_arrow_right_2",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeVariant",
+          "width": 12,
+          "height": 12,
+          "x": 166,
+          "y": 20,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "small_arrow_left.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": true,
+          "fontScale": 100,
+          "textureWidth": 12,
+          "textureHeight": 12,
+          "leftSlice": 4,
+          "rightSlice": 8,
+          "topSlice": 4,
+          "bottomSlice": 8,
+          "clickParameters": [
+            {
+              "name": "direction",
+              "type": "NUMBER",
+              "source": "CONSTANT",
+              "constantValue": "-1.0",
+              "variableName": "RestaurantID"
+            }
+          ],
+          "name": "button_small_arrow_left_2",
+          "text": "",
+          "isUndecorated": true,
+          "onClick": "ChefsDiaryChangeVariant",
+          "width": 12,
+          "height": 12,
+          "x": 102,
+          "y": 20,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_variant_page",
+          "text": "variant page",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "ELLIPSIS",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 43,
+          "height": 9,
+          "x": 119,
+          "y": 21,
           "locked": false
         }
       }

@@ -31,7 +31,7 @@ public class ChefsDiaryOpenRelatedItemProcedure {
 				databaseObject = ReadFoodDatabaseProcedure.execute(world);
 				itemData = GetDiaryItemDataProcedure.execute(databaseObject, selectedID);
 				if (itemData.has("id")) {
-					if (maskedDisplayID >= 10 && maskedDisplayID <= 14) {
+					if (normalDisplayID >= 10 && normalDisplayID <= 14) {
 						{
 							OmnichefModVariables.PlayerVariables _vars = entity.getData(OmnichefModVariables.PLAYER_VARIABLES);
 							_vars.DiaryRelatedSourceID = entity.getData(OmnichefModVariables.PLAYER_VARIABLES).DiarySelectedItem;

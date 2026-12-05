@@ -146,6 +146,12 @@ public record ChefsDiaryItemDetailsGUIButtonMessage(int buttonID, int x, int y, 
 			if (buttonID == 31) {
 				net.mcreator.omnichef.procedures.ChefsDiaryChangeDependentFilterProcedure.execute(world, entity, 3.0);
 			}
+			if (buttonID == 32) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeVariantProcedure.execute(world, entity, 1.0);
+			}
+			if (buttonID == 33) {
+				net.mcreator.omnichef.procedures.ChefsDiaryChangeVariantProcedure.execute(world, entity, -1.0);
+			}
 		}
 	}
 

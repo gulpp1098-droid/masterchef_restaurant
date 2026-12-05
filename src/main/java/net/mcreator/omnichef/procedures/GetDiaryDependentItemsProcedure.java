@@ -33,7 +33,7 @@ public class GetDiaryDependentItemsProcedure {
 		diagnostics = technical.get("diagnostics").getAsJsonObject();
 		intermediateCandidates = diagnostics.get("preparation_intermediates").getAsJsonArray();
 		rootID = GetFoodDiscoveryIDProcedure.execute(databaseObj, selectedID);
-		dependencyIDs.add(rootID);
+		dependencyIDs.add(selectedID);
 		while (sourceIndex < dependencyIDs.size()) {
 			sourceID = dependencyIDs.get((int) sourceIndex).getAsString();
 			intermediateIndex = 0;
@@ -48,7 +48,7 @@ public class GetDiaryDependentItemsProcedure {
 					knownIndex = knownIndex + 1;
 				}
 				if (!alreadyIncluded) {
-					if (DoesItemDependOnProcedure.execute(databaseObj, sourceID, intermediateID)) {
+					if (DoesItemHaveRelatedRecipeProcedure.execute(databaseObj, sourceID, intermediateID)) {
 						dependencyIDs.add(intermediateID);
 					}
 				}
