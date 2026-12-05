@@ -9,9 +9,19 @@ public class GetDiaryItemDataProcedure {
 		com.google.gson.JsonObject recipeNodes = new com.google.gson.JsonObject();
 		com.google.gson.JsonObject node = new com.google.gson.JsonObject();
 		com.google.gson.JsonObject databaseObj = new com.google.gson.JsonObject();
+		com.google.gson.JsonArray recipes = new com.google.gson.JsonArray();
 		databaseObj = databaseObject;
 		foodObject = GetFoodDataFromIDProcedure.execute(databaseObj, foodID);
 		if (foodObject.has("id")) {
+			if (!(foodObject.get("id").getAsString()).equals(foodID)) {
+				foodObject = foodObject;
+				technical = databaseObj.get("technical").getAsJsonObject();
+				recipeNodes = technical.get("recipe_nodes").getAsJsonObject();
+				node = recipeNodes.get(foodID).getAsJsonObject();
+				recipes = node.get("recipes").getAsJsonArray();
+				foodObject.add("recipes", recipes);
+				foodObject.addProperty("id", foodID);
+			}
 			return foodObject;
 		}
 		technical = databaseObj.get("technical").getAsJsonObject();
