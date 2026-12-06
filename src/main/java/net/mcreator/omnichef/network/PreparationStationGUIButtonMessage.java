@@ -49,7 +49,7 @@ public record PreparationStationGUIButtonMessage(int buttonID, int x, int y, int
 
 		guiTools$enhancedImageButton : {
 			if (buttonID == 0) {
-				net.mcreator.omnichef.procedures.PrepareDishButtonClickedProcedure.execute(world, x, y, z);
+				net.mcreator.omnichef.procedures.PrepareDishButtonClickedProcedure.execute(world, x, y, z, entity);
 			}
 		}
 	}

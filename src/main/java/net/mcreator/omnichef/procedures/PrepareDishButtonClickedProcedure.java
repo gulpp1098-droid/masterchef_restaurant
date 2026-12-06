@@ -1,5 +1,6 @@
 package net.mcreator.omnichef.procedures;
 
+import net.neoforged.neoforge.items.ItemHandlerHelper;
 import net.neoforged.neoforge.items.IItemHandlerModifiable;
 import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.common.extensions.ILevelExtension;
@@ -9,6 +10,8 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.BlockPos;
@@ -16,7 +19,9 @@ import net.minecraft.core.BlockPos;
 import net.mcreator.omnichef.init.OmnichefModItems;
 
 public class PrepareDishButtonClickedProcedure {
-	public static void execute(LevelAccessor world, double x, double y, double z) {
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
+			return;
 		com.google.gson.JsonObject database = new com.google.gson.JsonObject();
 		com.google.gson.JsonObject foodData = new com.google.gson.JsonObject();
 		com.google.gson.JsonArray foodArray = new com.google.gson.JsonArray();
@@ -27,9 +32,11 @@ public class PrepareDishButtonClickedProcedure {
 		double slotIndex = 0;
 		double foodIndex = 0;
 		double mergedAmount = 0;
+		double inventorySlot = 0;
 		boolean valid = false;
 		boolean hadFood = false;
 		boolean foodFound = false;
+		boolean hasInventorySpace = false;
 		if (!world.isClientSide()) {
 			database = ReadFoodDatabaseProcedure.execute(world);
 			valid = true;
@@ -77,10 +84,25 @@ public class PrepareDishButtonClickedProcedure {
 						final String _tagValue = ("" + foodAmountArray);
 						CustomData.update(DataComponents.CUSTOM_DATA, preparedDish, tag -> tag.putString(_tagName, _tagValue));
 					}
-					if (world instanceof ILevelExtension _ext && _ext.getCapability(Capabilities.ItemHandler.BLOCK, BlockPos.containing(x, y, z), null) instanceof IItemHandlerModifiable _itemHandlerModifiable) {
-						ItemStack _setstack = preparedDish.copy();
-						_setstack.setCount(1);
-						_itemHandlerModifiable.setStackInSlot(6, _setstack);
+					for (int _i1 = 0; _i1 < 36; _i1++) {
+						if ((entity.getCapability(Capabilities.ItemHandler.ENTITY, null) instanceof IItemHandlerModifiable _modHandler22 ? _modHandler22.getStackInSlot((int) inventorySlot).copy() : ItemStack.EMPTY).getItem() == Blocks.AIR.asItem()) {
+							hasInventorySpace = true;
+							break;
+						}
+						inventorySlot = inventorySlot + 1;
+					}
+					if (hasInventorySpace) {
+						if (entity instanceof Player _player) {
+							ItemStack _setstack = preparedDish.copy();
+							_setstack.setCount(1);
+							ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+						}
+					} else {
+						if (world instanceof ILevelExtension _ext && _ext.getCapability(Capabilities.ItemHandler.BLOCK, BlockPos.containing(x, y, z), null) instanceof IItemHandlerModifiable _itemHandlerModifiable) {
+							ItemStack _setstack = preparedDish.copy();
+							_setstack.setCount(1);
+							_itemHandlerModifiable.setStackInSlot(6, _setstack);
+						}
 					}
 					slotIndex = 0;
 					for (int _i1 = 0; _i1 < 6; _i1++) {
