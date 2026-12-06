@@ -13,23 +13,6 @@
       {
         "type": "label",
         "data": {
-          "name": "label_new_recipe_unlocked",
-          "text": {
-            "fixedValue": "New recipe unlocked!!!"
-          },
-          "color": {
-            "value": -256,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "x": 167,
-          "y": 45,
-          "locked": false
-        }
-      },
-      {
-        "type": "label",
-        "data": {
           "name": "label_pick_one_of_cards_to_unlock_new",
           "text": {
             "fixedValue": "Pick one of cards to unlock new recipe!"
@@ -41,72 +24,6 @@
           "hasShadow": false,
           "x": 124,
           "y": 60,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_tier_nrfood_name",
-          "text": "Tier Nr\nFood Name",
-          "color": {
-            "value": -1,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "fontScale": 100,
-          "textProcedure": "Card1InfoReturn",
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
-          "alignment": "CENTER",
-          "width": 54,
-          "height": 22,
-          "x": 86,
-          "y": 158,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_tier_nrfood_name_copy",
-          "text": "Tier Nr\nFood Name",
-          "color": {
-            "value": -1,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "fontScale": 100,
-          "textProcedure": "Card2InfoReturn",
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
-          "alignment": "CENTER",
-          "width": 54,
-          "height": 22,
-          "x": 196,
-          "y": 158,
-          "locked": false
-        }
-      },
-      {
-        "type": "multiline_label",
-        "data": {
-          "name": "multiline_label_tier_nrfood_name_copy_2",
-          "text": "Tier Nr\nFood Name",
-          "color": {
-            "value": -1,
-            "falpha": 0.0
-          },
-          "hasShadow": false,
-          "fontScale": 100,
-          "textProcedure": "Card3InfoReturn",
-          "overflowMode": "VISIBLE",
-          "tooltipWhenTruncated": false,
-          "alignment": "CENTER",
-          "width": 54,
-          "height": 22,
-          "x": 306,
-          "y": 158,
           "locked": false
         }
       },
@@ -249,23 +166,147 @@
         }
       },
       {
-        "type": "multiline_label",
+        "type": "advanced_text",
         "data": {
-          "name": "multiline_label_your_chosen_dish_may_appear_on_f",
+          "name": "label_your_chosen_dish_may_app",
           "text": "Your chosen dish may appear on future menus. Pick something you can obtain or prepare.",
           "color": {
             "value": -1,
             "falpha": 0.0
           },
           "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
           "fontScale": 100,
+          "textProcedure": "CardDiscoveryDescription",
+          "wordWrap": true,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
           "overflowMode": "VISIBLE",
           "tooltipWhenTruncated": false,
-          "alignment": "CENTER",
+          "multilineStateKey": true,
           "width": 261,
           "height": 24,
           "x": 97,
-          "y": 189,
+          "y": 201,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_card1inforeturn",
+          "text": "Tier Nr\nFood Name\nRelateds: 32\nUnlocks: 5",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "textProcedure": "Card1InfoReturn",
+          "wordWrap": true,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": false,
+          "multilineStateKey": true,
+          "width": 78,
+          "height": 22,
+          "x": 74,
+          "y": 158,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_card2inforeturn",
+          "text": "Tier Nr\nFood Name\nRelateds: 32\nUnlocks: 5",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "textProcedure": "Card1InfoReturn",
+          "wordWrap": true,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": false,
+          "multilineStateKey": true,
+          "width": 78,
+          "height": 22,
+          "x": 184,
+          "y": 158,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_card3inforeturn",
+          "text": "Tier Nr\nFood Name\nRelateds: 32\nUnlocks: 5",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "textProcedure": "Card1InfoReturn",
+          "wordWrap": true,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": false,
+          "multilineStateKey": true,
+          "width": 78,
+          "height": 22,
+          "x": 294,
+          "y": 158,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_new_discovery_carddiscoverytitle",
+          "text": "NEW DISCOVERY!",
+          "color": {
+            "value": -205,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "textProcedure": "CardDiscoveryTitle",
+          "wordWrap": true,
+          "alignment": "CENTER",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 179,
+          "height": 13,
+          "x": 140,
+          "y": 47,
           "locked": false
         }
       }
