@@ -48,21 +48,23 @@ public record TradeBoardGUIButtonMessage(int buttonID, int x, int y, int z) impl
 			return;
 
 		guiTools$enhancedImageButton : {
-			if (buttonID == 1) {
+			if (buttonID == 0) {
 				net.mcreator.omnichef.procedures.SelectTradeBoardOffer1Procedure.execute(world, entity);
 			}
-			if (buttonID == 2) {
+			if (buttonID == 1) {
 				net.mcreator.omnichef.procedures.SelectTradeBoardOffer2Procedure.execute(world, entity);
 			}
-			if (buttonID == 3) {
+			if (buttonID == 2) {
 				net.mcreator.omnichef.procedures.SelectTradeBoardOffer3Procedure.execute(world, entity);
 			}
-			if (buttonID == 4) {
+			if (buttonID == 3) {
 				net.mcreator.omnichef.procedures.SelectTradeBoardOffer4Procedure.execute(world, entity);
 			}
-			if (buttonID == 5) {
+			if (buttonID == 4) {
 				net.mcreator.omnichef.procedures.SelectTradeBoardOffer5Procedure.execute(world, entity);
 			}
+		}
+		guiTools$advancedButtons : {
 		}
 	}
 

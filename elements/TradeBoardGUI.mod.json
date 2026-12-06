@@ -23,18 +23,27 @@
         }
       },
       {
-        "type": "enhanced_image_button",
+        "type": "advanced_image",
         "data": {
           "image": "trade_board_sign.png",
           "hoveredImage": "",
           "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
           "textColor": {
             "value": -1,
             "falpha": 0.0
           },
           "textShadow": false,
           "fontScale": 125,
-          "togglePressedTexture": false,
+          "textureWidth": 110,
+          "textureHeight": 27,
+          "leftSlice": 36,
+          "rightSlice": 73,
+          "topSlice": 9,
+          "bottomSlice": 18,
+          "clickParameters": [],
           "name": "enhanced_image_button_trade_board_sign",
           "text": "Trade Board",
           "isUndecorated": true,
@@ -380,7 +389,7 @@
         "type": "dynamic_image",
         "data": {
           "name": "dynamic_image_3",
-          "image": "itemslot_icon.png",
+          "image": "plateslot_icon.png",
           "width": 18,
           "height": 18,
           "x": 27,
@@ -392,11 +401,43 @@
         "type": "dynamic_image",
         "data": {
           "name": "dynamic_image_4",
-          "image": "itemslot_icon.png",
+          "image": "plateslot_icon.png",
           "width": 18,
           "height": 18,
           "x": 90,
           "y": 113,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "preparation_station_button.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 56,
+          "textureHeight": 18,
+          "leftSlice": 18,
+          "rightSlice": 37,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [],
+          "name": "button_preparation_station_butt",
+          "text": "TRADE",
+          "isUndecorated": true,
+          "width": 56,
+          "height": 18,
+          "x": 39,
+          "y": 142,
           "locked": false
         }
       }

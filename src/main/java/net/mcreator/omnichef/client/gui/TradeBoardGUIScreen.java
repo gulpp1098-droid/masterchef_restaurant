@@ -139,26 +139,28 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
 					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + -13 + guiTools$xOffset, this.topPos + -3 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 203, 155);
 			}
-			if (enhanced_image_button_trade_board_sign.visible) {
-				net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/trade_board_sign.png");
-				net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
-				net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
-				boolean guiTools$mouseOverButton = mouseX >= enhanced_image_button_trade_board_sign.getX() && mouseY >= enhanced_image_button_trade_board_sign.getY() && mouseX < enhanced_image_button_trade_board_sign.getX() + 110
-						&& mouseY < enhanced_image_button_trade_board_sign.getY() + 27;
-				boolean guiTools$mousePressed = guiTools$mouseOverButton
-						&& org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
-				net.minecraft.resources.ResourceLocation buttonTexture = guiTools$mousePressed ? guiTools$pressedTexture : guiTools$mouseOverButton ? guiTools$hoveredTexture : guiTools$normalTexture;
-				guiTools$alphaBlit(guiGraphics, buttonTexture, enhanced_image_button_trade_board_sign.getX(), enhanced_image_button_trade_board_sign.getY(), 0, 0, 110, 27, 110, 27);
-				String guiTools$buttonText = "Trade Board";
-				if (!guiTools$buttonText.isEmpty()) {
-					guiGraphics.pose().pushPose();
-					try {
-						guiGraphics.pose().translate(enhanced_image_button_trade_board_sign.getX() + 110 / 2.0, enhanced_image_button_trade_board_sign.getY() + 27 / 2.0, 0);
-						guiGraphics.pose().scale(1.25f, 1.25f, 1.0f);
-						guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
-								-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
-					} finally {
-						guiGraphics.pose().popPose();
+			guiTools$advancedImage0 : {
+				if (true) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 110;
+					int guiTools$visibleHeight = 27;
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/trade_board_sign.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + 34 + guiTools$xOffset, this.topPos + 2 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 110, 27);
+					}
+					String guiTools$buttonText = "Trade Board";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + 34 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 2 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.25f, 1.25f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
 					}
 				}
 			}
@@ -422,7 +424,7 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 				int guiTools$yOffset = 0;
 				int guiTools$visibleWidth = 18;
 				int guiTools$visibleHeight = 18;
-				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"));
+				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/plateslot_icon.png"));
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
 					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + -99 + guiTools$xOffset, this.topPos + 110 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 18, 18);
 			}
@@ -431,9 +433,44 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 				int guiTools$yOffset = 0;
 				int guiTools$visibleWidth = 18;
 				int guiTools$visibleHeight = 18;
-				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/itemslot_icon.png"));
+				net.minecraft.resources.ResourceLocation guiTools$image = guiTools$dynamicTexture("", net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/plateslot_icon.png"));
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
 					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + -36 + guiTools$xOffset, this.topPos + 110 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 18, 18);
+			}
+			guiTools$advancedImage1 : {
+				if (button_preparation_station_butt.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 56;
+					int guiTools$visibleHeight = 18;
+					button_preparation_station_butt.setX(this.leftPos + -87 + guiTools$xOffset);
+					button_preparation_station_butt.setY(this.topPos + 139 + guiTools$yOffset);
+					button_preparation_station_butt.setWidth(guiTools$visibleWidth);
+					button_preparation_station_butt.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/preparation_station_button.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_preparation_station_butt.getX() && mouseY >= button_preparation_station_butt.getY() && mouseX < button_preparation_station_butt.getX() + button_preparation_station_butt.getWidth()
+							&& mouseY < button_preparation_station_butt.getY() + button_preparation_station_butt.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -87 + guiTools$xOffset, this.topPos + 139 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 56, 18);
+					}
+					String guiTools$buttonText = "TRADE";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -87 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 139 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(1.0f, 1.0f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
 			}
 		}
 	}
@@ -454,22 +491,13 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 	@Override
 	public void init() {
 		super.init();
-		enhanced_image_button_trade_board_sign = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 34, this.topPos + 2, 110, 27, new net.minecraft.client.gui.components.WidgetSprites(
-				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/trade_board_sign.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/trade_board_sign.png")), e -> {
-				}) {
-			@Override
-			public void renderWidget(net.minecraft.client.gui.GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
-				// Rendered manually in the ordered GUI layer block.
-			}
-		};
-		this.addRenderableWidget(enhanced_image_button_trade_board_sign);
 		enhanced_image_button_note_1_icon = new net.minecraft.client.gui.components.ImageButton(this.leftPos + 3, this.topPos + 35, 53, 45, new net.minecraft.client.gui.components.WidgetSprites(
 				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/note_1_icon.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/note_1_icon.png")), e -> {
 					int x = TradeBoardGUIScreen.this.x;
 					int y = TradeBoardGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(1, x, y, z));
-						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 1, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(0, x, y, z));
+						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 0, x, y, z);
 					}
 				}) {
 			@Override
@@ -483,8 +511,8 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 					int x = TradeBoardGUIScreen.this.x;
 					int y = TradeBoardGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(2, x, y, z));
-						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 2, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(1, x, y, z));
+						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 1, x, y, z);
 					}
 				}) {
 			@Override
@@ -498,8 +526,8 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 					int x = TradeBoardGUIScreen.this.x;
 					int y = TradeBoardGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(3, x, y, z));
-						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 3, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(2, x, y, z));
+						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 2, x, y, z);
 					}
 				}) {
 			@Override
@@ -513,8 +541,8 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 					int x = TradeBoardGUIScreen.this.x;
 					int y = TradeBoardGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(4, x, y, z));
-						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 4, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(3, x, y, z));
+						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 3, x, y, z);
 					}
 				}) {
 			@Override
@@ -528,8 +556,8 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 					int x = TradeBoardGUIScreen.this.x;
 					int y = TradeBoardGUIScreen.this.y;
 					if (true) {
-						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(5, x, y, z));
-						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 5, x, y, z);
+						net.neoforged.neoforge.network.PacketDistributor.sendToServer(new net.mcreator.omnichef.network.TradeBoardGUIButtonMessage(4, x, y, z));
+						net.mcreator.omnichef.network.TradeBoardGUIButtonMessage.handleButtonAction(entity, 4, x, y, z);
 					}
 				}) {
 			@Override
@@ -538,10 +566,19 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 			}
 		};
 		this.addRenderableWidget(enhanced_image_button_note_5_icon);
+		button_preparation_station_butt = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -87, this.topPos + 139, 56, 18, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/preparation_station_button.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/preparation_station_button.png")), e -> {
+					int x = TradeBoardGUIScreen.this.x;
+					int y = TradeBoardGUIScreen.this.y;
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_preparation_station_butt);
 	}
 
 	private static final boolean guiTools$enhancedImageButton = true;
-	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_trade_board_sign;
 	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_note_1_icon;
 	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_note_2_icon;
 	private net.minecraft.client.gui.components.ImageButton enhanced_image_button_note_3_icon;
@@ -578,6 +615,28 @@ public class TradeBoardGUIScreen extends AbstractContainerScreen<TradeBoardGUIMe
 				texture = texture.substring(1);
 			if (texture.startsWith("textures/screens/"))
 				texture = texture.substring("textures/screens/".length());
+			if (!texture.endsWith(".png"))
+				texture += ".png";
+			return net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("omnichef", "textures/screens/" + texture);
+		} catch (RuntimeException ignored) {
+			return fallback;
+		}
+	}
+
+	private static final boolean guiTools$advancedButtons = true;
+	private net.minecraft.client.gui.components.ImageButton button_preparation_station_butt;
+
+	private static net.minecraft.resources.ResourceLocation guiTools$advancedTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
+		if (value == null || value.isBlank())
+			return fallback;
+		try {
+			String texture = value.trim().replace('\\', '/');
+			if (texture.indexOf(':') >= 0)
+				return net.minecraft.resources.ResourceLocation.parse(texture);
+			while (texture.startsWith("/"))
+				texture = texture.substring(1);
+			if (texture.startsWith("textures/screens/"))
+				texture = texture.substring(17);
 			if (!texture.endsWith(".png"))
 				texture += ".png";
 			return net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("omnichef", "textures/screens/" + texture);

@@ -49,7 +49,7 @@ public class AddIngredientActionExpProcedure {
 			} else if (categoryUsed >= 15) {
 				multiplier = 0.5;
 			}
-			grantedExp = Math.min(amount + multiplier, Math.max(0, 50 - bonusUsed));
+			grantedExp = Math.min(amount * multiplier, Math.max(0, 50 - bonusUsed));
 			if (grantedExp > 0 && pendingUnlocks < 5) {
 				if (newDay) {
 					ModifyRestaurantNumberParameterProcedure.execute(0, restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
