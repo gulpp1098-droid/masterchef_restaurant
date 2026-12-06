@@ -101,6 +101,8 @@ public class OpenRestaurantButtonProcedure {
 													}
 													ModifyRestaurantNumberParameterProcedure.execute(Math.floor(world.dayTime() / 24000d), index, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,
 															OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "last_day_open");
+													ModifyRestaurantNumberParameterProcedure.execute(0, index, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,
+															OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "ingredient_passive_used");
 													ModifyRestaurantLogicParameterProcedure.execute(true, index, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,
 															OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "open");
 													ModifyRestaurantNumberParameterProcedure.execute(world.dayTime() % 24000 + 8000, index, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,

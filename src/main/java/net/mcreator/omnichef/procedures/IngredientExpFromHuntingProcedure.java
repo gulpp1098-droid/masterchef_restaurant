@@ -35,7 +35,7 @@ public class IngredientExpFromHuntingProcedure {
 		if (!world.isClientSide()) {
 			if (sourceentity instanceof ServerPlayer && IsUserRestaurantOwnerProcedure.execute(world, sourceentity)) {
 				if (entity instanceof Animal) {
-					AddIngredientActionExpProcedure.execute(world, 1, sourceentity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
+					AddIngredientActionExpProcedure.execute(world, 1, sourceentity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID, "hunting");
 				}
 			}
 		}

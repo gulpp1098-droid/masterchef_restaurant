@@ -48,7 +48,7 @@ public class IngredientExpFromRightClickHarvestProcedure {
 									if (getIntFromBlockState((world.getBlockState(BlockPos.containing(x, y, z))), "age") >= 0) {
 										if (getIntFromBlockState((world.getBlockState(BlockPos.containing(x, y, z))),
 												"age") < (blockstate.getBlock().getStateDefinition().getProperty("age") instanceof IntegerProperty _max17 ? _max17.getPossibleValues().stream().max(Integer::compareTo).get() : -1)) {
-											AddIngredientActionExpProcedure.execute(world, 1, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
+											AddIngredientActionExpProcedure.execute(world, 1, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID, "farming");
 										}
 									}
 								}

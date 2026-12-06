@@ -28,7 +28,7 @@ public class IngredientExpFromFishingProcedure {
 			return;
 		if (!world.isClientSide()) {
 			if (IsUserRestaurantOwnerProcedure.execute(world, entity)) {
-				AddIngredientActionExpProcedure.execute(world, 1, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
+				AddIngredientActionExpProcedure.execute(world, 1, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID, "fishing");
 			}
 		}
 	}

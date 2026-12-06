@@ -12889,6 +12889,10 @@
             "type": "number"
           },
           {
+            "name": "category",
+            "type": "string"
+          },
+          {
             "name": "world",
             "type": "world"
           }

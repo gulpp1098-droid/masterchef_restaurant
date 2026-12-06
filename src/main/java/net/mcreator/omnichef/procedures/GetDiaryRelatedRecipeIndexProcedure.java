@@ -26,7 +26,7 @@ public class GetDiaryRelatedRecipeIndexProcedure {
 					alternatives = GetIngredientsAlternativesFromSlotProcedure.execute(ingredientSlots, slotIndex);
 					alternativeIndex = 0;
 					for (int _i3 = 0; _i3 < (int) alternatives.size(); _i3++) {
-						if ((recipes.get((int) alternativeIndex).getAsString()).equals(sourceID)) {
+						if ((alternatives.get((int) alternativeIndex).getAsString()).equals(sourceID)) {
 							return recipeIndex;
 						}
 						alternativeIndex = alternativeIndex + 1;

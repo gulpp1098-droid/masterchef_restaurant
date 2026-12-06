@@ -38,7 +38,7 @@ public class IngredientExpFromHarvestProcedure {
 				if (blockstate.is(BlockTags.create(ResourceLocation.parse("minecraft:crops")))) {
 					if (getIntFromBlockState(blockstate, "age") >= 0) {
 						if (getIntFromBlockState(blockstate, "age") >= (blockstate.getBlock().getStateDefinition().getProperty("age") instanceof IntegerProperty _max8 ? _max8.getPossibleValues().stream().max(Integer::compareTo).get() : -1)) {
-							AddIngredientActionExpProcedure.execute(world, 1, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
+							AddIngredientActionExpProcedure.execute(world, 1, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID, "farming");
 						}
 					}
 				}
