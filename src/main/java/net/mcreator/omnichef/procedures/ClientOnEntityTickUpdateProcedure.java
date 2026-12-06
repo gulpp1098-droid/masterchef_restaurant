@@ -95,7 +95,7 @@ public class ClientOnEntityTickUpdateProcedure {
 							EntityStaysOnTableProcedure.execute(world, entity);
 							OrderWaitingProcedure.execute(world, entity);
 						}
-						if (world.dayTime() % 100 == 0) {
+						if (world.dayTime() % 20 == 0) {
 							ClientStuckStateProcedure.execute(world, x, y, z, entity);
 						}
 					}

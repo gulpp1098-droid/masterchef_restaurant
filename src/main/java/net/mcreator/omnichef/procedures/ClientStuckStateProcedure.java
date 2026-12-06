@@ -48,19 +48,20 @@ public class ClientStuckStateProcedure {
 			if ((client.getPersistentData().getString("state")).equals("restaurant_go") || (client.getPersistentData().getString("state")).equals("queue_move") || (client.getPersistentData().getString("state")).equals("table_go")
 					|| (client.getPersistentData().getString("state")).equals("find_chair")) {
 				if (client.getPersistentData().getDouble("stuckCounter") >= 0) {
+					if (!client.getPersistentData().getBoolean("alertSent")) {
+						if (!(client.getPersistentData().getString("stuckLastState")).equals(client.getPersistentData().getString("state"))
+								|| new Vec3((client.getPersistentData().getDouble("stuckLastX")), 0, (client.getPersistentData().getDouble("stuckLastZ"))).distanceTo(new Vec3((client.getX()), 0, (client.getZ()))) >= 0.3) {
+							client.getPersistentData().putDouble("stuckCounter", 10);
+						}
+						client.getPersistentData().putDouble("stuckLastX", (client.getX()));
+						client.getPersistentData().putDouble("stuckLastZ", (client.getZ()));
+						client.getPersistentData().putString("stuckLastState", (client.getPersistentData().getString("state")));
+					}
 					if (client.getPersistentData().getDouble("stuckCounter") > 0) {
 						client.getPersistentData().putDouble("stuckCounter", (client.getPersistentData().getDouble("stuckCounter") - 0.5));
 					} else if (client.getPersistentData().getDouble("stuckCounter") <= 0) {
 						restaurantIndex = RestaurantIndexSearchByIDProcedure.execute(world, client.getPersistentData().getDouble("RestaurantID"));
 						if (!client.getPersistentData().getBoolean("alertSent")) {
-							ownerString = GetRestaurantStringParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,
-									OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "owner");
-							if ((world instanceof ServerLevel _level12 ? getEntityFromUUID(_level12, ownerString) : null) != null) {
-								if ((world instanceof ServerLevel _level18 ? getEntityFromUUID(_level18, ownerString) : null) instanceof Player _player19 && !_player19.level().isClientSide())
-									_player19.displayClientMessage(Component.literal(("A customer appears to be stuck at: " + (int) x + ", " + (int) y + ", " + (int) z + ". Please check the area.")).withStyle(ChatFormatting.YELLOW), false);
-							}
-							if (client instanceof LivingEntity _entity && !_entity.level().isClientSide())
-								_entity.addEffect(new MobEffectInstance(MobEffects.GLOWING, 300, 1));
 							client.getPersistentData().putBoolean("alertSent", true);
 							client.getPersistentData().putDouble("stuckCounter", 10);
 							if (client.getPersistentData().getBoolean("leader") && (client.getPersistentData().getString("state")).equals("restaurant_go")) {
@@ -150,13 +151,22 @@ public class ClientStuckStateProcedure {
 										}
 									}
 									if (!keepGoing) {
+										ownerString = GetRestaurantStringParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,
+												OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "owner");
+										if ((world instanceof ServerLevel _level74 ? getEntityFromUUID(_level74, ownerString) : null) != null) {
+											if ((world instanceof ServerLevel _level80 ? getEntityFromUUID(_level80, ownerString) : null) instanceof Player _player81 && !_player81.level().isClientSide())
+												_player81.displayClientMessage(Component.literal(("A customer appears to be stuck at: " + (int) x + ", " + (int) y + ", " + (int) z + ". Please check the area.")).withStyle(ChatFormatting.YELLOW),
+														false);
+										}
+										if (client instanceof LivingEntity _entity && !_entity.level().isClientSide())
+											_entity.addEffect(new MobEffectInstance(MobEffects.GLOWING, 300, 1));
 										if (!(client instanceof CriticEntity)) {
 											ClientExpPayProcedure.execute(entity);
 										}
 										ClientBeginLeavingProcedure.execute(world, entity);
 									}
 								} else {
-									leader = world instanceof ServerLevel _level70 ? getEntityFromUUID(_level70, (client.getPersistentData().getString("leaderUUID"))) : null;
+									leader = world instanceof ServerLevel _level85 ? getEntityFromUUID(_level85, (client.getPersistentData().getString("leaderUUID"))) : null;
 									if (leader != null) {
 										client.stopRiding();
 										{
