@@ -76,14 +76,14 @@ public class FillCardsPickGUIProcedure {
 				CustomData.update(DataComponents.CUSTOM_DATA, card1, tag -> tag.putDouble(_tagName, _tagValue));
 			}
 			if ((entity.getData(OmnichefModVariables.PLAYER_VARIABLES).FoodUnlockGroup).equals("INGREDIENT")) {
-				cardsStats = GetIngredientCardStatsProcedure.execute(availableInputs, discoveredItems, databaseObject, foodStage, "Food1");
+				cardsStats = GetIngredientCardStatsProcedure.execute(availableInputs, discoveredItems, databaseObject, foodStage, Food1);
 				{
 					final String _tagName = "RelatedCount";
 					final double _tagValue = cardsStats.get("related").getAsDouble();
 					CustomData.update(DataComponents.CUSTOM_DATA, card1, tag -> tag.putDouble(_tagName, _tagValue));
 				}
 				{
-					final String _tagName = "nlocksCount";
+					final String _tagName = "UnlocksCount";
 					final double _tagValue = cardsStats.get("unlocks").getAsDouble();
 					CustomData.update(DataComponents.CUSTOM_DATA, card1, tag -> tag.putDouble(_tagName, _tagValue));
 				}
@@ -108,14 +108,14 @@ public class FillCardsPickGUIProcedure {
 				CustomData.update(DataComponents.CUSTOM_DATA, card2, tag -> tag.putDouble(_tagName, _tagValue));
 			}
 			if ((entity.getData(OmnichefModVariables.PLAYER_VARIABLES).FoodUnlockGroup).equals("INGREDIENT")) {
-				cardsStats = GetIngredientCardStatsProcedure.execute(availableInputs, discoveredItems, databaseObject, foodStage, "Food2");
+				cardsStats = GetIngredientCardStatsProcedure.execute(availableInputs, discoveredItems, databaseObject, foodStage, Food2);
 				{
 					final String _tagName = "RelatedCount";
 					final double _tagValue = cardsStats.get("related").getAsDouble();
 					CustomData.update(DataComponents.CUSTOM_DATA, card2, tag -> tag.putDouble(_tagName, _tagValue));
 				}
 				{
-					final String _tagName = "nlocksCount";
+					final String _tagName = "UnlocksCount";
 					final double _tagValue = cardsStats.get("unlocks").getAsDouble();
 					CustomData.update(DataComponents.CUSTOM_DATA, card2, tag -> tag.putDouble(_tagName, _tagValue));
 				}
@@ -140,14 +140,14 @@ public class FillCardsPickGUIProcedure {
 				CustomData.update(DataComponents.CUSTOM_DATA, card3, tag -> tag.putDouble(_tagName, _tagValue));
 			}
 			if ((entity.getData(OmnichefModVariables.PLAYER_VARIABLES).FoodUnlockGroup).equals("INGREDIENT")) {
-				cardsStats = GetIngredientCardStatsProcedure.execute(availableInputs, discoveredItems, databaseObject, foodStage, "Food3");
+				cardsStats = GetIngredientCardStatsProcedure.execute(availableInputs, discoveredItems, databaseObject, foodStage, Food3);
 				{
 					final String _tagName = "RelatedCount";
 					final double _tagValue = cardsStats.get("related").getAsDouble();
 					CustomData.update(DataComponents.CUSTOM_DATA, card3, tag -> tag.putDouble(_tagName, _tagValue));
 				}
 				{
-					final String _tagName = "nlocksCount";
+					final String _tagName = "UnlocksCount";
 					final double _tagValue = cardsStats.get("unlocks").getAsDouble();
 					CustomData.update(DataComponents.CUSTOM_DATA, card3, tag -> tag.putDouble(_tagName, _tagValue));
 				}

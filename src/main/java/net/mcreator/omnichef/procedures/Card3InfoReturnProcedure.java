@@ -18,7 +18,7 @@ public class Card3InfoReturnProcedure {
 		card = (entity instanceof Player _guiToolsDisplayPlayer0 && _guiToolsDisplayPlayer0.containerMenu instanceof OmnichefModMenus.MenuAccessor _guiToolsDisplayMenu0
 				? _guiToolsDisplayMenu0.getMenuState(3, Integer.toString(2), ItemStack.EMPTY)
 				: ItemStack.EMPTY).copy();
-		if ((Food3RewardReturnProcedure.execute(entity)).equals("")) {
+		if ((Food3NameReturnProcedure.execute(entity)).equals("")) {
 			return "";
 		}
 		cardInfo = "Tier " + new java.text.DecimalFormat("0").format(card.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDouble("RecipeTier")) + "\n" + Food3NameReturnProcedure.execute(entity);

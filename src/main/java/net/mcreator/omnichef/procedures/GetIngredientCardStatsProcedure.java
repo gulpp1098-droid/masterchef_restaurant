@@ -26,8 +26,8 @@ public class GetIngredientCardStatsProcedure {
 						unlocksCount = unlocksCount + 1;
 					}
 				}
-				index = index + 1;
 			}
+			index = index + 1;
 		}
 		result.addProperty("related", relatedCount);
 		result.addProperty("unlocks", unlocksCount);
