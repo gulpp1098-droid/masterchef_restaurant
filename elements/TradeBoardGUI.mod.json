@@ -200,7 +200,6 @@
             "fixedValue": false
           },
           "dropItemsWhenNotBound": true,
-          "onSlotChanged": "TradeBoardInputChanged",
           "x": 27,
           "y": 113,
           "locked": false
@@ -434,6 +433,7 @@
           "name": "button_preparation_station_butt",
           "text": "TRADE",
           "isUndecorated": true,
+          "onClick": "TryExecuteTradeBoardOffer",
           "width": 56,
           "height": 18,
           "x": 39,

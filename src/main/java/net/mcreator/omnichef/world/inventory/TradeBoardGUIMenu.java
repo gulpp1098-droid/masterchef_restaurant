@@ -1,6 +1,5 @@
 package net.mcreator.omnichef.world.inventory;
 
-import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.items.wrapper.InvWrapper;
 import net.neoforged.neoforge.items.SlotItemHandler;
 import net.neoforged.neoforge.items.ItemStackHandler;
@@ -26,7 +25,6 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.omnichef.procedures.FillTradeBoardGUIProcedure;
-import net.mcreator.omnichef.network.TradeBoardGUISlotMessage;
 import net.mcreator.omnichef.init.OmnichefModMenus;
 
 import java.util.function.Supplier;
@@ -100,12 +98,6 @@ public class TradeBoardGUIMenu extends AbstractContainerMenu implements Omnichef
 			private final int slot = 0;
 			private int x = TradeBoardGUIMenu.this.x;
 			private int y = TradeBoardGUIMenu.this.y;
-
-			@Override
-			public void setChanged() {
-				super.setChanged();
-				slotChanged(0, 0, 0);
-			}
 		}));
 		this.customSlots.put(1, this.addSlot(new SlotItemHandler(internal, 1, -35, 111) {
 			private final int slot = 1;
@@ -247,13 +239,6 @@ public class TradeBoardGUIMenu extends AbstractContainerMenu implements Omnichef
 						ihm.setStackInSlot(i, ItemStack.EMPTY);
 				}
 			}
-		}
-	}
-
-	private void slotChanged(int slotid, int ctype, int meta) {
-		if (this.world != null && this.world.isClientSide()) {
-			PacketDistributor.sendToServer(new TradeBoardGUISlotMessage(slotid, x, y, z, ctype, meta));
-			TradeBoardGUISlotMessage.handleSlotAction(entity, slotid, ctype, meta, x, y, z);
 		}
 	}
 

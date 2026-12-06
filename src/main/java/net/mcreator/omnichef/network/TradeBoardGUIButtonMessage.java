@@ -65,6 +65,9 @@ public record TradeBoardGUIButtonMessage(int buttonID, int x, int y, int z) impl
 			}
 		}
 		guiTools$advancedButtons : {
+			if (buttonID == 5) {
+				net.mcreator.omnichef.procedures.TryExecuteTradeBoardOfferProcedure.execute(world, entity);
+			}
 		}
 	}
 

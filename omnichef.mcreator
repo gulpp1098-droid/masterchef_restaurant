@@ -11145,7 +11145,6 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/omnichef/network/TradeBoardGUIButtonMessage.java",
-          "src/main/java/net/mcreator/omnichef/network/TradeBoardGUISlotMessage.java",
           "src/main/java/net/mcreator/omnichef/client/gui/TradeBoardGUIScreen.java",
           "src/main/java/net/mcreator/omnichef/world/inventory/TradeBoardGUIMenu.java"
         ]
