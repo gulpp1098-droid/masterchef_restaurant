@@ -193,17 +193,17 @@ public class CardsPickGUIScreen extends AbstractContainerScreen<CardsPickGUIMenu
 		guiGraphics.drawString(this.font, Component.translatable("gui.omnichef.cards_pick_gui.label_pick_one_of_cards_to_unlock_new"), -90, -60, -1, false);
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font,
-					menu.getMenuState(0, "gui_tools:multiline:label_your_chosen_dish_may_app", java.util.Objects.toString(net.mcreator.omnichef.procedures.CardDiscoveryDescriptionProcedure.execute(entity), "")), -117, 81, this.leftPos, this.topPos,
+					menu.getMenuState(0, "gui_tools:multiline:label_your_chosen_dish_may_app", java.util.Objects.toString(net.mcreator.omnichef.procedures.CardDiscoveryDescriptionProcedure.execute(entity), "")), -117, 92, this.leftPos, this.topPos,
 					261, 24, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_your_chosen_dish_may_app", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_card1inforeturn", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card1InfoReturnProcedure.execute(entity), "")), -140, 38,
-					this.leftPos, this.topPos, 78, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_card1inforeturn", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_card1inforeturn", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card1InfoReturnProcedure.execute(entity), "")), -148, 38,
+					this.leftPos, this.topPos, 92, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_card1inforeturn", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_card2inforeturn", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card2InfoReturnProcedure.execute(entity), "")), -30, 38,
-					this.leftPos, this.topPos, 78, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_card2inforeturn", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_card2inforeturn", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card2InfoReturnProcedure.execute(entity), "")), -36, 38,
+					this.leftPos, this.topPos, 92, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_card2inforeturn", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
 		if (true)
-			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_card3inforeturn", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card3InfoReturnProcedure.execute(entity), "")), 80, 38,
-					this.leftPos, this.topPos, 78, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_card3inforeturn", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
+			guiTools$renderAdvancedText(guiGraphics, this.font, menu.getMenuState(0, "gui_tools:multiline:label_card3inforeturn", java.util.Objects.toString(net.mcreator.omnichef.procedures.Card3InfoReturnProcedure.execute(entity), "")), 75, 38,
+					this.leftPos, this.topPos, 92, 22, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:label_card3inforeturn", 16777215.0).intValue() & 0xFFFFFF)), false, 1.0F, true, 0, 2, 0, "");
 		if (true)
 			guiTools$renderAdvancedText(guiGraphics, this.font,
 					menu.getMenuState(0, "gui_tools:sized:label_new_discovery_carddiscoverytitle", java.util.Objects.toString(net.mcreator.omnichef.procedures.CardDiscoveryTitleProcedure.execute(entity), "")), -74, -73, this.leftPos, this.topPos,

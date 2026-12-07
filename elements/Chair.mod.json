@@ -55,7 +55,7 @@
     "creativeTabs": [
       "CUSTOM:MasterChef"
     ],
-    "destroyTool": "Not specified",
+    "destroyTool": "axe",
     "customDrop": "",
     "dropAmount": 1,
     "xpAmountMin": 0,

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "omnichef:service_table",
+    "omnichef:preparation_station",
+    "omnichef:chair",
+    "omnichef:reception",
+    "omnichef:trade_board"
+  ]
+}

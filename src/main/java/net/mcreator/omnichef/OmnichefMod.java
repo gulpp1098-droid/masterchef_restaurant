@@ -48,6 +48,7 @@ public class OmnichefMod {
 		OmnichefModEntities.REGISTRY.register(modEventBus);
 		OmnichefModTabs.REGISTRY.register(modEventBus);
 		OmnichefModVariables.ATTACHMENT_TYPES.register(modEventBus);
+		OmnichefModMobEffects.REGISTRY.register(modEventBus);
 		OmnichefModMenus.REGISTRY.register(modEventBus);
 		OmnichefModParticleTypes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init

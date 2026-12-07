@@ -236,5 +236,7 @@
   "toasts.omnichef.ingredient_discovery.title": "Ingredient Discovery",
   "toasts.omnichef.ingredient_discovery.description": "New ingredient selection available!",
   "toasts.omnichef.food_discovery.title": "Food Discovery",
-  "toasts.omnichef.food_discovery.description": "New food recipe available!"
+  "toasts.omnichef.food_discovery.description": "New food recipe available!",
+  "effect.omnichef.caffeinated": "Caffeinated",
+  "effect.omnichef.drunk": "Drunk"
 }
