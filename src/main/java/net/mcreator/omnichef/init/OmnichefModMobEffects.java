@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.core.registries.Registries;
 
+import net.mcreator.omnichef.potion.SugarRushMobEffect;
 import net.mcreator.omnichef.potion.DrunkMobEffect;
 import net.mcreator.omnichef.potion.CaffeinatedMobEffect;
 import net.mcreator.omnichef.OmnichefMod;
@@ -18,4 +19,5 @@ public class OmnichefModMobEffects {
 	public static final DeferredHolder<MobEffect, MobEffect> CAFFEINATED = REGISTRY.register("caffeinated", CaffeinatedMobEffect::new);
 	public static final DeferredHolder<MobEffect, MobEffect> DRUNK = REGISTRY.register("drunk", DrunkMobEffect::new);
 	public static final DeferredHolder<MobEffect, MobEffect> SUGAR_RUSH = REGISTRY.register("sugar_rush", SugarRushMobEffect::new);
+	public static final DeferredHolder<MobEffect, MobEffect> WELL_FED = REGISTRY.register("well_fed", WellFedMobEffect::new);
 }

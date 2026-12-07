@@ -17820,6 +17820,14 @@
         ]
       },
       "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "WellFedOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "well_fed_on_effect_active_tick",
+      "path": "~/Restaurant Functioning/Effects"
     }
   ],
   "variable_elements": [
