@@ -239,5 +239,6 @@
   "toasts.omnichef.food_discovery.description": "New food recipe available!",
   "effect.omnichef.caffeinated": "Caffeinated",
   "effect.omnichef.drunk": "Drunk",
-  "effect.omnichef.sugar_rush": "Sugar Rush"
+  "effect.omnichef.sugar_rush": "Sugar Rush",
+  "effect.omnichef.well_fed": "Well Fed"
 }

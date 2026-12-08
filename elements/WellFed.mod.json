@@ -14,13 +14,7 @@
     "renderStatusInInventory": true,
     "renderStatusInHUD": true,
     "isCuredbyHoney": false,
-    "modifiers": [
-      {
-        "attribute": "ARMOR",
-        "amount": 0.0,
-        "operation": "ADD_VALUE"
-      }
-    ],
+    "modifiers": [],
     "onActiveTick": "WellFedOnEffectActiveTick"
   }
 }

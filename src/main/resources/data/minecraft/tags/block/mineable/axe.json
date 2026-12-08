@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "omnichef:service_table",
     "omnichef:preparation_station",
-    "omnichef:chair",
+    "omnichef:service_table",
     "omnichef:reception",
+    "omnichef:chair",
     "omnichef:trade_board"
   ]
 }

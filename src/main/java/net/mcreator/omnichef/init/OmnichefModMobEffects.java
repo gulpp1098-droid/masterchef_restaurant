@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.core.registries.Registries;
 
+import net.mcreator.omnichef.potion.WellFedMobEffect;
 import net.mcreator.omnichef.potion.SugarRushMobEffect;
 import net.mcreator.omnichef.potion.DrunkMobEffect;
 import net.mcreator.omnichef.potion.CaffeinatedMobEffect;

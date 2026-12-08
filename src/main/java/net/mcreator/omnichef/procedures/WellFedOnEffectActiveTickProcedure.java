@@ -1,7 +1,13 @@
 package net.mcreator.omnichef.procedures;
 
+import net.minecraft.world.entity.Entity;
+
 public class WellFedOnEffectActiveTickProcedure {
-	public static void execute() {
+	public static void execute(Entity entity) {
+		if (entity == null)
+			return;
+		Entity entityPlayer = null;
+		entityPlayer = entity;
 		if (entity instanceof net.minecraft.world.entity.player.Player player && !player.level().isClientSide() && !player.isCreative() && !player.isSpectator()) {
 			var effect = player.getEffect(net.mcreator.omnichef.init.OmnichefModMobEffects.WELL_FED);
 			if (effect != null) {

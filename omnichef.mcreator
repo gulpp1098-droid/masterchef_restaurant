@@ -17827,6 +17827,30 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "well_fed_on_effect_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/WellFedOnEffectActiveTickProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "WellFed",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "well_fed",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/WellFedMobEffect.java"
+        ]
+      },
       "path": "~/Restaurant Functioning/Effects"
     }
   ],
@@ -18143,19 +18167,15 @@
     }
   ],
   "tag_elements": {
+    "BLOCKS:minecraft:mineable/axe": [
+      "~TradeBoard@CUSTOM:TradeBoard",
+      "~PreparationStation@CUSTOM:PreparationStation",
+      "~Reception@CUSTOM:Reception",
+      "~Chair@CUSTOM:Chair",
+      "~ServiceTable@CUSTOM:ServiceTable"
+    ],
     "ITEMS:minecraft:piglin_loved": [
       "~GoldCoin@CUSTOM:GoldCoin"
-    ],
-    "ITEMS:minecraft:meat": [
-      "~SkewerTropicalFish@CUSTOM:SkewerTropicalFish",
-      "~SkewerRabbit@CUSTOM:SkewerRabbit",
-      "~Skewer@CUSTOM:Skewer",
-      "~ChickenNuggets@CUSTOM:ChickenNuggets",
-      "~Meatballs@CUSTOM:Meatballs",
-      "~Kebab@CUSTOM:Kebab",
-      "~Jerky@CUSTOM:Jerky",
-      "~Hotdog@CUSTOM:Hotdog",
-      "~GlazedChicken@CUSTOM:GlazedChicken"
     ],
     "ITEMS:minecraft:head_armor": [
       "~ChefsSet@CUSTOM:ChefsSet.helmet"
@@ -18169,12 +18189,16 @@
     "ITEMS:minecraft:foot_armor": [
       "~ChefsSet@CUSTOM:ChefsSet.boots"
     ],
-    "BLOCKS:minecraft:mineable/axe": [
-      "~TradeBoard@CUSTOM:TradeBoard",
-      "~Chair@CUSTOM:Chair",
-      "~ServiceTable@CUSTOM:ServiceTable",
-      "~PreparationStation@CUSTOM:PreparationStation",
-      "~Reception@CUSTOM:Reception"
+    "ITEMS:minecraft:meat": [
+      "~SkewerTropicalFish@CUSTOM:SkewerTropicalFish",
+      "~SkewerRabbit@CUSTOM:SkewerRabbit",
+      "~Skewer@CUSTOM:Skewer",
+      "~ChickenNuggets@CUSTOM:ChickenNuggets",
+      "~Meatballs@CUSTOM:Meatballs",
+      "~Kebab@CUSTOM:Kebab",
+      "~Jerky@CUSTOM:Jerky",
+      "~Hotdog@CUSTOM:Hotdog",
+      "~GlazedChicken@CUSTOM:GlazedChicken"
     ]
   },
   "tab_element_order": {},
@@ -18183,7 +18207,7 @@
       "advancements.cooking_time.title": "Cooking Time",
       "advancements.cooking_time.descr": "It is cooking time!",
       "item_group.omnichef.master_chef": "Omnichef",
-      "item.omnichef.spatula_golden": "Spatula Golden",
+      "item.omnichef.spatula_golden": "Golden Spatula",
       "item.omnichef.spatula_golden.description_0": "What is chef without his spatula?",
       "block.omnichef.service_table": "Service Table",
       "block.omnichef.service_table.description_0": "Service Table used to service clients",
@@ -18420,7 +18444,8 @@
       "toasts.omnichef.food_discovery.description": "New food recipe available!",
       "effect.omnichef.caffeinated": "Caffeinated",
       "effect.omnichef.drunk": "Drunk",
-      "effect.omnichef.sugar_rush": "Sugar Rush"
+      "effect.omnichef.sugar_rush": "Sugar Rush",
+      "effect.omnichef.well_fed": "Well Fed"
     }
   },
   "metadata": {
