@@ -3,7 +3,7 @@
     "default": {
       "name": "default",
       "map": {
-        "blade": "knife"
+        "layer0": "knife"
       }
     }
   }

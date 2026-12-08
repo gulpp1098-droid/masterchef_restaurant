@@ -4,7 +4,7 @@
   "base": {
     "parent": "omnichef:custom/knife_grip",
     "textures": {
-      "blade": "omnichef:block/knife",
+      "layer0": "omnichef:block/knife",
       "particle": "omnichef:item/knife"
     }
   },

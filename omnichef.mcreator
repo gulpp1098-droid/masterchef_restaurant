@@ -19203,15 +19203,15 @@
       "~ChefsSet@CUSTOM:ChefsSet.boots"
     ],
     "ITEMS:minecraft:meat": [
-      "~GlazedChicken@CUSTOM:GlazedChicken",
-      "~SkewerRabbit@CUSTOM:SkewerRabbit",
-      "~Kebab@CUSTOM:Kebab",
       "~SkewerTropicalFish@CUSTOM:SkewerTropicalFish",
+      "~SkewerRabbit@CUSTOM:SkewerRabbit",
       "~Skewer@CUSTOM:Skewer",
       "~ChickenNuggets@CUSTOM:ChickenNuggets",
       "~Meatballs@CUSTOM:Meatballs",
+      "~Kebab@CUSTOM:Kebab",
       "~Jerky@CUSTOM:Jerky",
-      "~Hotdog@CUSTOM:Hotdog"
+      "~Hotdog@CUSTOM:Hotdog",
+      "~GlazedChicken@CUSTOM:GlazedChicken"
     ]
   },
   "tab_element_order": {},
