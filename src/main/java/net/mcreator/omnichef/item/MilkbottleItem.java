@@ -9,6 +9,8 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 
+import net.mcreator.omnichef.procedures.MilkbottleConsumedProcedure;
+
 public class MilkbottleItem extends Item {
 	public MilkbottleItem() {
 		super(new Item.Properties().food((new FoodProperties.Builder()).nutrition(0).saturationModifier(0f).alwaysEdible().build()));
@@ -23,6 +25,10 @@ public class MilkbottleItem extends Item {
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
 		ItemStack retval = new ItemStack(Items.GLASS_BOTTLE);
 		super.finishUsingItem(itemstack, world, entity);
+		double x = entity.getX();
+		double y = entity.getY();
+		double z = entity.getZ();
+		MilkbottleConsumedProcedure.execute(entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

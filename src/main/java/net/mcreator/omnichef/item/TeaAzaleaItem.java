@@ -8,6 +8,7 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 
+import net.mcreator.omnichef.procedures.TeaAzaleaConsumedProcedure;
 import net.mcreator.omnichef.init.OmnichefModItems;
 
 public class TeaAzaleaItem extends Item {
@@ -24,6 +25,10 @@ public class TeaAzaleaItem extends Item {
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
 		ItemStack retval = new ItemStack(OmnichefModItems.MUG.get());
 		super.finishUsingItem(itemstack, world, entity);
+		double x = entity.getX();
+		double y = entity.getY();
+		double z = entity.getZ();
+		TeaAzaleaConsumedProcedure.execute(entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

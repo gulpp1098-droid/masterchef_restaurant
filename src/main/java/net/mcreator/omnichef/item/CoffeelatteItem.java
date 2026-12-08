@@ -8,6 +8,7 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 
+import net.mcreator.omnichef.procedures.CoffeelatteConsumedProcedure;
 import net.mcreator.omnichef.init.OmnichefModItems;
 
 public class CoffeelatteItem extends Item {
@@ -24,6 +25,10 @@ public class CoffeelatteItem extends Item {
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
 		ItemStack retval = new ItemStack(OmnichefModItems.MUG.get());
 		super.finishUsingItem(itemstack, world, entity);
+		double x = entity.getX();
+		double y = entity.getY();
+		double z = entity.getZ();
+		CoffeelatteConsumedProcedure.execute(entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

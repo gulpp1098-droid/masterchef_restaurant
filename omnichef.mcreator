@@ -18123,7 +18123,691 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "iron_stomach_on_effect_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/IronStomachOnEffectActiveTickProcedure.java"
+        ]
+      },
       "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "CoffeeConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coffee_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/CoffeeConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "CoffeelatteConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coffeelatte_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/CoffeelatteConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "CoffeeLattePumpkinSpiceConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coffee_latte_pumpkin_spice_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/CoffeeLattePumpkinSpiceConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "WineConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wine_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/WineConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "VodkaConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vodka_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/VodkaConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "CandyHoneycombConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candy_honeycomb_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/CandyHoneycombConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "ShakeBerryConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shake_berry_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/ShakeBerryConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SoupRamenConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soup_ramen_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SoupRamenConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "StuffedPumpkinConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stuffed_pumpkin_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/StuffedPumpkinConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SoupChickenConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soup_chicken_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SoupChickenConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "BreadPumpkinConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bread_pumpkin_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/BreadPumpkinConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SoupPufferfishConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soup_pufferfish_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SoupPufferfishConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "TeaConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tea_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/TeaConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "TeaAzaleaConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tea_azalea_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/TeaAzaleaConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "TeaFlowerConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tea_flower_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/TeaFlowerConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "BurgerdeluxeConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "burgerdeluxe_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/BurgerdeluxeConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "KebabConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kebab_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/KebabConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SkewerRabbitConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "skewer_rabbit_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SkewerRabbitConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SaladAlgeaConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "salad_algea_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SaladAlgeaConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SaladOceanConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "salad_ocean_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SaladOceanConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "HotChocoConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hot_choco_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/HotChocoConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "JuiceAppleConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "juice_apple_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/JuiceAppleConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "JuiceCarrotConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "juice_carrot_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/JuiceCarrotConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SoupCurryConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soup_curry_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SoupCurryConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "OmeletteWarpedConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "omelette_warped_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/OmeletteWarpedConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "JuiceCactusConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "juice_cactus_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/JuiceCactusConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SoupNetherConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soup_nether_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SoupNetherConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "StuffedNautilusConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stuffed_nautilus_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/StuffedNautilusConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "CandychorusConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candychorus_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/CandychorusConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "DonutConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "donut_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/DonutConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "GlazedChickenConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glazed_chicken_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/GlazedChickenConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "IceCreamConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ice_cream_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/IceCreamConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "MilkbottleConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "milkbottle_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/MilkbottleConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "MuffinGlowBerryConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "muffin_glow_berry_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/MuffinGlowBerryConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "SoupTropicalFishConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soup_tropical_fish_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/SoupTropicalFishConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
     }
   ],
   "variable_elements": [
@@ -18462,15 +19146,15 @@
       "~ChefsSet@CUSTOM:ChefsSet.boots"
     ],
     "ITEMS:minecraft:meat": [
-      "~SkewerTropicalFish@CUSTOM:SkewerTropicalFish",
+      "~GlazedChicken@CUSTOM:GlazedChicken",
       "~SkewerRabbit@CUSTOM:SkewerRabbit",
+      "~Kebab@CUSTOM:Kebab",
+      "~SkewerTropicalFish@CUSTOM:SkewerTropicalFish",
       "~Skewer@CUSTOM:Skewer",
       "~ChickenNuggets@CUSTOM:ChickenNuggets",
       "~Meatballs@CUSTOM:Meatballs",
-      "~Kebab@CUSTOM:Kebab",
       "~Jerky@CUSTOM:Jerky",
-      "~Hotdog@CUSTOM:Hotdog",
-      "~GlazedChicken@CUSTOM:GlazedChicken"
+      "~Hotdog@CUSTOM:Hotdog"
     ]
   },
   "tab_element_order": {},

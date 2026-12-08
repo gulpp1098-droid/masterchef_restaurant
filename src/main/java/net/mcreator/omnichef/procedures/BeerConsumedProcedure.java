@@ -6,6 +6,8 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.effect.MobEffectInstance;
 
+import net.mcreator.omnichef.init.OmnichefModMobEffects;
+
 public class BeerConsumedProcedure {
 	public static void execute(LevelAccessor world, Entity entity) {
 		if (entity == null)
@@ -20,7 +22,7 @@ public class BeerConsumedProcedure {
 			}
 			if (Math.random() < 0.2) {
 				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-					_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 200, 0));
+					_entity.addEffect(new MobEffectInstance(OmnichefModMobEffects.DRUNK, 300, 0));
 			}
 		}
 	}

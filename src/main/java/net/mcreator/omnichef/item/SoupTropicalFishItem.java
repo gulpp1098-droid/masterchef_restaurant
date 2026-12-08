@@ -8,6 +8,8 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 
+import net.mcreator.omnichef.procedures.SoupTropicalFishConsumedProcedure;
+
 public class SoupTropicalFishItem extends Item {
 	public SoupTropicalFishItem() {
 		super(new Item.Properties().food((new FoodProperties.Builder()).nutrition(8).saturationModifier(0.7f).build()));
@@ -17,6 +19,10 @@ public class SoupTropicalFishItem extends Item {
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
 		ItemStack retval = new ItemStack(Items.BOWL);
 		super.finishUsingItem(itemstack, world, entity);
+		double x = entity.getX();
+		double y = entity.getY();
+		double z = entity.getZ();
+		SoupTropicalFishConsumedProcedure.execute(entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {
