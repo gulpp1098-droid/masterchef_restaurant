@@ -3,11 +3,12 @@
   "_type": "potioneffect",
   "definition": {
     "effectName": "Caffeinated",
-    "icon": "base",
+    "icon": "caffeinated",
     "color": {
       "value": -12179698,
       "falpha": 0.0
     },
+    "particle": "CUSTOM:CaffeinatedParticle",
     "onAddedSound": "",
     "isInstant": false,
     "mobEffectCategory": "BENEFICIAL",

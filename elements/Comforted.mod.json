@@ -1,0 +1,36 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Comforted",
+    "icon": "comforted",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:ComfortedParticle",
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "BENEFICIAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "FALL_DAMAGE_MULTIPLIER",
+        "amount": -0.25,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "EXPLOSION_KNOCKBACK_RESISTANCE",
+        "amount": -0.25,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "SAFE_FALL_DISTANCE",
+        "amount": 0.15,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      }
+    ]
+  }
+}

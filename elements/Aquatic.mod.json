@@ -1,0 +1,36 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Aquatic",
+    "icon": "aquatic",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:AquaticParticle",
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "BENEFICIAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "SWIM_SPEED",
+        "amount": 0.25,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "OXYGEN_BONUS",
+        "amount": 0.25,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      },
+      {
+        "attribute": "SUBMERGED_MINING_SPEED",
+        "amount": 0.15,
+        "operation": "ADD_MULTIPLIED_TOTAL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_fv": 89,
+  "_type": "particle",
+  "definition": {
+    "texture": "iron_stomach_particle",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 0.2,
+    "height": 0.2,
+    "scale": {
+      "fixedValue": 1.0
+    },
+    "fixedScale": false,
+    "speedFactor": 0.35,
+    "gravity": 0.035,
+    "maxAge": 16,
+    "maxAgeDiff": 3,
+    "angularVelocity": 0.035,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": false,
+    "renderType": "OPAQUE"
+  }
+}

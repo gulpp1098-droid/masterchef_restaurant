@@ -3,11 +3,12 @@
   "_type": "potioneffect",
   "definition": {
     "effectName": "Sugar Rush",
-    "icon": "base",
+    "icon": "sugar_rush",
     "color": {
       "value": -52225,
       "falpha": 0.0
     },
+    "particle": "CUSTOM:SugarRushParticle",
     "onAddedSound": "",
     "isInstant": false,
     "mobEffectCategory": "BENEFICIAL",

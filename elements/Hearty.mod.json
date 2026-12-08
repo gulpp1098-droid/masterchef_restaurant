@@ -1,0 +1,26 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Hearty",
+    "icon": "hearty",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:HeartyParticle",
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "BENEFICIAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "MAX_HEALTH",
+        "amount": 2.0,
+        "operation": "ADD_VALUE"
+      }
+    ]
+  }
+}

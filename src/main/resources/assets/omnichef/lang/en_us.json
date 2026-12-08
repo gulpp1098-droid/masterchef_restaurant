@@ -2,7 +2,7 @@
   "advancements.cooking_time.title": "Cooking Time",
   "advancements.cooking_time.descr": "It is cooking time!",
   "item_group.omnichef.master_chef": "Omnichef",
-  "item.omnichef.spatula_golden": "Spatula Golden",
+  "item.omnichef.spatula_golden": "Golden Spatula",
   "item.omnichef.spatula_golden.description_0": "What is chef without his spatula?",
   "block.omnichef.service_table": "Service Table",
   "block.omnichef.service_table.description_0": "Service Table used to service clients",
@@ -240,5 +240,11 @@
   "effect.omnichef.caffeinated": "Caffeinated",
   "effect.omnichef.drunk": "Drunk",
   "effect.omnichef.sugar_rush": "Sugar Rush",
-  "effect.omnichef.well_fed": "Well Fed"
+  "effect.omnichef.well_fed": "Well Fed",
+  "effect.omnichef.comforted": "Comforted",
+  "effect.omnichef.iron_stomach": "Iron Stomach",
+  "effect.omnichef.focused": "Focused",
+  "effect.omnichef.hearty": "Hearty",
+  "effect.omnichef.lightfooted": "Lightfooted",
+  "effect.omnichef.aquatic": "Aquatic"
 }

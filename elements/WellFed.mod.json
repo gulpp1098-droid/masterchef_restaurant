@@ -3,11 +3,12 @@
   "_type": "potioneffect",
   "definition": {
     "effectName": "Well Fed",
-    "icon": "base",
+    "icon": "well_fed",
     "color": {
       "value": -256,
       "falpha": 0.0
     },
+    "particle": "CUSTOM:WellFedParticle",
     "onAddedSound": "",
     "isInstant": false,
     "mobEffectCategory": "BENEFICIAL",

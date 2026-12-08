@@ -1,0 +1,25 @@
+{
+  "_fv": 89,
+  "_type": "particle",
+  "definition": {
+    "texture": "warmth_particle",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 0.2,
+    "height": 0.2,
+    "scale": {
+      "fixedValue": 0.7
+    },
+    "fixedScale": false,
+    "speedFactor": 0.2,
+    "gravity": -0.024,
+    "maxAge": 23,
+    "maxAgeDiff": 4,
+    "angularVelocity": 0.012,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": true,
+    "renderType": "OPAQUE"
+  }
+}

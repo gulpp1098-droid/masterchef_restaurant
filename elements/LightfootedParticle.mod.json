@@ -1,0 +1,25 @@
+{
+  "_fv": 89,
+  "_type": "particle",
+  "definition": {
+    "texture": "lightfooted_particle",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 0.2,
+    "height": 0.2,
+    "scale": {
+      "fixedValue": 0.8
+    },
+    "fixedScale": false,
+    "speedFactor": 0.65,
+    "gravity": -0.006,
+    "maxAge": 14,
+    "maxAgeDiff": 3,
+    "angularVelocity": -0.035,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": false,
+    "renderType": "OPAQUE"
+  }
+}

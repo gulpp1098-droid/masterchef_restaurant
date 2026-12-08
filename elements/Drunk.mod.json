@@ -3,11 +3,12 @@
   "_type": "potioneffect",
   "definition": {
     "effectName": "Drunk",
-    "icon": "base",
+    "icon": "drunk",
     "color": {
       "value": -10040320,
       "falpha": 0.0
     },
+    "particle": "CUSTOM:DrunkParticle",
     "onAddedSound": "",
     "isInstant": false,
     "mobEffectCategory": "HARMFUL",

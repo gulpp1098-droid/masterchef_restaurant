@@ -17852,6 +17852,251 @@
         ]
       },
       "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "AquaticParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aquatic_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/aquatic_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/AquaticParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "CaffeinatedParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "caffeinated_particle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/client/particle/CaffeinatedParticleParticle.java",
+          "src/main/resources/assets/omnichef/particles/caffeinated_particle.json"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "ComfortedParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "comforted_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/comforted_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/ComfortedParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "DrunkParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "drunk_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/drunk_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/DrunkParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "FocusedParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "focused_particle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/client/particle/FocusedParticleParticle.java",
+          "src/main/resources/assets/omnichef/particles/focused_particle.json"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "HeartyParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hearty_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/hearty_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/HeartyParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "IronStomachParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_stomach_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/iron_stomach_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/IronStomachParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "LightfootedParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lightfooted_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/lightfooted_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/LightfootedParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "SugarRushParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sugar_rush_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/sugar_rush_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/SugarRushParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "WarmthParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "warmth_particle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/client/particle/WarmthParticleParticle.java",
+          "src/main/resources/assets/omnichef/particles/warmth_particle.json"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "WellFedParticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "well_fed_particle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/omnichef/particles/well_fed_particle.json",
+          "src/main/java/net/mcreator/omnichef/client/particle/WellFedParticleParticle.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Particles"
+    },
+    {
+      "name": "Comforted",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "comforted",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/ComfortedMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "IronStomach",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_stomach",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/IronStomachMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "Focused",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "focused",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/FocusedMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "Hearty",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hearty",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/HeartyMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "Lightfooted",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lightfooted",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/LightfootedMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "Aquatic",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aquatic",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/AquaticMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "Warmth",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "warmth",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/potion/WarmthMobEffect.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
     }
   ],
   "variable_elements": [
@@ -18445,7 +18690,14 @@
       "effect.omnichef.caffeinated": "Caffeinated",
       "effect.omnichef.drunk": "Drunk",
       "effect.omnichef.sugar_rush": "Sugar Rush",
-      "effect.omnichef.well_fed": "Well Fed"
+      "effect.omnichef.well_fed": "Well Fed",
+      "effect.omnichef.comforted": "Comforted",
+      "effect.omnichef.iron_stomach": "Iron Stomach",
+      "effect.omnichef.focused": "Focused",
+      "effect.omnichef.hearty": "Hearty",
+      "effect.omnichef.lightfooted": "Lightfooted",
+      "effect.omnichef.aquatic": "Aquatic",
+      "effect.omnichef.warmth": "Warmth"
     }
   },
   "metadata": {
