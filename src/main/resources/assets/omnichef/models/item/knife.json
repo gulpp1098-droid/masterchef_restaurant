@@ -1,6 +1,31 @@
 {
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "omnichef:item/knife"
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "omnichef:custom/knife_grip",
+    "textures": {
+      "blade": "omnichef:block/knife",
+      "particle": "omnichef:item/knife"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "omnichef:item/knife"
+      }
+    },
+    "fixed": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "omnichef:item/knife"
+      }
+    },
+    "ground": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "omnichef:item/knife"
+      }
+    }
   }
 }
