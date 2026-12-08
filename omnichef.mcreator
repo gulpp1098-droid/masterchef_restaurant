@@ -18808,6 +18808,63 @@
         ]
       },
       "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "JellyChorusConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jelly_chorus_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/JellyChorusConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "ChorusFoodConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_food_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/ChorusFoodConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
+    },
+    {
+      "name": "IceCreamChorusConsumed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ice_cream_chorus_consumed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/IceCreamChorusConsumedProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Items/Food"
     }
   ],
   "variable_elements": [

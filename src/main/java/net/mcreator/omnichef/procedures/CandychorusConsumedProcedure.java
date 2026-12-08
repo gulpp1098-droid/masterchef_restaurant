@@ -12,5 +12,6 @@ public class CandychorusConsumedProcedure {
 			return;
 		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 			_entity.addEffect(new MobEffectInstance(OmnichefModMobEffects.SUGAR_RUSH, 900, 0));
+		ChorusFoodConsumedProcedure.execute(entity);
 	}
 }
