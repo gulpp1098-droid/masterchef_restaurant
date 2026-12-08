@@ -18,7 +18,7 @@
     "modifiers": [
       {
         "attribute": "MAX_HEALTH",
-        "amount": 2.0,
+        "amount": 4.0,
         "operation": "ADD_VALUE"
       }
     ]

@@ -18097,6 +18097,33 @@
         ]
       },
       "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "WarmthOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "warmth_on_effect_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/WarmthOnEffectActiveTickProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Effects"
+    },
+    {
+      "name": "IronStomachOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_stomach_on_effect_active_tick",
+      "path": "~/Restaurant Functioning/Effects"
     }
   ],
   "variable_elements": [

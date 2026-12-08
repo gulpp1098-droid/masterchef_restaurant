@@ -23,7 +23,7 @@
       },
       {
         "attribute": "EXPLOSION_KNOCKBACK_RESISTANCE",
-        "amount": -0.25,
+        "amount": 0.25,
         "operation": "ADD_MULTIPLIED_TOTAL"
       },
       {

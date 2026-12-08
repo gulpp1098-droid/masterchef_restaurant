@@ -16,7 +16,7 @@ public class ComfortedMobEffect extends MobEffect {
 	public ComfortedMobEffect() {
 		super(MobEffectCategory.BENEFICIAL, -1);
 		this.addAttributeModifier(Attributes.FALL_DAMAGE_MULTIPLIER, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.comforted_0"), -0.25, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
-		this.addAttributeModifier(Attributes.EXPLOSION_KNOCKBACK_RESISTANCE, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.comforted_1"), -0.25, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
+		this.addAttributeModifier(Attributes.EXPLOSION_KNOCKBACK_RESISTANCE, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.comforted_1"), 0.25, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 		this.addAttributeModifier(Attributes.SAFE_FALL_DISTANCE, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.comforted_2"), 0.15, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 	}
 

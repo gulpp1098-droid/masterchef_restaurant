@@ -16,7 +16,7 @@ public class SugarRushMobEffect extends MobEffect {
 	public SugarRushMobEffect() {
 		super(MobEffectCategory.BENEFICIAL, -52225);
 		this.addAttributeModifier(Attributes.JUMP_STRENGTH, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.sugar_rush_0"), 0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
-		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.sugar_rush_1"), 0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
+		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.sugar_rush_1"), 0.2, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 		this.addAttributeModifier(Attributes.MINING_EFFICIENCY, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.sugar_rush_2"), 0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 	}
 

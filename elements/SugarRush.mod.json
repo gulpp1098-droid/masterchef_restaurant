@@ -23,7 +23,7 @@
       },
       {
         "attribute": "MOVEMENT_SPEED",
-        "amount": 0.1,
+        "amount": 0.2,
         "operation": "ADD_MULTIPLIED_TOTAL"
       },
       {

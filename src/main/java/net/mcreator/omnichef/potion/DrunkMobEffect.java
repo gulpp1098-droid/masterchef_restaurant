@@ -17,7 +17,7 @@ public class DrunkMobEffect extends MobEffect {
 		super(MobEffectCategory.HARMFUL, -10040320);
 		this.addAttributeModifier(Attributes.ATTACK_SPEED, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.drunk_0"), -0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 		this.addAttributeModifier(Attributes.GRAVITY, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.drunk_1"), 0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
-		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.drunk_2"), -0.1, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
+		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.drunk_2"), -0.15, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 	}
 
 	@Override

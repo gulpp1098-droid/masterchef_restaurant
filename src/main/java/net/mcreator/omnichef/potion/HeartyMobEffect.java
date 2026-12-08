@@ -15,7 +15,7 @@ import net.mcreator.omnichef.OmnichefMod;
 public class HeartyMobEffect extends MobEffect {
 	public HeartyMobEffect() {
 		super(MobEffectCategory.BENEFICIAL, -1);
-		this.addAttributeModifier(Attributes.MAX_HEALTH, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.hearty_0"), 2, AttributeModifier.Operation.ADD_VALUE);
+		this.addAttributeModifier(Attributes.MAX_HEALTH, ResourceLocation.fromNamespaceAndPath(OmnichefMod.MODID, "effect.hearty_0"), 4, AttributeModifier.Operation.ADD_VALUE);
 	}
 
 	@Override
