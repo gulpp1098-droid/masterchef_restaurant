@@ -39,9 +39,9 @@ public class FocusedParticleParticle extends TextureSheetParticle {
 		this.lifetime = 14;
 		this.gravity = 0f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.1;
-		this.yd = vy * 0.1;
-		this.zd = vz * 0.1;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.pickSprite(spriteSet);
 	}
 

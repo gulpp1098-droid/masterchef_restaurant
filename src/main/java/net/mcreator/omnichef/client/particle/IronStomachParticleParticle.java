@@ -40,9 +40,9 @@ public class IronStomachParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 16 + (this.random.nextInt(6) - 3));
 		this.gravity = 0.035f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.35;
-		this.yd = vy * 0.35;
-		this.zd = vz * 0.35;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.angularVelocity = 0.035f;
 		this.angularAcceleration = 0f;
 		this.pickSprite(spriteSet);

@@ -41,9 +41,9 @@ public class LightfootedParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 14 + (this.random.nextInt(6) - 3));
 		this.gravity = -0.006f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.65;
-		this.yd = vy * 0.65;
-		this.zd = vz * 0.65;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.angularVelocity = -0.035f;
 		this.angularAcceleration = 0f;
 		this.pickSprite(spriteSet);

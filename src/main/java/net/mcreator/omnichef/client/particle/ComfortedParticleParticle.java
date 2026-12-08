@@ -41,9 +41,9 @@ public class ComfortedParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 28 + (this.random.nextInt(10) - 5));
 		this.gravity = -0.009f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.2;
-		this.yd = vy * 0.2;
-		this.zd = vz * 0.2;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.angularVelocity = 0.008f;
 		this.angularAcceleration = 0f;
 		this.pickSprite(spriteSet);

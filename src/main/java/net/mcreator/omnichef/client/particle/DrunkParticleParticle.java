@@ -41,9 +41,9 @@ public class DrunkParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 24 + (this.random.nextInt(10) - 5));
 		this.gravity = -0.012f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.45;
-		this.yd = vy * 0.45;
-		this.zd = vz * 0.45;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.angularVelocity = 0.1f;
 		this.angularAcceleration = 0f;
 		this.pickSprite(spriteSet);

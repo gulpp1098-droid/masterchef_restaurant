@@ -39,9 +39,9 @@ public class AquaticParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 23 + (this.random.nextInt(8) - 4));
 		this.gravity = -0.035f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.25;
-		this.yd = vy * 0.25;
-		this.zd = vz * 0.25;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.pickSprite(spriteSet);
 	}
 

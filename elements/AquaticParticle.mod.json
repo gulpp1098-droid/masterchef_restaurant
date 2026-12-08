@@ -11,7 +11,7 @@
       "fixedValue": 0.7
     },
     "fixedScale": false,
-    "speedFactor": 0.25,
+    "speedFactor": 0.0,
     "gravity": -0.035,
     "maxAge": 23,
     "maxAgeDiff": 4,

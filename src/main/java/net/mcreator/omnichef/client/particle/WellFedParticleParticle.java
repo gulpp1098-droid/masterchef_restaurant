@@ -39,9 +39,9 @@ public class WellFedParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 21 + (this.random.nextInt(6) - 3));
 		this.gravity = -0.014f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.25;
-		this.yd = vy * 0.25;
-		this.zd = vz * 0.25;
+		this.xd = vx * 0;
+		this.yd = vy * 0;
+		this.zd = vz * 0;
 		this.pickSprite(spriteSet);
 	}
 

@@ -40,9 +40,9 @@ public class CaffeinatedParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 12 + (this.random.nextInt(4) - 2));
 		this.gravity = -0.02f;
 		this.hasPhysics = true;
-		this.xd = vx * 0.85;
-		this.yd = vy * 0.85;
-		this.zd = vz * 0.85;
+		this.xd = vx * 0.02;
+		this.yd = vy * 0.02;
+		this.zd = vz * 0.02;
 		this.angularVelocity = 0.04f;
 		this.angularAcceleration = 0f;
 		this.pickSprite(spriteSet);

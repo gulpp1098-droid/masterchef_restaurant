@@ -23,6 +23,8 @@ public class BeerConsumedProcedure {
 			if (Math.random() < 0.2) {
 				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 					_entity.addEffect(new MobEffectInstance(OmnichefModMobEffects.DRUNK, 300, 0));
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 200, 0));
 			}
 		}
 	}

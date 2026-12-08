@@ -25,6 +25,8 @@ public class VodkaConsumedProcedure {
 			if (Math.random() < 0.35) {
 				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 					_entity.addEffect(new MobEffectInstance(OmnichefModMobEffects.DRUNK, 500, 1));
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 250, 0));
 			}
 		}
 	}

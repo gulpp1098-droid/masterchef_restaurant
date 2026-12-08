@@ -41,9 +41,9 @@ public class SugarRushParticleParticle extends TextureSheetParticle {
 		this.lifetime = (int) Math.max(1, 10 + (this.random.nextInt(4) - 2));
 		this.gravity = 0.012f;
 		this.hasPhysics = true;
-		this.xd = vx * 1.2;
-		this.yd = vy * 1.2;
-		this.zd = vz * 1.2;
+		this.xd = vx * 0.02;
+		this.yd = vy * 0.02;
+		this.zd = vz * 0.02;
 		this.angularVelocity = 0.08f;
 		this.angularAcceleration = 0f;
 		this.pickSprite(spriteSet);

@@ -18153,7 +18153,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/CoffeeConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "CoffeelatteConsumed",
@@ -18172,7 +18172,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/CoffeelatteConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "CoffeeLattePumpkinSpiceConsumed",
@@ -18191,7 +18191,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/CoffeeLattePumpkinSpiceConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "WineConsumed",
@@ -18214,7 +18214,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/WineConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "VodkaConsumed",
@@ -18237,7 +18237,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/VodkaConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "CandyHoneycombConsumed",
@@ -18256,7 +18256,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/CandyHoneycombConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "ShakeBerryConsumed",
@@ -18275,7 +18275,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/ShakeBerryConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SoupRamenConsumed",
@@ -18294,7 +18294,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SoupRamenConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "StuffedPumpkinConsumed",
@@ -18313,7 +18313,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/StuffedPumpkinConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SoupChickenConsumed",
@@ -18332,7 +18332,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SoupChickenConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "BreadPumpkinConsumed",
@@ -18351,7 +18351,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/BreadPumpkinConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SoupPufferfishConsumed",
@@ -18370,7 +18370,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SoupPufferfishConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "TeaConsumed",
@@ -18389,7 +18389,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/TeaConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "TeaAzaleaConsumed",
@@ -18408,7 +18408,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/TeaAzaleaConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "TeaFlowerConsumed",
@@ -18427,7 +18427,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/TeaFlowerConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "BurgerdeluxeConsumed",
@@ -18446,7 +18446,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/BurgerdeluxeConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "KebabConsumed",
@@ -18465,7 +18465,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/KebabConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SkewerRabbitConsumed",
@@ -18484,7 +18484,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SkewerRabbitConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SaladAlgeaConsumed",
@@ -18503,7 +18503,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SaladAlgeaConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SaladOceanConsumed",
@@ -18522,7 +18522,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SaladOceanConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "HotChocoConsumed",
@@ -18541,7 +18541,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/HotChocoConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "JuiceAppleConsumed",
@@ -18560,7 +18560,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/JuiceAppleConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "JuiceCarrotConsumed",
@@ -18579,7 +18579,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/JuiceCarrotConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SoupCurryConsumed",
@@ -18598,7 +18598,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SoupCurryConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "OmeletteWarpedConsumed",
@@ -18617,7 +18617,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/OmeletteWarpedConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "JuiceCactusConsumed",
@@ -18636,7 +18636,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/JuiceCactusConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SoupNetherConsumed",
@@ -18655,7 +18655,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SoupNetherConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "StuffedNautilusConsumed",
@@ -18674,7 +18674,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/StuffedNautilusConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "CandychorusConsumed",
@@ -18693,7 +18693,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/CandychorusConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "DonutConsumed",
@@ -18712,7 +18712,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/DonutConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "GlazedChickenConsumed",
@@ -18731,7 +18731,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/GlazedChickenConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "IceCreamConsumed",
@@ -18750,7 +18750,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/IceCreamConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "MilkbottleConsumed",
@@ -18769,7 +18769,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/MilkbottleConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "MuffinGlowBerryConsumed",
@@ -18788,7 +18788,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/MuffinGlowBerryConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "SoupTropicalFishConsumed",
@@ -18807,7 +18807,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/SoupTropicalFishConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "JellyChorusConsumed",
@@ -18826,7 +18826,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/JellyChorusConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "ChorusFoodConsumed",
@@ -18845,7 +18845,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/ChorusFoodConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     },
     {
       "name": "IceCreamChorusConsumed",
@@ -18864,7 +18864,7 @@
           "src/main/java/net/mcreator/omnichef/procedures/IceCreamChorusConsumedProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Items/Food"
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     }
   ],
   "variable_elements": [
