@@ -24,8 +24,8 @@ public class ChairBlockIsPlacedByProcedure {
 		for (Direction directioniterator : Direction.Plane.HORIZONTAL) {
 			ServiceTable = (world.getBlockState(BlockPos.containing(x + directioniterator.getStepX(), y, z + directioniterator.getStepZ())));
 			if (ServiceTable.getBlock() == OmnichefModBlocks.SERVICE_TABLE.get()) {
-				ServiceTableNeighbourBlockChangesProcedure.execute(world, x + directioniterator.getStepX(), y, z + directioniterator.getStepZ());
 				setDirectionBlockState(world, x, y, z, directioniterator);
+				ServiceTableNeighbourBlockChangesProcedure.execute(world, x + directioniterator.getStepX(), y, z + directioniterator.getStepZ());
 				chairFound = true;
 				break;
 			}
