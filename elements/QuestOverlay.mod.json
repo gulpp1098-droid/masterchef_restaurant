@@ -46,6 +46,7 @@
           "renderMode": "NORMAL",
           "actsAsButton": false,
           "togglePressedTexture": false,
+          "imageProcedure": "QuestImages",
           "textColor": {
             "value": -1,
             "falpha": 0.0
@@ -73,7 +74,7 @@
       {
         "type": "advanced_text",
         "data": {
-          "name": "label_create_your_restaurant",
+          "name": "label_quest_title",
           "text": "CREATE YOUR RESTAURANT",
           "color": {
             "value": -6750208,
@@ -85,6 +86,7 @@
           "underline": false,
           "strikethrough": false,
           "fontScale": 100,
+          "textProcedure": "QuestTitles",
           "wordWrap": true,
           "alignment": "LEFT",
           "verticalAlignment": "TOP",
@@ -102,7 +104,7 @@
       {
         "type": "advanced_text",
         "data": {
-          "name": "label_create_your_restaurant_2",
+          "name": "label_quest_info",
           "text": "Right-click with golden spatula in hand and click create restaurant.",
           "color": {
             "value": -10066330,
@@ -114,6 +116,7 @@
           "underline": false,
           "strikethrough": false,
           "fontScale": 50,
+          "textProcedure": "QuestInfos",
           "wordWrap": true,
           "alignment": "LEFT",
           "verticalAlignment": "TOP",
@@ -131,6 +134,7 @@
     ],
     "baseTexture": "",
     "overlayTarget": "Ingame",
+    "displayCondition": "IsQuestVisible",
     "gridSettings": {
       "sx": 18,
       "sy": 18,

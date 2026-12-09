@@ -10,6 +10,8 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.client.Minecraft;
 
+import net.mcreator.omnichef.procedures.IsQuestVisibleProcedure;
+
 @EventBusSubscriber(Dist.CLIENT)
 public class QuestOverlayOverlay {
 	@SubscribeEvent(priority = EventPriority.NORMAL)
@@ -27,7 +29,7 @@ public class QuestOverlayOverlay {
 			y = entity.getY();
 			z = entity.getZ();
 		}
-		if (true) {
+		if (IsQuestVisibleProcedure.execute(entity)) {
 			guiTools$orderedLayers : {
 				guiTools$advancedImage0 : {
 					if (true) {
@@ -48,7 +50,8 @@ public class QuestOverlayOverlay {
 						int guiTools$yOffset = 0;
 						int guiTools$visibleWidth = 16;
 						int guiTools$visibleHeight = 16;
-						net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/base_icon.png");
+						net.minecraft.resources.ResourceLocation guiTools$normalTexture = guiTools$advancedTexture(java.util.Objects.toString(net.mcreator.omnichef.procedures.QuestImagesProcedure.execute(entity), ""),
+								net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/base_icon.png"));
 						net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
 						if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
 							guiTools$alphaBlit(event.getGuiGraphics(), guiTools$drawTexture, 14 + guiTools$xOffset, 43 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 16, 16);
@@ -57,10 +60,11 @@ public class QuestOverlayOverlay {
 				}
 
 				if (true)
-					guiTools$renderAdvancedText(event.getGuiGraphics(), net.minecraft.client.Minecraft.getInstance().font, "CREATE YOUR RESTAURANT", 37, 41, 0, 0, 87, 22, -6750208, false, 1.0F, true, 0, 0, 0, "");
+					guiTools$renderAdvancedText(event.getGuiGraphics(), net.minecraft.client.Minecraft.getInstance().font, java.util.Objects.toString(net.mcreator.omnichef.procedures.QuestTitlesProcedure.execute(entity), ""), 37, 41, 0, 0, 87, 22,
+							-6750208, false, 1.0F, true, 0, 0, 0, "");
 				if (true)
-					guiTools$renderAdvancedText(event.getGuiGraphics(), net.minecraft.client.Minecraft.getInstance().font, "Right-click with golden spatula in hand and click create restaurant.", 6, 65, 0, 0, 118, 12, -10066330, false, 0.5F, true, 0,
-							0, 0, "");
+					guiTools$renderAdvancedText(event.getGuiGraphics(), net.minecraft.client.Minecraft.getInstance().font, java.util.Objects.toString(net.mcreator.omnichef.procedures.QuestInfosProcedure.execute(entity), ""), 6, 65, 0, 0, 118, 12,
+							-10066330, false, 0.5F, true, 0, 0, 0, "");
 			}
 		}
 	}

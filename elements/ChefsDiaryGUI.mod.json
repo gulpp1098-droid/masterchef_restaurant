@@ -570,6 +570,7 @@
           "name": "button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula",
           "text": "START TUTORIAL",
           "isUndecorated": true,
+          "onClick": "ToggleRestaurantTutorial",
           "width": 110,
           "height": 18,
           "x": 77,

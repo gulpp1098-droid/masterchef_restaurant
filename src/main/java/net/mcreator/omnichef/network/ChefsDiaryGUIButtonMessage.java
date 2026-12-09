@@ -85,6 +85,9 @@ public record ChefsDiaryGUIButtonMessage(int buttonID, int x, int y, int z) impl
 			if (buttonID == 6) {
 				net.mcreator.omnichef.procedures.ChefsDiaryGUIOpenProcedure.execute(world, x, y, z, entity);
 			}
+			if (buttonID == 11) {
+				net.mcreator.omnichef.procedures.ToggleRestaurantTutorialProcedure.execute(entity);
+			}
 		}
 	}
 

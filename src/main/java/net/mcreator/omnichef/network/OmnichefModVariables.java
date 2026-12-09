@@ -117,6 +117,8 @@ public class OmnichefModVariables {
 		clone.DiaryFoodSearch = original.DiaryFoodSearch;
 		clone.IngredientDiscoveryState = original.IngredientDiscoveryState;
 		clone.FoodDiscoveryState = original.FoodDiscoveryState;
+		clone.TutorialActive = original.TutorialActive;
+		clone.TutorialStep = original.TutorialStep;
 		if (!event.isWasDeath()) {
 			clone.RestaurantBoundaryData = original.RestaurantBoundaryData;
 			clone.RestaurantPreviewData = original.RestaurantPreviewData;
@@ -352,6 +354,8 @@ public class OmnichefModVariables {
 		public String IngredientDiscoveryState = "\"\"";
 		public String FoodDiscoveryState = "\"\"";
 		public String DiaryRelatedSourceID = "\"\"";
+		public boolean TutorialActive = false;
+		public double TutorialStep = 0;
 
 		@Override
 		public CompoundTag serializeNBT(HolderLookup.Provider lookupProvider) {
@@ -392,6 +396,8 @@ public class OmnichefModVariables {
 			nbt.putString("IngredientDiscoveryState", IngredientDiscoveryState);
 			nbt.putString("FoodDiscoveryState", FoodDiscoveryState);
 			nbt.putString("DiaryRelatedSourceID", DiaryRelatedSourceID);
+			nbt.putBoolean("TutorialActive", TutorialActive);
+			nbt.putDouble("TutorialStep", TutorialStep);
 			return nbt;
 		}
 
@@ -433,6 +439,8 @@ public class OmnichefModVariables {
 			IngredientDiscoveryState = nbt.getString("IngredientDiscoveryState");
 			FoodDiscoveryState = nbt.getString("FoodDiscoveryState");
 			DiaryRelatedSourceID = nbt.getString("DiaryRelatedSourceID");
+			TutorialActive = nbt.getBoolean("TutorialActive");
+			TutorialStep = nbt.getDouble("TutorialStep");
 		}
 
 		public void markSyncDirty() {
