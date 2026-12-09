@@ -111,6 +111,7 @@ public class OpenRestaurantButtonProcedure {
 													OmnichefModVariables.MapVariables.get(world).markSyncDirty();
 													RestaurantIsOpenProcedure.execute(world, entity, ChairsMax);
 													CreateGUIDataTransferProcedure.execute(world, entity);
+													CompleteTutorialStepProcedure.execute(entity, 9);
 													if (owner instanceof Player _player24 && !_player24.level().isClientSide())
 														_player24.displayClientMessage(Component.literal("Your restaurant is now open!").withStyle(ChatFormatting.GREEN), false);
 													if (world instanceof ServerLevel _level) {

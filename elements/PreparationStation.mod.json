@@ -124,6 +124,7 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onBlockPlayedBy": "CheckTutorialPreparationStation",
     "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [

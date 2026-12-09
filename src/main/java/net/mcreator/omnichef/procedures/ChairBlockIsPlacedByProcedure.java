@@ -24,14 +24,15 @@ public class ChairBlockIsPlacedByProcedure {
 		for (Direction directioniterator : Direction.Plane.HORIZONTAL) {
 			ServiceTable = (world.getBlockState(BlockPos.containing(x + directioniterator.getStepX(), y, z + directioniterator.getStepZ())));
 			if (ServiceTable.getBlock() == OmnichefModBlocks.SERVICE_TABLE.get()) {
+				ServiceTableNeighbourBlockChangesProcedure.execute(world, x + directioniterator.getStepX(), y, z + directioniterator.getStepZ());
 				setDirectionBlockState(world, x, y, z, directioniterator);
 				chairFound = true;
 				break;
 			}
 		}
 		if (!chairFound) {
-			if (entity instanceof Player _player11 && !_player11.level().isClientSide())
-				_player11.displayClientMessage(Component.literal("This Chair is not connected to a Service Table.").withStyle(ChatFormatting.YELLOW), true);
+			if (entity instanceof Player _player15 && !_player15.level().isClientSide())
+				_player15.displayClientMessage(Component.literal("This Chair is not connected to a Service Table.").withStyle(ChatFormatting.YELLOW), true);
 		}
 		CheckExistingTutorialProgressProcedure.execute(world, entity);
 	}

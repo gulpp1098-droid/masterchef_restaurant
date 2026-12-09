@@ -15,10 +15,12 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.Containers;
@@ -29,6 +31,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.omnichef.world.inventory.PreparationStationGUIMenu;
+import net.mcreator.omnichef.procedures.CheckTutorialPreparationStationProcedure;
 import net.mcreator.omnichef.block.entity.PreparationStationBlockEntity;
 
 import io.netty.buffer.Unpooled;
@@ -81,6 +84,12 @@ public class PreparationStationBlock extends Block implements EntityBlock {
 	@Override
 	public PathType getBlockPathType(BlockState state, BlockGetter world, BlockPos pos, Mob entity) {
 		return PathType.DAMAGE_FIRE;
+	}
+
+	@Override
+	public void setPlacedBy(Level world, BlockPos pos, BlockState blockstate, LivingEntity entity, ItemStack itemstack) {
+		super.setPlacedBy(world, pos, blockstate, entity, itemstack);
+		CheckTutorialPreparationStationProcedure.execute(world, entity);
 	}
 
 	@Override

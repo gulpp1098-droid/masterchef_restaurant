@@ -5,8 +5,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.Entity;
 
 public class ServePreparedDishToClientProcedure {
-	public static boolean execute(LevelAccessor world, Entity clientEntity, ItemStack preparedDish) {
-		if (clientEntity == null)
+	public static boolean execute(LevelAccessor world, Entity clientEntity, Entity entity, ItemStack preparedDish) {
+		if (clientEntity == null || entity == null)
 			return false;
 		Entity client = null;
 		ItemStack dishStack = ItemStack.EMPTY;
@@ -33,6 +33,7 @@ public class ServePreparedDishToClientProcedure {
 			client.getPersistentData().putBoolean("order_served", false);
 			return false;
 		}
+		CompleteTutorialStepProcedure.execute(entity, 10);
 		return true;
 	}
 }

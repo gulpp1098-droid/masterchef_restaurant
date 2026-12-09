@@ -17,6 +17,7 @@ public class ShowNextMenuProcedure {
 				_vars.markSyncDirty();
 			}
 			FillSlotsNextMenuProcedure.execute(world, entity);
+			CompleteTutorialStepProcedure.execute(entity, 6);
 		}
 	}
 }

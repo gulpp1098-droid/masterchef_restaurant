@@ -25,7 +25,7 @@ public class ServePacketToServerProcedureProcedure {
 			client = world instanceof ServerLevel _level0 ? getEntityFromUUID(_level0, clientUUID) : null;
 			if (client != null) {
 				dishStack = (player instanceof Player _plrSlotItem && _plrSlotItem.containerMenu instanceof OmnichefModMenus.MenuAccessor _menu1 ? _menu1.getSlots().get(0).getItem() : ItemStack.EMPTY).copy();
-				if (ServePreparedDishToClientProcedure.execute(world, client, dishStack)) {
+				if (ServePreparedDishToClientProcedure.execute(world, client, entity, dishStack)) {
 					if (player instanceof Player _player && _player.containerMenu instanceof OmnichefModMenus.MenuAccessor _menu) {
 						_menu.getSlots().get(0).remove(1);
 						_player.containerMenu.broadcastChanges();
