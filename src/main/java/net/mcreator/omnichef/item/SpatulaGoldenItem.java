@@ -23,6 +23,7 @@ import net.minecraft.network.chat.Component;
 import net.mcreator.omnichef.procedures.SpatulaInHandOnTickProcedure;
 import net.mcreator.omnichef.procedures.SetRestaurantLocalizationWithSpatulaProcedure;
 import net.mcreator.omnichef.procedures.OpenSpatulaGUIProcedure;
+import net.mcreator.omnichef.procedures.CheckGoldenSpatulaQuestProcedure;
 
 import java.util.List;
 
@@ -69,6 +70,7 @@ public class SpatulaGoldenItem extends Item {
 		super.inventoryTick(itemstack, world, entity, slot, selected);
 		if (selected)
 			SpatulaInHandOnTickProcedure.execute(world, entity, itemstack);
+		CheckGoldenSpatulaQuestProcedure.execute(world, entity);
 	}
 
 	public boolean shouldCauseReequipAnimation(ItemStack oldStack, ItemStack newStack, boolean slotChanged) {

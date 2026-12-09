@@ -45,6 +45,7 @@
     "inventoryStackSize": 98,
     "onRightClickedInAir": "OpenSpatulaGUI",
     "onRightClickedOnBlock": "SetRestaurantLocalizationWithSpatula",
+    "onItemInInventoryTick": "CheckGoldenSpatulaQuest",
     "onItemInUseTick": "SpatulaInHandOnTick",
     "enableRanged": false,
     "shootConstantly": false,

@@ -115,6 +115,7 @@ public class SetRestaurantLocalizationWithSpatulaProcedure {
 					if (AddingArray) {
 						ModifyRestaurantArrayParameterProcedure.execute(IndexNumber, "restaurants", "locations", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path,
 								X + ":" + Z);
+						CheckExistingTutorialProgressProcedure.execute(world, entity);
 						{
 							final String _tagName = "SpawnArea";
 							final boolean _tagValue = true;

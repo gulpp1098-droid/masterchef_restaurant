@@ -58,6 +58,7 @@ public class ReceptionBlockIsPlacedByProcedure {
 										ModifyRestaurantStringParameterProcedure.execute(restaurantIndex, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name,
 												OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "reception", x + ":" + y + ":" + z);
 										RugIsPlacedwithReceptionProcedure.execute(world, x, y, z, entity);
+										CheckExistingTutorialProgressProcedure.execute(world, entity);
 									} else {
 										if (owner instanceof Player _player20 && !_player20.level().isClientSide())
 											_player20.displayClientMessage(Component.literal("There is no valid position for the first Queue Rug.").withStyle(ChatFormatting.RED), true);

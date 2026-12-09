@@ -51,6 +51,7 @@ public class ServiceTableBlockIsPlacedByProcedure {
 								OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, x + ":" + y + ":" + z);
 						ChairAmount = 0;
 						ServiceTableNeighbourBlockChangesProcedure.execute(world, x, y, z);
+						CheckExistingTutorialProgressProcedure.execute(world, entity);
 					}
 				}
 			} else {

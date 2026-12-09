@@ -33,6 +33,7 @@ public class ChairBlockIsPlacedByProcedure {
 			if (entity instanceof Player _player11 && !_player11.level().isClientSide())
 				_player11.displayClientMessage(Component.literal("This Chair is not connected to a Service Table.").withStyle(ChatFormatting.YELLOW), true);
 		}
+		CheckExistingTutorialProgressProcedure.execute(world, entity);
 	}
 
 	private static void setDirectionBlockState(LevelAccessor world, double x, double y, double z, Direction value) {
