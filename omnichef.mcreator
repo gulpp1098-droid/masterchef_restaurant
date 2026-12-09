@@ -18896,7 +18896,7 @@
     {
       "name": "QuestOverlay",
       "type": "overlay",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "quest_overlay",
       "metadata": {

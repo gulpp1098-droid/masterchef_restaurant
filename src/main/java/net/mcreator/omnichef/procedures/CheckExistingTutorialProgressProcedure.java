@@ -24,7 +24,7 @@ public class CheckExistingTutorialProgressProcedure {
 					if (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID > 0) {
 						index = RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
 						if (index >= 0) {
-							array = GetRestaurantArrayParameterProcedure.execute(index, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "locations");
+							array = GetRestaurantArrayParameterProcedure.execute(index, "restaurants", "locations", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path);
 							if (array.size() > 0) {
 								CompleteTutorialStepProcedure.execute(entity, 3);
 								CheckExistingTutorialProgressProcedure.execute(world, entity);
@@ -35,8 +35,7 @@ public class CheckExistingTutorialProgressProcedure {
 					if (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID > 0) {
 						index = RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID);
 						if (index >= 0) {
-							if (!(GetRestaurantStringParameterProcedure.execute(index, "restaurants", OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path, "reception"))
-									.equals("")) {
+							if (IsRestaurantReceptionValidProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID)) {
 								CompleteTutorialStepProcedure.execute(entity, 4);
 								CheckExistingTutorialProgressProcedure.execute(world, entity);
 							}
