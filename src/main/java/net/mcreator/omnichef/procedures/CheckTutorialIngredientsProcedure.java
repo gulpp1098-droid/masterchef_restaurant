@@ -36,7 +36,7 @@ public class CheckTutorialIngredientsProcedure {
 		if (!world.isClientSide()) {
 			if (world.dayTime() % 20 == 0) {
 				if (entity.getData(OmnichefModVariables.PLAYER_VARIABLES).TutorialStep == 7 && entity.getData(OmnichefModVariables.PLAYER_VARIABLES).TutorialActive) {
-					if (RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID) >= 7) {
+					if (RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID) >= 0) {
 						array = GetRestaurantArrayParameterProcedure.execute(RestaurantIndexSearchByIDProcedure.execute(world, entity.getData(OmnichefModVariables.PLAYER_VARIABLES).Restaurant_ID), "restaurants", "next_menu",
 								OmnichefModVariables.MapVariables.get(world).Restaurant_File_Name, OmnichefModVariables.MapVariables.get(world).Restaurant_Info_Path);
 						if (array.size() > 0) {
@@ -44,8 +44,8 @@ public class CheckTutorialIngredientsProcedure {
 							for (int _i1 = 0; _i1 < (int) array.size(); _i1++) {
 								if (!hasEntityInInventory(entity, new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse((array.get((int) index).getAsString()).toLowerCase(java.util.Locale.ENGLISH)))))) {
 									hasItems = false;
-									index = index + 1;
 								}
+								index = index + 1;
 							}
 							if (hasItems) {
 								CompleteTutorialStepProcedure.execute(entity, 7);
