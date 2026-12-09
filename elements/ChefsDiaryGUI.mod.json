@@ -197,7 +197,7 @@
           "tooltipWhenTruncated": false,
           "alignment": "LEFT",
           "width": 130,
-          "height": 110,
+          "height": 65,
           "x": 69,
           "y": 81,
           "locked": false
@@ -542,6 +542,38 @@
           "onClick": "ChefsDiaryP2GUIOpen",
           "x": 322,
           "y": 177,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "chefs_diary_button.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": true,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 75,
+          "textureWidth": 110,
+          "textureHeight": 18,
+          "leftSlice": 36,
+          "rightSlice": 73,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [],
+          "name": "button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula",
+          "text": "START TUTORIAL",
+          "isUndecorated": true,
+          "width": 110,
+          "height": 18,
+          "x": 77,
+          "y": 151,
           "locked": false
         }
       }

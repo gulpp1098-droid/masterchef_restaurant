@@ -1,0 +1,142 @@
+{
+  "_fv": 89,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "quest.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 131,
+          "textureHeight": 50,
+          "leftSlice": 43,
+          "rightSlice": 87,
+          "topSlice": 16,
+          "bottomSlice": 33,
+          "clickParameters": [],
+          "name": "image_quest",
+          "text": "",
+          "isUndecorated": true,
+          "width": 131,
+          "height": 50,
+          "anchorPoint": "TOP_LEFT",
+          "x": 0,
+          "y": 33,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_image",
+        "data": {
+          "image": "base_icon.png",
+          "hoveredImage": "",
+          "pressedImage": "",
+          "renderMode": "NORMAL",
+          "actsAsButton": false,
+          "togglePressedTexture": false,
+          "textColor": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "textShadow": false,
+          "fontScale": 100,
+          "textureWidth": 18,
+          "textureHeight": 18,
+          "leftSlice": 6,
+          "rightSlice": 12,
+          "topSlice": 6,
+          "bottomSlice": 12,
+          "clickParameters": [],
+          "name": "image_base_icon",
+          "text": "",
+          "isUndecorated": true,
+          "width": 16,
+          "height": 16,
+          "anchorPoint": "TOP_LEFT",
+          "x": 14,
+          "y": 43,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_create_your_restaurant",
+          "text": "CREATE YOUR RESTAURANT",
+          "color": {
+            "value": -6750208,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 100,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 87,
+          "height": 22,
+          "anchorPoint": "TOP_LEFT",
+          "x": 37,
+          "y": 41,
+          "locked": false
+        }
+      },
+      {
+        "type": "advanced_text",
+        "data": {
+          "name": "label_create_your_restaurant_2",
+          "text": "Right-click with golden spatula in hand and click create restaurant.",
+          "color": {
+            "value": -10066330,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "strikethrough": false,
+          "fontScale": 50,
+          "wordWrap": true,
+          "alignment": "LEFT",
+          "verticalAlignment": "TOP",
+          "overflowMode": "VISIBLE",
+          "tooltipWhenTruncated": true,
+          "multilineStateKey": false,
+          "width": 118,
+          "height": 12,
+          "anchorPoint": "TOP_LEFT",
+          "x": 6,
+          "y": 65,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

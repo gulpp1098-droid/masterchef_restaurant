@@ -18892,6 +18892,19 @@
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/Food Procedures"
+    },
+    {
+      "name": "QuestOverlay",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "quest_overlay",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/omnichef/client/screens/QuestOverlayOverlay.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/GUIs"
     }
   ],
   "variable_elements": [

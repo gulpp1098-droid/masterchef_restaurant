@@ -297,6 +297,42 @@ public class ChefsDiaryGUIScreen extends AbstractContainerScreen<ChefsDiaryGUIMe
 				if (guiTools$image != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0)
 					guiTools$alphaBlit(guiGraphics, guiTools$image, this.leftPos + 149 + guiTools$xOffset, this.topPos + 19 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 18, 18);
 			}
+			guiTools$advancedImage1 : {
+				if (button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.visible) {
+					int guiTools$xOffset = 0;
+					int guiTools$yOffset = 0;
+					int guiTools$visibleWidth = 110;
+					int guiTools$visibleHeight = 18;
+					button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.setX(this.leftPos + -137 + guiTools$xOffset);
+					button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.setY(this.topPos + 31 + guiTools$yOffset);
+					button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.setWidth(guiTools$visibleWidth);
+					button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.setHeight(guiTools$visibleHeight);
+					net.minecraft.resources.ResourceLocation guiTools$normalTexture = net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/chefs_diary_button.png");
+					net.minecraft.resources.ResourceLocation guiTools$drawTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$hoveredTexture = guiTools$normalTexture;
+					net.minecraft.resources.ResourceLocation guiTools$pressedTexture = guiTools$hoveredTexture;
+					boolean guiTools$over = mouseX >= button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.getX() && mouseY >= button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.getY()
+							&& mouseX < button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.getX() + button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.getWidth()
+							&& mouseY < button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.getY() + button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula.getHeight();
+					boolean guiTools$down = guiTools$over && org.lwjgl.glfw.GLFW.glfwGetMouseButton(net.minecraft.client.Minecraft.getInstance().getWindow().getWindow(), org.lwjgl.glfw.GLFW.GLFW_MOUSE_BUTTON_LEFT) == org.lwjgl.glfw.GLFW.GLFW_PRESS;
+					guiTools$drawTexture = guiTools$down ? guiTools$pressedTexture : guiTools$over ? guiTools$hoveredTexture : guiTools$normalTexture;
+					if (guiTools$drawTexture != null && guiTools$visibleWidth > 0 && guiTools$visibleHeight > 0) {
+						guiTools$alphaBlit(guiGraphics, guiTools$drawTexture, this.leftPos + -137 + guiTools$xOffset, this.topPos + 31 + guiTools$yOffset, 0, 0, guiTools$visibleWidth, guiTools$visibleHeight, 110, 18);
+					}
+					String guiTools$buttonText = "START TUTORIAL";
+					if (!guiTools$buttonText.isEmpty()) {
+						guiGraphics.pose().pushPose();
+						try {
+							guiGraphics.pose().translate(this.leftPos + -137 + guiTools$xOffset + guiTools$visibleWidth / 2.0, this.topPos + 31 + guiTools$yOffset + guiTools$visibleHeight / 2.0, 0);
+							guiGraphics.pose().scale(0.75f, 0.75f, 1.0f);
+							guiGraphics.drawString(net.minecraft.client.Minecraft.getInstance().font, guiTools$buttonText, -net.minecraft.client.Minecraft.getInstance().font.width(guiTools$buttonText) / 2,
+									-net.minecraft.client.Minecraft.getInstance().font.lineHeight / 2, -1, false);
+						} finally {
+							guiGraphics.pose().popPose();
+						}
+					}
+				}
+			}
 		}
 		RenderSystem.disableBlend();
 	}
@@ -319,7 +355,7 @@ public class ChefsDiaryGUIScreen extends AbstractContainerScreen<ChefsDiaryGUIMe
 				(0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_this_diary_will_guide_you_throug", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 		this.guiTools$renderMultilineLabel(guiGraphics,
 				menu.getMenuState(0, "gui_tools:multiline:multiline_label_the_basics_of_running_your_own_r", "chef. Now it is finally my time. All I need is a restaurant, a menu, some hungry customers... and preferably no kitchen fires."), -145, -39,
-				130, 110, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_the_basics_of_running_your_own_r", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
+				130, 65, (0xFF000000 | (menu.getMenuState(2, "gui_tools:text_color:multiline_label_the_basics_of_running_your_own_r", 3947580.0).intValue() & 0xFFFFFF)), false, 1.00F, 0, 0);
 	}
 
 	@Override
@@ -489,6 +525,16 @@ public class ChefsDiaryGUIScreen extends AbstractContainerScreen<ChefsDiaryGUIMe
 			}
 		};
 		this.addRenderableWidget(red_bookmark);
+		button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula = new net.minecraft.client.gui.components.ImageButton(this.leftPos + -137, this.topPos + 31, 110, 18, new net.minecraft.client.gui.components.WidgetSprites(
+				net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/chefs_diary_button.png"), net.minecraft.resources.ResourceLocation.parse("omnichef:textures/screens/chefs_diary_button.png")), e -> {
+					int x = ChefsDiaryGUIScreen.this.x;
+					int y = ChefsDiaryGUIScreen.this.y;
+				}) {
+			@Override
+			public void renderWidget(net.minecraft.client.gui.GuiGraphics graphics, int mouseX, int mouseY, float partialTicks) {
+			}
+		};
+		this.addRenderableWidget(button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula);
 	}
 
 	private final java.util.Map<String, java.util.List<java.util.List<String>>> guiTools$multilineCache = new java.util.HashMap<>();
@@ -612,6 +658,7 @@ public class ChefsDiaryGUIScreen extends AbstractContainerScreen<ChefsDiaryGUIMe
 
 	private static final boolean guiTools$advancedButtons = true;
 	private net.minecraft.client.gui.components.ImageButton red_bookmark;
+	private net.minecraft.client.gui.components.ImageButton button_chefs_diary_button_start_tutorial_chefsdiaryguidespatula;
 
 	private static net.minecraft.resources.ResourceLocation guiTools$advancedTexture(String value, net.minecraft.resources.ResourceLocation fallback) {
 		if (value == null || value.isBlank())
