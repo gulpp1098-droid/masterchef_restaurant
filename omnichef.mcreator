@@ -18865,6 +18865,29 @@
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/Food Procedures"
+    },
+    {
+      "name": "MilkBottleGather",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "milk_bottle_gather",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/MilkBottleGatherProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/Food Procedures"
     }
   ],
   "variable_elements": [

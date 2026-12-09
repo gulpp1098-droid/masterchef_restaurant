@@ -13,7 +13,7 @@ import net.mcreator.omnichef.procedures.MilkbottleConsumedProcedure;
 
 public class MilkbottleItem extends Item {
 	public MilkbottleItem() {
-		super(new Item.Properties().food((new FoodProperties.Builder()).nutrition(0).saturationModifier(0f).alwaysEdible().build()));
+		super(new Item.Properties().stacksTo(16).food((new FoodProperties.Builder()).nutrition(0).saturationModifier(0f).alwaysEdible().build()));
 	}
 
 	@Override
