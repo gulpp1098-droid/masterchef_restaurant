@@ -216,6 +216,7 @@ public class CreatingNewRestaurantProcedure {
 							}
 						}, _bpos);
 					}
+					CompleteTutorialStepProcedure.execute(entity, 2);
 				} else {
 					if (Owner instanceof Player _player73 && !_player73.level().isClientSide())
 						_player73.displayClientMessage(Component.literal("Restaurant data could not be saved.").withStyle(ChatFormatting.RED), false);
