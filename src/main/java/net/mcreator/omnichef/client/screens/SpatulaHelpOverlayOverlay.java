@@ -31,7 +31,7 @@ public class SpatulaHelpOverlayOverlay {
 		}
 		if (ShowSpatulaInstructionsProcedure.execute(entity)) {
 
-			guiTools$renderOverlayMultilineLabel(event.getGuiGraphics(), "RMB on block - Add new restaurant area\nRMB + shift - Quit area editor mode  ", 9, 32, 102, 40, -1, false, 0.75F, 0, 0);
+			guiTools$renderOverlayMultilineLabel(event.getGuiGraphics(), "RMB on block - Add new restaurant area\nRMB + shift - Quit area editor mode  ", 7, h / 2 + -34, 102, 40, -1, false, 0.75F, 0, 0);
 		}
 	}
 

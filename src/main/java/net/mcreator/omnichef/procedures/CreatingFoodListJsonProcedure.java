@@ -3543,13 +3543,19 @@ public class CreatingFoodListJsonProcedure {
 					void build() {
 						catalogDiagnostics.phase("SplitTierPlanner.build");
 						rankGroup("INGREDIENT");
+						resolveFoodTiers();
+					}
+
+					void resolveFoodTiers() {
 						for (Node node : nodes.values()) {
 							if ("INGREDIENT".equals(node.kind))
 								node.preparationTier = node.tier;
-							else if ("AUXILIARY".equals(node.kind))
+							else if ("AUXILIARY".equals(node.kind) || "EXTERNAL".equals(node.kind))
 								node.preparationTier = node.minimum;
-							else if ("EXTERNAL".equals(node.kind))
-								node.preparationTier = node.minimum;
+							else {
+								node.preparationTier = UNREACHABLE;
+								node.tier = -1;
+							}
 						}
 						// Values can only decrease. An unanchored recipe cycle remains unavailable.
 						for (int pass = 0; pass <= nodes.size(); pass++) {
@@ -5808,6 +5814,76 @@ public class CreatingFoodListJsonProcedure {
 						return reachable;
 					}
 
+					boolean isStarterIngredient(SplitTierPlanner.Node node) {
+						return "INGREDIENT".equals(node.kind) && node.canServe && node.starterEligible && node.tier == 0;
+					}
+
+					com.google.gson.JsonObject discoveryGraphNode(SplitTierPlanner.Node node, com.google.gson.JsonArray discoveryRecipes, boolean recipeGate) {
+						var entry = new com.google.gson.JsonObject();
+						boolean excluded = !java.util.Set.of("INGREDIENT", "AUXILIARY", "EXTERNAL").contains(node.kind) && node.preparationTier == SplitTierPlanner.UNREACHABLE;
+						entry.addProperty("kind", excluded ? "BLOCKED" : node.kind);
+						if (!excluded && "ALIAS".equals(node.kind))
+							entry.addProperty("discovery_id", node.aliasOf);
+						entry.addProperty("minimum_tier", node.minimum);
+						if (planner.isCatalog(node))
+							entry.addProperty("tier", node.tier);
+						entry.addProperty("ingredient_unlock_required", "INGREDIENT".equals(node.kind));
+						if (!node.unlockParents.isEmpty()) {
+							var parents = new com.google.gson.JsonArray();
+							for (String parent : node.unlockParents)
+								parents.add(parent);
+							entry.add("unlock_requires_any", parents);
+						}
+						entry.add("recipes", excluded ? new com.google.gson.JsonArray() : recipeData.get(node.id));
+						if ("INGREDIENT".equals(node.kind)) {
+							entry.addProperty("unlock_requires_recipe", recipeGate);
+							if (recipeGate)
+								entry.add("unlock_recipes", discoveryRecipes);
+						}
+						return entry;
+					}
+
+					void enforceIngredientRecipeTiers() {
+						var recipeCandidates = new java.util.LinkedHashMap<SplitTierPlanner.Node, com.google.gson.JsonArray>();
+						for (var node : planner.nodes.values())
+							if ("INGREDIENT".equals(node.kind)) {
+								recipeCandidates.put(node, ingredientDiscoveryRecipes(node.id));
+							}
+						int lastIngredientTier = planner.ingredientTierCount - 1;
+						var ingredientSizes = planner.groupSizes.get("INGREDIENT");
+						while (true) {
+							var graph = new com.google.gson.JsonObject();
+							var waiting = new java.util.HashSet<String>();
+							for (var node : planner.nodes.values()) {
+								var recipes = recipeCandidates.get(node);
+								boolean recipeGate = recipes != null && requiresIngredientRecipe(node, isStarterIngredient(node), recipes);
+								if (recipeGate || !node.unlockParents.isEmpty())
+									waiting.add(node.id);
+								graph.add(node.id, discoveryGraphNode(node, recipes, recipeGate));
+							}
+							boolean moved = false;
+							for (int tier = 0; tier < planner.tierCount && !waiting.isEmpty(); tier++) {
+								var reachable = ingredientDiscoveryReachable(graph, tier);
+								for (String id : reachable) {
+									if (!waiting.remove(id))
+										continue;
+									var node = planner.nodes.get(id);
+									int targetTier = Math.min(tier, lastIngredientTier);
+									if (targetTier <= node.tier)
+										continue;
+									ingredientSizes[node.tier]--;
+									node.tier = targetTier;
+									ingredientSizes[targetTier]++;
+									moved = true;
+								}
+							}
+							if (!moved)
+								return;
+							// Keep the Food tier calculation and its recipe floors in sync with promoted ingredients.
+							planner.resolveFoodTiers();
+						}
+					}
+
 					com.google.gson.JsonObject ingredientDiscoveryAudit(com.google.gson.JsonObject graph) {
 						var reachable = ingredientDiscoveryReachable(graph, Integer.MAX_VALUE);
 						var tierZeroReachable = ingredientDiscoveryReachable(graph, 0);
@@ -6296,6 +6372,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						connectHarvestDiscoveries();
 						planner.build();
+						enforceIngredientRecipeTiers();
 						var excludedProgression = new com.google.gson.JsonArray();
 						var excludedProgressionIds = new java.util.HashSet<String>();
 						for (var node : planner.nodes.values())
@@ -6335,7 +6412,7 @@ public class CreatingFoodListJsonProcedure {
 						ordered.sort(java.util.Comparator.comparingInt((SplitTierPlanner.Node n) -> n.tier).thenComparingDouble(n -> n.rank).thenComparing(n -> n.id));
 						for (var node : ordered) {
 							boolean ingredient = "INGREDIENT".equals(node.kind) && planner.isCatalog(node);
-							boolean starterIngredient = ingredient && node.canServe && node.starterEligible && node.tier == 0;
+							boolean starterIngredient = isStarterIngredient(node);
 							var discoveryRecipes = ingredient ? ingredientDiscoveryRecipes(node.id) : new com.google.gson.JsonArray();
 							boolean recipeGate = ingredient && requiresIngredientRecipe(node, starterIngredient, discoveryRecipes);
 							// Add presentation data only after all ranking, tiering and discovery
@@ -6366,7 +6443,7 @@ public class CreatingFoodListJsonProcedure {
 								entry.addProperty("edible", original.get("edible").getAsBoolean());
 								entry.addProperty("score", original.has("score") ? original.get("score").getAsDouble() : node.rank);
 								entry.addProperty("qualityScore", original.has("qualityScore") ? original.get("qualityScore").getAsDouble() : 0);
-								boolean starter = "INGREDIENT".equals(node.kind) && node.canServe && node.starterEligible && node.tier == 0;
+								boolean starter = starterIngredient;
 								entry.addProperty("starter_eligible", starter);
 								boolean conditional = "FOOD".equals(node.kind) && node.preparationTier != SplitTierPlanner.UNREACHABLE && !conditionFree.contains(node.id);
 								entry.addProperty("unlock_status", node.preparationTier == SplitTierPlanner.UNREACHABLE ? "unresolved_recipe" : conditional ? "external_conditions_required" : "available_after_requirements");
@@ -6437,30 +6514,10 @@ public class CreatingFoodListJsonProcedure {
 								if (node.preparationTier == SplitTierPlanner.UNREACHABLE)
 									unresolved.add(node.id);
 							}
-							com.google.gson.JsonObject graphNode = new com.google.gson.JsonObject();
-							boolean excludedNode = !"INGREDIENT".equals(node.kind) && !"AUXILIARY".equals(node.kind) && !"EXTERNAL".equals(node.kind) && node.preparationTier == SplitTierPlanner.UNREACHABLE;
-							graphNode.addProperty("kind", excludedNode ? "BLOCKED" : node.kind);
+							var graphNode = discoveryGraphNode(node, discoveryRecipes, recipeGate);
 							if (completeRecipeInputs.fluidNode(node.id)) {
 								graphNode.addProperty("fluid_id", completeRecipeInputs.fluidNodeIds.get(node.id));
 								graphNode.addProperty("technical_node", true);
-							}
-							if (!excludedNode && "ALIAS".equals(node.kind))
-								graphNode.addProperty("discovery_id", node.aliasOf);
-							graphNode.addProperty("minimum_tier", node.minimum);
-							if (planner.isCatalog(node))
-								graphNode.addProperty("tier", node.tier);
-							graphNode.addProperty("ingredient_unlock_required", "INGREDIENT".equals(node.kind));
-							if (!node.unlockParents.isEmpty()) {
-								var parents = new com.google.gson.JsonArray();
-								for (String parent : node.unlockParents)
-									parents.add(parent);
-								graphNode.add("unlock_requires_any", parents);
-							}
-							graphNode.add("recipes", excludedNode ? new com.google.gson.JsonArray() : recipeData.get(node.id));
-							if (ingredient) {
-								graphNode.addProperty("unlock_requires_recipe", recipeGate);
-								if (recipeGate)
-									graphNode.add("unlock_recipes", discoveryRecipes);
 							}
 							graph.add(node.id, graphNode);
 							if ("EXTERNAL".equals(node.kind))
@@ -6509,11 +6566,11 @@ public class CreatingFoodListJsonProcedure {
 						result.addProperty("schema_version", 7);
 						result.addProperty("catalog_integration_version", 1);
 						result.addProperty("split_generator_version", 38);
-						result.addProperty("split_generator_revision", 10);
+						result.addProperty("split_generator_revision", 11);
 						result.addProperty("mode", "split_catalog");
 						result.addProperty("generated_at_epoch_ms", System.currentTimeMillis());
 						result.addProperty("source_commit", "414d8821558f7de0c22ef0763f16944c5657c59a");
-						result.addProperty("generator_patch", "v38.11");
+						result.addProperty("generator_patch", "v38.12.1");
 						result.addProperty("recipe_display_schema_version", 1);
 						result.addProperty("tier_count", splitTierCount);
 						result.addProperty("ingredient_tier_count", ingredientTierCount);
@@ -6657,7 +6714,7 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					String summary(com.google.gson.JsonObject database) {
-						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.11\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
+						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.12.1\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
 						text.append("Ingredient discovery audit: ").append(database.getAsJsonObject("technical").getAsJsonObject("diagnostics").get("ingredient_discovery_audit")).append('\n');
 						text.append("Ingredients: ").append(database.get("ingredient_count")).append(" / tiery: ").append(database.get("ingredient_tier_count")).append('\n');
 						text.append("Food: ").append(database.get("food_count")).append(" / tiery: ").append(database.get("food_tier_count")).append("\n\n");
@@ -11951,7 +12008,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						var lines = new com.google.gson.JsonArray();
 						lines.add("");
-						lines.add("ODNAWIALNOSC ZRODEL v38.11 — filtrowanie zrodel przed koncowym tierowaniem");
+						lines.add("ODNAWIALNOSC ZRODEL v38.12.1 — filtrowanie zrodel przed koncowym tierowaniem");
 						lines.add("Status analizy: " + result.get("status").getAsString() + "; przebiegi: " + passes + "; wezlow z trasami: " + routedNodes.size());
 						lines.add("Trasy receptur z kompletnymi wejsciami: zbudowane=" + adapterCounts.getOrDefault("recipe_routes_built", 0) + ", niekompletne=" + adapterCounts.getOrDefault("recipe_routes_incomplete", 0)
 								+ ", trasy grafu zastapione=" + adapterCounts.getOrDefault("graph_recipe_routes_replaced", 0) + ", trasy grafu zachowane=" + adapterCounts.getOrDefault("graph_routes_kept", 0));

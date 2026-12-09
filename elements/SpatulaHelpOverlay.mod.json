@@ -20,9 +20,9 @@
           "alignment": "LEFT",
           "width": 102,
           "height": 40,
-          "anchorPoint": "TOP_LEFT",
-          "x": 9,
-          "y": 32,
+          "anchorPoint": "CENTER_LEFT",
+          "x": 7,
+          "y": 86,
           "locked": false
         }
       }
