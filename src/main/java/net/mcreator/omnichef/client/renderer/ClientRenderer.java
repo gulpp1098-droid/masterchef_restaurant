@@ -1,5 +1,6 @@
 package net.mcreator.omnichef.client.renderer;
 
+import net.minecraft.world.level.Level;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.client.renderer.entity.MobRenderer;
@@ -12,6 +13,7 @@ import net.minecraft.client.model.HierarchicalModel;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.Minecraft;
 
+import net.mcreator.omnichef.procedures.ClientShowCowboyHatProcedure;
 import net.mcreator.omnichef.entity.ClientEntity;
 import net.mcreator.omnichef.client.model.animations.ModelClientBaseAnimation;
 import net.mcreator.omnichef.client.model.animations.ClientNewAnimation;
@@ -32,11 +34,17 @@ public class ClientRenderer extends MobRenderer<ClientEntity, ModelClientBase<Cl
 
 			@Override
 			public void render(PoseStack poseStack, MultiBufferSource bufferSource, int light, ClientEntity entity, float limbSwing, float limbSwingAmount, float partialTicks, float ageInTicks, float netHeadYaw, float headPitch) {
-				VertexConsumer vertexConsumer = bufferSource.getBuffer(RenderType.entityCutoutNoCull(LAYER_TEXTURE));
-				this.getParentModel().copyPropertiesTo(LAYER_MODEL);
-				LAYER_MODEL.prepareMobModel(entity, limbSwing, limbSwingAmount, partialTicks);
-				LAYER_MODEL.setupAnim(entity, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch);
-				LAYER_MODEL.renderToBuffer(poseStack, vertexConsumer, light, LivingEntityRenderer.getOverlayCoords(entity, 0));
+				Level world = entity.level();
+				double x = entity.getX();
+				double y = entity.getY();
+				double z = entity.getZ();
+				if (ClientShowCowboyHatProcedure.execute(entity)) {
+					VertexConsumer vertexConsumer = bufferSource.getBuffer(RenderType.entityCutoutNoCull(LAYER_TEXTURE));
+					this.getParentModel().copyPropertiesTo(LAYER_MODEL);
+					LAYER_MODEL.prepareMobModel(entity, limbSwing, limbSwingAmount, partialTicks);
+					LAYER_MODEL.setupAnim(entity, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch);
+					LAYER_MODEL.renderToBuffer(poseStack, vertexConsumer, light, LivingEntityRenderer.getOverlayCoords(entity, 0));
+				}
 			}
 		});
 	}

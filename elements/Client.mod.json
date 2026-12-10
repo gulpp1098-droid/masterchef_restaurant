@@ -26,7 +26,8 @@
         "model": "ModelClientCowboyHat",
         "texture": "texture_cowboy_hat.png",
         "disableHurtOverlay": false,
-        "glow": false
+        "glow": false,
+        "condition": "ClientShowCowboyHat"
       }
     ],
     "animations": [
