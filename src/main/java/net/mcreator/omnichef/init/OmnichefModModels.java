@@ -19,6 +19,7 @@ public class OmnichefModModels {
 		event.registerLayerDefinition(ModelRestaurantArea.LAYER_LOCATION, ModelRestaurantArea::createBodyLayer);
 		event.registerLayerDefinition(ModelRestaurantEdge.LAYER_LOCATION, ModelRestaurantEdge::createBodyLayer);
 		event.registerLayerDefinition(ModelChairMob.LAYER_LOCATION, ModelChairMob::createBodyLayer);
+		event.registerLayerDefinition(ModelClientCowboyHat.LAYER_LOCATION, ModelClientCowboyHat::createBodyLayer);
 		event.registerLayerDefinition(Modelchefs_chestplate.LAYER_LOCATION, Modelchefs_chestplate::createBodyLayer);
 		event.registerLayerDefinition(Modelchefs_hat.LAYER_LOCATION, Modelchefs_hat::createBodyLayer);
 		event.registerLayerDefinition(ModelCriticBase.LAYER_LOCATION, ModelCriticBase::createBodyLayer);

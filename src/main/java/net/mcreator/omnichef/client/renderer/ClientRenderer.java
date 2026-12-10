@@ -1,21 +1,44 @@
 package net.mcreator.omnichef.client.renderer;
 
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.client.renderer.entity.MobRenderer;
+import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.HierarchicalModel;
+import net.minecraft.client.model.EntityModel;
+import net.minecraft.client.Minecraft;
 
 import net.mcreator.omnichef.entity.ClientEntity;
 import net.mcreator.omnichef.client.model.animations.ModelClientBaseAnimation;
 import net.mcreator.omnichef.client.model.animations.ClientNewAnimation;
+import net.mcreator.omnichef.client.model.ModelClientCowboyHat;
 import net.mcreator.omnichef.client.model.ModelClientBase;
+
+import com.mojang.blaze3d.vertex.VertexConsumer;
+import com.mojang.blaze3d.vertex.PoseStack;
 
 public class ClientRenderer extends MobRenderer<ClientEntity, ModelClientBase<ClientEntity>> {
 	private final ResourceLocation entityTexture = ResourceLocation.parse("omnichef:textures/entities/textureclient01.png");
 
 	public ClientRenderer(EntityRendererProvider.Context context) {
 		super(context, new AnimatedModel(context.bakeLayer(ModelClientBase.LAYER_LOCATION)), 0.5f);
+		this.addLayer(new RenderLayer<ClientEntity, ModelClientBase<ClientEntity>>(this) {
+			final ResourceLocation LAYER_TEXTURE = ResourceLocation.parse("omnichef:textures/entities/texture_cowboy_hat.png");
+			final EntityModel LAYER_MODEL = new ModelClientCowboyHat(Minecraft.getInstance().getEntityModels().bakeLayer(ModelClientCowboyHat.LAYER_LOCATION));
+
+			@Override
+			public void render(PoseStack poseStack, MultiBufferSource bufferSource, int light, ClientEntity entity, float limbSwing, float limbSwingAmount, float partialTicks, float ageInTicks, float netHeadYaw, float headPitch) {
+				VertexConsumer vertexConsumer = bufferSource.getBuffer(RenderType.entityCutoutNoCull(LAYER_TEXTURE));
+				this.getParentModel().copyPropertiesTo(LAYER_MODEL);
+				LAYER_MODEL.prepareMobModel(entity, limbSwing, limbSwingAmount, partialTicks);
+				LAYER_MODEL.setupAnim(entity, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch);
+				LAYER_MODEL.renderToBuffer(poseStack, vertexConsumer, light, LivingEntityRenderer.getOverlayCoords(entity, 0));
+			}
+		});
 	}
 
 	@Override

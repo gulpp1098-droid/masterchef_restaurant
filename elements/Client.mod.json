@@ -21,7 +21,14 @@
     "boundingBoxScale": {
       "fixedValue": 1.0
     },
-    "modelLayers": [],
+    "modelLayers": [
+      {
+        "model": "ModelClientCowboyHat",
+        "texture": "texture_cowboy_hat.png",
+        "disableHurtOverlay": false,
+        "glow": false
+      }
+    ],
     "animations": [
       {
         "animation": "CUSTOM:ClientNewAnimation.Walk",
