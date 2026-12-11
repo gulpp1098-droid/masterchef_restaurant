@@ -37,6 +37,11 @@ public class CreatingClientsNameDatabaseJsonFileProcedure {
 				Array.add("ninjoy");
 				Array.add("tohru");
 				Array.add("wally");
+				Array.add("peggy");
+				Array.add("zoe");
+				Array.add("roy");
+				Array.add("vincent");
+				Array.add("mandi");
 				Object.add("Critics names", ArrayCritics);
 				ArrayCritics.add("papa_louie");
 				{

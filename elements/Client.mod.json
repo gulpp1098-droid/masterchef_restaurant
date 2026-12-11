@@ -24,10 +24,17 @@
     "modelLayers": [
       {
         "model": "ModelClientCowboyHat",
-        "texture": "texture_cowboy_hat.png",
+        "texture": "texturehatcowboy.png",
         "disableHurtOverlay": false,
         "glow": false,
         "condition": "ClientShowCowboyHat"
+      },
+      {
+        "model": "ModelClientHatCap",
+        "texture": "texturehatcap.png",
+        "disableHurtOverlay": false,
+        "glow": false,
+        "condition": "ClientShowHatCap"
       }
     ],
     "animations": [

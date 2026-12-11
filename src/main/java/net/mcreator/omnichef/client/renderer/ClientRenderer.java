@@ -13,10 +13,12 @@ import net.minecraft.client.model.HierarchicalModel;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.Minecraft;
 
+import net.mcreator.omnichef.procedures.ClientShowHatCapProcedure;
 import net.mcreator.omnichef.procedures.ClientShowCowboyHatProcedure;
 import net.mcreator.omnichef.entity.ClientEntity;
 import net.mcreator.omnichef.client.model.animations.ModelClientBaseAnimation;
 import net.mcreator.omnichef.client.model.animations.ClientNewAnimation;
+import net.mcreator.omnichef.client.model.ModelClientHatCap;
 import net.mcreator.omnichef.client.model.ModelClientCowboyHat;
 import net.mcreator.omnichef.client.model.ModelClientBase;
 
@@ -29,7 +31,7 @@ public class ClientRenderer extends MobRenderer<ClientEntity, ModelClientBase<Cl
 	public ClientRenderer(EntityRendererProvider.Context context) {
 		super(context, new AnimatedModel(context.bakeLayer(ModelClientBase.LAYER_LOCATION)), 0.5f);
 		this.addLayer(new RenderLayer<ClientEntity, ModelClientBase<ClientEntity>>(this) {
-			final ResourceLocation LAYER_TEXTURE = ResourceLocation.parse("omnichef:textures/entities/texture_cowboy_hat.png");
+			final ResourceLocation LAYER_TEXTURE = ResourceLocation.parse("omnichef:textures/entities/texturehatcowboy.png");
 			final EntityModel LAYER_MODEL = new ModelClientCowboyHat(Minecraft.getInstance().getEntityModels().bakeLayer(ModelClientCowboyHat.LAYER_LOCATION));
 
 			@Override
@@ -39,6 +41,25 @@ public class ClientRenderer extends MobRenderer<ClientEntity, ModelClientBase<Cl
 				double y = entity.getY();
 				double z = entity.getZ();
 				if (ClientShowCowboyHatProcedure.execute(entity)) {
+					VertexConsumer vertexConsumer = bufferSource.getBuffer(RenderType.entityCutoutNoCull(LAYER_TEXTURE));
+					this.getParentModel().copyPropertiesTo(LAYER_MODEL);
+					LAYER_MODEL.prepareMobModel(entity, limbSwing, limbSwingAmount, partialTicks);
+					LAYER_MODEL.setupAnim(entity, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch);
+					LAYER_MODEL.renderToBuffer(poseStack, vertexConsumer, light, LivingEntityRenderer.getOverlayCoords(entity, 0));
+				}
+			}
+		});
+		this.addLayer(new RenderLayer<ClientEntity, ModelClientBase<ClientEntity>>(this) {
+			final ResourceLocation LAYER_TEXTURE = ResourceLocation.parse("omnichef:textures/entities/texturehatcap.png");
+			final EntityModel LAYER_MODEL = new ModelClientHatCap(Minecraft.getInstance().getEntityModels().bakeLayer(ModelClientHatCap.LAYER_LOCATION));
+
+			@Override
+			public void render(PoseStack poseStack, MultiBufferSource bufferSource, int light, ClientEntity entity, float limbSwing, float limbSwingAmount, float partialTicks, float ageInTicks, float netHeadYaw, float headPitch) {
+				Level world = entity.level();
+				double x = entity.getX();
+				double y = entity.getY();
+				double z = entity.getZ();
+				if (ClientShowHatCapProcedure.execute(entity)) {
 					VertexConsumer vertexConsumer = bufferSource.getBuffer(RenderType.entityCutoutNoCull(LAYER_TEXTURE));
 					this.getParentModel().copyPropertiesTo(LAYER_MODEL);
 					LAYER_MODEL.prepareMobModel(entity, limbSwing, limbSwingAmount, partialTicks);

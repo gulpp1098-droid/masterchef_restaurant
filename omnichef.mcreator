@@ -19146,7 +19146,27 @@
           "src/main/java/net/mcreator/omnichef/procedures/ClientShowCowboyHatProcedure.java"
         ]
       },
-      "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures/Animations Procedures"
+      "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures/Accessories Procedures"
+    },
+    {
+      "name": "ClientShowHatCap",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "client_show_hat_cap",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/ClientShowHatCapProcedure.java"
+        ]
+      },
+      "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures/Accessories Procedures"
     }
   ],
   "variable_elements": [
@@ -19911,6 +19931,10 @@
                       },
                       {
                         "name": "States Procedures",
+                        "children": []
+                      },
+                      {
+                        "name": "Accessories Procedures",
                         "children": []
                       }
                     ]

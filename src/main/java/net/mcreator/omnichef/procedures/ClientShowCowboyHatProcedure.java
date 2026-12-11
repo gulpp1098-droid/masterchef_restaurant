@@ -6,6 +6,6 @@ public class ClientShowCowboyHatProcedure {
 	public static boolean execute(Entity entity) {
 		if (entity == null)
 			return false;
-		return (entity.getDisplayName().getString()).equals("HatTest");
+		return (entity.getDisplayName().getString()).equals("Peggy");
 	}
 }
