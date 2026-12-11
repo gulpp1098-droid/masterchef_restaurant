@@ -19185,6 +19185,25 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "render_client_model",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "entityRenderEvent",
+            "type": "entityrendering"
+          },
+          {
+            "name": "entityTexture",
+            "type": "texturelocation"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/omnichef/procedures/RenderClientModelProcedure.java"
+        ]
+      },
       "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures"
     }
   ],

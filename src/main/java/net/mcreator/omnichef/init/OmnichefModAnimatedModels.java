@@ -66,7 +66,7 @@ public class OmnichefModAnimatedModels {
 					}
 					if (ClientAnimationSitProcedure.execute(entity)) {
 						long startTime1 = entityStartTimes.computeIfAbsent(1, k -> time);
-						KeyframeAnimations.animate(this, ClientNewAnimation.Sit, time - startTime1, 1.5f, ANIMATION_VECTOR_CACHE);
+						KeyframeAnimations.animate(this, ClientNewAnimation.Sit, time - startTime1, 1f, ANIMATION_VECTOR_CACHE);
 					} else {
 						entityStartTimes.remove(1);
 					}

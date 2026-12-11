@@ -13,7 +13,7 @@
       },
       {
         "animation": "CUSTOM:ClientNewAnimation.Sit",
-        "speed": 1.5,
+        "speed": 1.0,
         "condition": "ClientAnimationSit",
         "walking": false,
         "amplitude": 1.0

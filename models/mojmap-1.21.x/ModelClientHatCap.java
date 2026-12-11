@@ -33,12 +33,12 @@ public class ModelClientHatCap<T extends Entity> extends EntityModel<T> {
 				PartPose.offset(1.0F, -28.0F, 0.0F));
 
 		PartDefinition Hat = Head.addOrReplaceChild("Hat",
-				CubeListBuilder.create().texOffs(0, 14)
-						.addBox(-11.0F, -3.0F, -5.0F, 6.0F, 0.0F, 10.0F, new CubeDeformation(0.0F)).texOffs(0, 0)
-						.addBox(-5.0F, -7.0F, -5.0F, 10.0F, 4.0F, 10.0F, new CubeDeformation(0.0F)).texOffs(0, 24)
+				CubeListBuilder.create().texOffs(1, 14)
+						.addBox(-10.5F, -2.999F, -4.5F, 6.0F, 0.0F, 9.0F, new CubeDeformation(0.0F)).texOffs(1, 1)
+						.addBox(-4.5F, -7.0F, -4.5F, 9.0F, 4.0F, 9.0F, new CubeDeformation(0.0F)).texOffs(0, 24)
 						.addBox(-4.0F, -8.0F, -4.0F, 8.0F, 1.0F, 8.0F, new CubeDeformation(0.0F)).texOffs(32, 14)
 						.addBox(-1.0F, -9.0F, -1.0F, 2.0F, 1.0F, 2.0F, new CubeDeformation(0.0F)),
-				PartPose.offset(0.0F, 0.0F, 0.0F));
+				PartPose.offset(0.0F, 1.0F, 0.0F));
 
 		return LayerDefinition.create(meshdefinition, 64, 64);
 	}
