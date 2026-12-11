@@ -171,6 +171,11 @@
         "name": "DisplayState",
         "type": "string",
         "value": ""
+      },
+      {
+        "name": "BodyModel",
+        "type": "string",
+        "value": "base"
       }
     ],
     "onRightClickedOn": "ClientOrderWaitState",

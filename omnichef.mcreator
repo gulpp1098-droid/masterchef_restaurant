@@ -19167,6 +19167,25 @@
         ]
       },
       "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures/Accessories Procedures"
+    },
+    {
+      "name": "ModelClientNormal",
+      "type": "animatedmodel",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "model_client_normal",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Restaurant Functioning/Entities"
+    },
+    {
+      "name": "RenderClientModel",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "render_client_model",
+      "path": "~/Restaurant Functioning/Procedures/Entity Procedures/Client Procedures"
     }
   ],
   "variable_elements": [
@@ -19784,6 +19803,7 @@
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/omnichef/init/OmnichefModAnimatedModels.java",
       "src/main/java/net/mcreator/omnichef/init/OmnichefModScreens.java",
       "src/main/java/net/mcreator/omnichef/init/OmnichefModMenus.java",
       "src/main/java/net/mcreator/omnichef/network/MenuStateUpdateMessage.java",

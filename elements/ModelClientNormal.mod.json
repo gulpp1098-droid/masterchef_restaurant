@@ -1,0 +1,37 @@
+{
+  "_fv": 89,
+  "_type": "animatedmodel",
+  "definition": {
+    "modelName": "ModelClientNormal",
+    "animations": [
+      {
+        "animation": "CUSTOM:ClientNewAnimation.Idle",
+        "speed": 1.0,
+        "condition": "ClientAnimationIdle",
+        "walking": false,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:ClientNewAnimation.Sit",
+        "speed": 1.5,
+        "condition": "ClientAnimationSit",
+        "walking": false,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:ClientNewAnimation.Walk",
+        "speed": 1.0,
+        "condition": "ClientAnimationWalk",
+        "walking": false,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:ModelClientBaseAnimation.Eat",
+        "speed": 1.0,
+        "condition": "ClientAnimationEat",
+        "walking": false,
+        "amplitude": 1.0
+      }
+    ]
+  }
+}

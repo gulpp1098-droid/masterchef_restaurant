@@ -55,6 +55,10 @@ public class ClientOnInitialEntitySpawnProcedure {
 		}
 		skinNumber = Mth.nextInt(RandomSource.create(), 0, (int) (ClientsList.size() - 1));
 		name = ClientsList.get((int) skinNumber).getAsString();
+		if ((name).equals("vincent")) {
+			if (entity instanceof ClientEntity _datEntSetS)
+				_datEntSetS.getEntityData().set(ClientEntity.DATA_BodyModel, "normal");
+		}
 		if (name.contains("_")) {
 			helper = name.replace("_", " ");
 			positionSpace = helper.indexOf(" ");

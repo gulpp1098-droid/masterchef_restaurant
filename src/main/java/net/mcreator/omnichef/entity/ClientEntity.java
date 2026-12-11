@@ -43,6 +43,7 @@ public class ClientEntity extends PathfinderMob {
 	public static final EntityDataAccessor<Boolean> DATA_Eat = SynchedEntityData.defineId(ClientEntity.class, EntityDataSerializers.BOOLEAN);
 	public static final EntityDataAccessor<Integer> DATA_PatienceBar = SynchedEntityData.defineId(ClientEntity.class, EntityDataSerializers.INT);
 	public static final EntityDataAccessor<String> DATA_DisplayState = SynchedEntityData.defineId(ClientEntity.class, EntityDataSerializers.STRING);
+	public static final EntityDataAccessor<String> DATA_BodyModel = SynchedEntityData.defineId(ClientEntity.class, EntityDataSerializers.STRING);
 	public final AnimationState animationState0 = new AnimationState();
 	public final AnimationState animationState1 = new AnimationState();
 	public final AnimationState animationState2 = new AnimationState();
@@ -99,6 +100,7 @@ public class ClientEntity extends PathfinderMob {
 		builder.define(DATA_Eat, false);
 		builder.define(DATA_PatienceBar, -1);
 		builder.define(DATA_DisplayState, "");
+		builder.define(DATA_BodyModel, "base");
 	}
 
 	public void setTexture(String texture) {
@@ -227,6 +229,7 @@ public class ClientEntity extends PathfinderMob {
 		compound.putBoolean("DataEat", this.entityData.get(DATA_Eat));
 		compound.putInt("DataPatienceBar", this.entityData.get(DATA_PatienceBar));
 		compound.putString("DataDisplayState", this.entityData.get(DATA_DisplayState));
+		compound.putString("DataBodyModel", this.entityData.get(DATA_BodyModel));
 	}
 
 	@Override
@@ -246,6 +249,8 @@ public class ClientEntity extends PathfinderMob {
 			this.entityData.set(DATA_PatienceBar, compound.getInt("DataPatienceBar"));
 		if (compound.contains("DataDisplayState"))
 			this.entityData.set(DATA_DisplayState, compound.getString("DataDisplayState"));
+		if (compound.contains("DataBodyModel"))
+			this.entityData.set(DATA_BodyModel, compound.getString("DataBodyModel"));
 	}
 
 	@Override
