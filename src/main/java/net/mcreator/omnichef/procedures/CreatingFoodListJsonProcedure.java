@@ -6562,6 +6562,51 @@ public class CreatingFoodListJsonProcedure {
 								item.addProperty("score_position", maximum > minimum ? Math.max(0, Math.min(1, (score - minimum) / (maximum - minimum))) : 0.5);
 							}
 						}
+						// Rebalance the reputation value of Food within each tier.
+						{
+							record FoodCost(com.google.gson.JsonObject item, double weight) {
+							}
+							record FoodShare(com.google.gson.JsonObject item, int wholeExp, double remainder) {
+							}
+							for (var foodTier : foodTiers.entrySet()) {
+								var foodsWithCost = new java.util.ArrayList<FoodCost>();
+								long oldTotal = 0;
+								for (var foodElement : foodTier.getValue().getAsJsonArray()) {
+									var food = foodElement.getAsJsonObject();
+									if (!food.get("can_serve").getAsBoolean() || !food.has("analysis"))
+										continue;
+									var analysis = food.getAsJsonObject("analysis");
+									if (!analysis.has("kitchen_cost"))
+										continue;
+									double kitchenCost = analysis.get("kitchen_cost").getAsDouble();
+									if (!Double.isFinite(kitchenCost) || kitchenCost < 0)
+										continue;
+									foodsWithCost.add(new FoodCost(food, Math.log1p(kitchenCost)));
+									oldTotal += food.get("base_exp").getAsInt();
+								}
+								if (foodsWithCost.size() < 2)
+									continue;
+								double meanExp = (double) oldTotal / foodsWithCost.size();
+								double meanWeight = foodsWithCost.stream().mapToDouble(FoodCost::weight).average().orElseThrow();
+								double maxDeviation = foodsWithCost.stream().mapToDouble(food -> Math.abs(food.weight() - meanWeight)).max().orElseThrow();
+								var shares = new java.util.ArrayList<FoodShare>();
+								long roundedTotal = 0;
+								for (var food : foodsWithCost) {
+									double deviation = maxDeviation > 0 ? (food.weight() - meanWeight) / maxDeviation : 0;
+									double target = meanExp * (1.0 + 0.20 * deviation);
+									int wholeExp = (int) Math.floor(target);
+									shares.add(new FoodShare(food.item(), wholeExp, target - wholeExp));
+									roundedTotal += wholeExp;
+								}
+								shares.sort(java.util.Comparator.comparingDouble(FoodShare::remainder).reversed().thenComparing(share -> share.item().get("id").getAsString()));
+								long pointsLeft = oldTotal - roundedTotal;
+								for (int index = 0; index < shares.size(); index++) {
+									var share = shares.get(index);
+									int bonus = index < pointsLeft ? 1 : 0;
+									share.item().addProperty("base_exp", share.wholeExp() + bonus);
+								}
+							}
+						}
 						com.google.gson.JsonObject result = new com.google.gson.JsonObject();
 						result.addProperty("schema_version", 7);
 						result.addProperty("catalog_integration_version", 1);
@@ -6570,7 +6615,7 @@ public class CreatingFoodListJsonProcedure {
 						result.addProperty("mode", "split_catalog");
 						result.addProperty("generated_at_epoch_ms", System.currentTimeMillis());
 						result.addProperty("source_commit", "414d8821558f7de0c22ef0763f16944c5657c59a");
-						result.addProperty("generator_patch", "v38.12.1");
+						result.addProperty("generator_patch", "v38.12.2");
 						result.addProperty("recipe_display_schema_version", 1);
 						result.addProperty("tier_count", splitTierCount);
 						result.addProperty("ingredient_tier_count", ingredientTierCount);
@@ -6714,7 +6759,7 @@ public class CreatingFoodListJsonProcedure {
 					}
 
 					String summary(com.google.gson.JsonObject database) {
-						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.12.1\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
+						StringBuilder text = new StringBuilder("OMNICHEF — KATALOG INGREDIENTS / FOOD v38.12.2\nTiery ponizej oraz indeksy w JSON zaczynaja sie od 0.\n\n");
 						text.append("Ingredient discovery audit: ").append(database.getAsJsonObject("technical").getAsJsonObject("diagnostics").get("ingredient_discovery_audit")).append('\n');
 						text.append("Ingredients: ").append(database.get("ingredient_count")).append(" / tiery: ").append(database.get("ingredient_tier_count")).append('\n');
 						text.append("Food: ").append(database.get("food_count")).append(" / tiery: ").append(database.get("food_tier_count")).append("\n\n");
@@ -12008,7 +12053,7 @@ public class CreatingFoodListJsonProcedure {
 						}
 						var lines = new com.google.gson.JsonArray();
 						lines.add("");
-						lines.add("ODNAWIALNOSC ZRODEL v38.12.1 — filtrowanie zrodel przed koncowym tierowaniem");
+						lines.add("ODNAWIALNOSC ZRODEL v38.12.2 — filtrowanie zrodel przed koncowym tierowaniem");
 						lines.add("Status analizy: " + result.get("status").getAsString() + "; przebiegi: " + passes + "; wezlow z trasami: " + routedNodes.size());
 						lines.add("Trasy receptur z kompletnymi wejsciami: zbudowane=" + adapterCounts.getOrDefault("recipe_routes_built", 0) + ", niekompletne=" + adapterCounts.getOrDefault("recipe_routes_incomplete", 0)
 								+ ", trasy grafu zastapione=" + adapterCounts.getOrDefault("graph_recipe_routes_replaced", 0) + ", trasy grafu zachowane=" + adapterCounts.getOrDefault("graph_routes_kept", 0));
